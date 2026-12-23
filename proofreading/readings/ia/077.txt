@@ -1,0 +1,41 @@
+SUBJECTIVE METAPSYCHICS
+5 7
+today's successes can be repeated tomorrow. A particular me¬
+dium may have given a series of good results on lucidity, and a
+few days later before a scientific committee every attempt to
+repeat a single one of these experiments may be a lamentable
+failure.
+This does not imply that we must give up experiment nor
+that we cannot use the mathematical theory of probability. We
+must begin experiment afresh. We need not imitate Don Quixote,
+who, having made his helmet, tested it by a heavy blow with his
+sword and broke it. He made another, but forebore to test it,
+lest it also should give way, and contented himself with it as it
+was.
+When a successful experiment has been made, we should not
+fear to repeat it, whether the result be to confirm or to invalidate
+it ; on the contrary, we should apply some fresh test.
+As the number of successful experiments mounts up, the
+greater their value becomes. To take this instance of the names ;
+it has been shown that the probability might be taken as 1 : 50,
+but were actually 2 : 50. Let us admit, for the reasons given
+above, that it might be 5 : 50 or 1 : 10. These odds against chance
+success are considerable, but not sufficient for a reliable conclu¬
+sion ; but if on ten successive days I obtain successful results,
+each having the probability of 1 : 10, this amounts to odds prob¬
+ability of (tV)10> which is moral certainty.
+However, though we never get an uninterrupted series of suc¬
+cesses, we can still use the calculus of probabilities, blending
+successes and failures by the classical formula for compounded
+probabilities :
+S!
+- otp (3q
+ad (3\
+where S is the number of trials in which there have been a suc¬
+cesses on probability p, and /3 failures on probability q. Of course
+S = a:-f-/3.
+The sign ! indicates successive multiplication of 1X2X3X. .. .XS.
+E.g., from an urn containing six balls, five black and 'one white,
+twelve drawings are taken, the ball drawn being replaced after
+each trial, p = \ for the white ball, and g = f for the black.
+Let us suppose that in twelve trials we get five white and seven

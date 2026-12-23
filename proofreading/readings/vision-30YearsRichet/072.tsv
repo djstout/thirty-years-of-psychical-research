@@ -1,0 +1,41 @@
+0.2650 0.0508 0.7030 0.0712	SUBJECTIVE METAPSYCHICS
+0.8376 0.0494 0.8739 0.0698	57
+0.1154 0.0945 0.8739 0.1134	today's successes can be repeated tomorrow. A particular me-
+0.1154 0.1133 0.8718 0.1337	dium may have given a series of good results on lucidity, and a
+0.1175 0.1337 0.8718 0.1541	few days later before a scientific committee every attempt to
+0.1154 0.1540 0.8718 0.1744	repeat a single one of these experiments may be a lamentable
+0.1175 0.1759 0.1923 0.1933	failure.
+0.1389 0.1947 0.8739 0.2151	This does not imply that we must give up experiment nor
+0.1175 0.2150 0.8739 0.2341	that we cannot use the mathematical theory of probability. We
+0.1154 0.2354 0.8739 0.2558	must begin experiment afresh. We need not imitate Don Quixote,
+0.1175 0.2544 0.8739 0.2762	who, having made his helmet, tested it by a heavy blow with his
+0.1175 0.2747 0.8761 0.2966	sword and broke it. He made another, but forebore to test it,
+0.1154 0.2936 0.8739 0.3170	lest it also should give way, and contented himself with it as it
+0.1175 0.3212 0.1645 0.3328	was.
+0.1410 0.3358 0.8739 0.3562	When a successful experiment has been made, we should not
+0.1194 0.3516 0.8741 0.3778	fear to repeat it, whether the result be to confirm or to invalidate
+0.1175 0.3765 0.7436 0.3968	it; on the contrary, we should apply some fresh test.
+0.1410 0.3968 0.8739 0.4187	As the number of successful experiments mounts up, the
+0.1197 0.4157 0.8761 0.4375	greater their value becomes. To take this instance of the names;
+0.1154 0.4360 0.8761 0.4578	it has been shown that the probability might be taken as 1: 50,
+0.1197 0.4578 0.8739 0.4767	but were actually 2:50. Let us admit, for the reasons given
+0.1174 0.4764 0.8761 0.4988	above, that it might be 5 : 50 or 1: 10. These odds against chance
+0.1194 0.4937 0.8762 0.5191	success are considerable, but not sufficient for a reliable conclu-
+0.1197 0.5174 0.8761 0.5378	sion; but if on ten successive days I obtain successful results,
+0.1197 0.5392 0.8761 0.5581	each having the probability of 1: 10, this amounts to odds prob-
+0.1197 0.5595 0.5983 0.5814	ability of (Io)°, which is moral certainty.
+0.1410 0.5843 0.8782 0.6047	However, though we never get an uninterrupted series of suc-
+0.1197 0.6047 0.8761 0.6250	cesses, we can still use the calculus of probabilities, blending
+0.1175 0.6235 0.8761 0.6439	successes and failures by the classical formula for compounded
+0.1174 0.6436 0.2608 0.6646	probabilities:
+0.4295 0.6759 0.4615 0.6919	S!
+0.4744 0.6919 0.5577 0.7151	a" B°
+0.4167 0.7165 0.4765 0.7341	a! В!
+0.1218 0.7587 0.8803 0.7762	where S is the number of trials in which there have been a suc-
+0.1197 0.7790 0.8782 0.8009	cesses on probability p, and ß failures on probability q. Of course
+0.1218 0.7994 0.2051 0.8169	S=a†ß.
+0.1218 0.8212 0.8782 0.8416	The sign ! indicates successive multiplication of 1X2X3X.... XS.
+0.1410 0.8430 0.8782 0.8634	E.g., from an urn containing six balls, five black and one white,
+0.1218 0.8633 0.8782 0.8837	twelve drawings are taken, the ball drawn being replaced after
+0.1218 0.8837 0.7949 0.9041	each trial, p =: for the white ball, and q=§ for the black.
+0.1429 0.9011 0.8763 0.9273	Let us suppose that in twelve trials we get five white and seven
