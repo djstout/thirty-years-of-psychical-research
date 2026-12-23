@@ -246,8 +246,31 @@ BESIDE_FIGURE = {151: (5, 14)}
 CARRY_ON = []
 NEW_PARAGRAPH = []
 GATHERING_MARK = re.compile(r"[A-ZА-Я]{1,2}\s?2?")
-MARK = r"(?:[*°®•†‡§¶]|\d{1,2})"
-NOTE_START = re.compile(rf"^{MARK}(?:\s+(?=\S)|(?=[A-Z“‘(]))")
+MARK = r"(?:[*°®•†‡§¶‘]|\d{1,2})"     # ‘: a superior 1 the readings took for a quotation mark
+# note lines whose superior figure the readings took for a quotation mark or dropped: (page, as read) -> as printed
+NOTE_MARKS = {
+    (133, "“Les phénomènes"): "3Les phénomènes",
+    (200, "“Enquête"): "2Enquête",
+    (438, "“Those who wish"): "2Those who wish",
+    (475, "I will cite"): "1I will cite",
+    (562, "“I prefer"): "1I prefer",
+    (42, "Mémoire sur la découverte"): "1Mémoire sur la découverte",
+    (47, "According to J. Maxwell"): "1According to J. Maxwell",
+    (52, "J. Braid"): "1J. Braid",
+    (107, "10. Lodge"): "1O. Lodge",
+    (126, "* 1 cannot"): "1I cannot",
+    (126, "“L’extériorisation"): "2L’extériorisation",
+    (135, "H may be"): "1I may be",
+    (38, "“There appeared"): "3There appeared",
+    (49, "“Livre des esprits"): "2Livre des esprits",
+    (92, "“Mme. Noggerath"): "2Mme. Noggerath",
+    (129, "“M. Mangin"): "2M. Mangin",
+    (410, "“See also the references"): "2See also the references",
+    (499, "“Experiments on spiritualism"): "2Experiments on spiritualism",
+    (530, "“Grasset"): "3Grasset",
+    (559, "“A. S. P., November"): "2A. S. P., November",
+}
+NOTE_START = re.compile(rf"^{MARK}(?:\s+(?=\S)|(?=[A-ZÀ-Ý“‘(”’]))")
 
 
 def geometry():
@@ -544,10 +567,15 @@ def main():
                 out.append("{break}")
                 continue
             if kind == "note":
+                for (q, read), printed in NOTE_MARKS.items():
+                    if q == p and l.startswith(read):
+                        l = printed + l[len(read):]
                 if NOTE_START.match(l) and (ind > 20 or not (cur and cur[0] == "note")):
                     flush()
                     m = NOTE_START.match(l)
-                    cur = ["note", f"[{m.group(0).strip()}] {l[m.end():]}"]
+                    rest = l[m.end():]
+                    rest = {"”": "“", "’": "‘"}.get(rest[:1], rest[:1]) + rest[1:]   # an opening quote read as closing
+                    cur = ["note", f"[{m.group(0).strip()}] {rest}"]
                 elif cur and cur[0] == "note" and ind > VERSE_INDENT:
                     # verse in a note: each line after a line separator and a bar, as "| " in the text
                     cur[1] = cur[1].rstrip() + NOTE_LINE + "| " + l.strip()

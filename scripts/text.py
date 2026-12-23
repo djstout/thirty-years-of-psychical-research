@@ -28,12 +28,14 @@ def numbers(t):
 
 CONTRACTION = re.compile(r"(?<=[A-Za-z.])’ (?=(?:s|t|ll|re|ve|d|m|clock)\b)")
 ELISION = re.compile(r"\b([dlLDjJnNsScCmMtTO]|[Qq]u|aujourd|[Jj]usqu|[Ll]orsqu|[Pp]uisqu)’ (?=[A-Za-zÀ-ÿ])")
+# the readings also take the apostrophe of a French elision for an opening quotation mark, often with a space before
+ELISION_OPEN = re.compile(r"\b([dlLDjJnNcC]|[Qq]u) ?‘ ?(?=[A-Za-zÀ-ÿ])")
 
 
 def apostrophes(t):
     """The readings set a space after an apostrophe: o’ clock, G.’ s, d’ Arc. The book sets none, after an English
     contraction or a French elision. A closing quotation mark keeps its space."""
-    return ELISION.sub(r"\1’", CONTRACTION.sub("’", t))
+    return ELISION_OPEN.sub(r"\1’", ELISION.sub(r"\1’", CONTRACTION.sub("’", t)))
 
 
 ROMAN = re.compile(r"\b[I1](?=[xvi]*[xv])([xvi]+)\b")

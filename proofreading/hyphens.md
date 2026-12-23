@@ -13,6 +13,7 @@ By scripts/layout.py: check each on the scan; a word to join goes in JOIN.
 - Derry-gonnelly
 - Don-nell
 - Emana-tionen
+- Es-pérance
 - Faith-healing
 - Four-nat
 - Gal-vani

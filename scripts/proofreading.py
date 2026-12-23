@@ -16,6 +16,7 @@ PROOFREADING = [
     (462, 'was 136. 7 pounds', 'was 136.7 pounds'),
     (261, 'of 456, 776', 'of 456,776'),
     (262, 'of 456, 776', 'of 456,776'),
+    (104, '•. that have been', '... that have been'),
     (378, 'Mme. de’ E., a somnam', 'Mme. de’E., a somnam'),
     (378, 'Mme. de’ E., without', 'Mme. de’E., without'),
     # the fractions and powers, which every reading garbled; a fraction is set 1/10 and a power in superior figures
