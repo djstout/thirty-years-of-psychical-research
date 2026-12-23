@@ -270,6 +270,7 @@ NOTE_MARKS = {
     (530, "“Grasset"): "3Grasset",
     (559, "“A. S. P., November"): "2A. S. P., November",
     (193, "XP. S. P. R."): "1P. S. P. R.",
+    (265, "According to the Latin"): "1According to the Latin",
 }
 NOTE_START = re.compile(rf"^{MARK}(?:\s+(?=\S)|(?=[A-ZÀ-Ý“‘(”’]))")
 

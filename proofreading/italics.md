@@ -1097,17 +1097,6 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 241 | La xénoglossie de Miss Laura Edmunds, A |  |  |
 | 241 | S |  |  |
 | 241 | P |  |  |
-| 242 | To \ r / i6 |  | drop |
-| 242 | j |  |  |
-| 242 | ovç |  |  |
-| 242 | aro \ ia / uoôÇ |  |  |
-| 242 | opi \ ovS, ôpiXovÇ |  |  |
-| 242 | evnapod |  |  |
-| 242 | evnap âcp |  |  |
-| 242 | pinpov y pixpov |  |  |
-| 242 | ArareWovros koii ôvovtoç tov r / Xiov p OKia € Kt8ivarai panpav |  |  |
-| 242 | eKteivarai |  |  |
-| 242 | énreireTai |  |  |
 | 243 | Apology of Socrates |  |  |
 | 243 | Phedra |  |  |
 | 243 | S |  |  |
@@ -1714,10 +1703,12 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 362 | something |  |  |
 | 362 | Conclusions |  |  |
 | 362 | experiments |  |  |
-| 364 | On Premonitions in General We |  |  |
-| 364 | ignoratio futurorum malorum utiliorquam scientia est |  |  |
-| 364 | We |  |  |
+| 364 | On Premonitions in General We |  | drop |
+| 364 | ignoratio futurorum malorum |  |  |
+| 364 | scientia est |  |  |
+| 364 | We |  | drop |
 | 364 | a priori |  |  |
+| 364 | On Premonitions in General |  | keep |
 | 365 | Analytical Essay on Probabilities |  |  |
 | 365 | inevitable |  |  |
 | 366 | necessarily |  |  |

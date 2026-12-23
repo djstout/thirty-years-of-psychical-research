@@ -162,6 +162,14 @@ def read_marks():
 JOURNAL = re.compile(r"(?<![\w*])\*?(?:(?:Proc|Amer|Am|J|P|A)\*?\.\*? \*?)?S\*?\.\*? \*?P\*?\.\*?(?: \*?R\*?\.\*?)?(?!\w)")
 
 
+def table_heads(text):
+    """A table's headings are italic as set by hand (proofreading/hand.md): no phrase starred within them."""
+    def cell(c):
+        c = c.strip()
+        return f"*{c.replace('*', '')}*" if c.startswith("*") else c.replace("*", "")
+    return re.sub(r"(?m)^\{th\} (.*)$", lambda m: "{th} " + " | ".join(cell(c) for c in m.group(1).split("|")), text)
+
+
 def journals(text):
     out = []
     for line in text.split("\n"):
@@ -169,6 +177,8 @@ def journals(text):
             if "*" not in m.group() or line[:m.start()].count("*") % 2:     # all upright, or within a longer span
                 return m.group()
             inner = m.group().replace("*", "")
+            if m.group().count("*") % 2:            # a longer span opens here and runs on: it opens with the abbreviation
+                return "*" + inner
             return "*" + inner + "*"
         out.append(JOURNAL.sub(whole, line))
     return "\n".join(out)
@@ -269,7 +279,7 @@ def main():
         text = re.sub(r"\. \*\*", ". ", text)
     text = re.sub(r"\*([^*\n]*?\b[A-Z][a-z]{0,6})\*\.(?=[,;:)])", r"*\1.*", text)
     text = re.sub(r"\*\. \*", ". ", text)       # two italic phrases a stop parts: one (the stop is italic too)
-    text = journals(text)
+    text = table_heads(journals(text))
     text = re.sub(r"\*\*", "", text)
     # a lone capital initial: upright (W. H. Myers, Mrs. A. V. B.); its strokes lean, and it stands beside italics
     text = re.sub(r"(?<![\w*])\*([A-Z])\*(?=\.)", r"\1", text)
@@ -282,6 +292,7 @@ def main():
     text = re.sub(r"\*([^*\n]*‘[^’*\n]*)\*’", r"*\1’*", text)
     text = re.sub(r"\*(op\. cit|loc\. cit)\*\.", r"*\1.*", text)      # the stop of op. cit. is italic too
     text = re.sub(r"\b(idea|feeling) x\b", r"\1 *x*", text)       # the letters of Chapter VII's law, italic as y is
+    text = re.sub(r"\b(hair, |the lock |origin of )([xs])\b", r"\1*\2*", text)   # Mrs. Piper's locks x, b, s (p. 140)
     OUT.write_text(text, encoding="utf-8")
     LIST.write_text("# Italics found on the scan\n\nBy scripts/find_italics.py from the slant of each word. Mark a wrong "
                     "row `drop`, add a missed phrase as `keep`.\n\n| PDF | phrase | found | mark |\n|---|---|---|---|\n"
