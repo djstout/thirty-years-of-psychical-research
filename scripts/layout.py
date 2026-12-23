@@ -269,6 +269,7 @@ NOTE_MARKS = {
     (499, "“Experiments on spiritualism"): "2Experiments on spiritualism",
     (530, "“Grasset"): "3Grasset",
     (559, "“A. S. P., November"): "2A. S. P., November",
+    (193, "XP. S. P. R."): "1P. S. P. R.",
 }
 NOTE_START = re.compile(rf"^{MARK}(?:\s+(?=\S)|(?=[A-ZÀ-Ý“‘(”’]))")
 
@@ -548,6 +549,12 @@ def main():
             continue
         out.append(f"\n<!-- Page {p} -->\n")
         lines = pages[p].splitlines()
+        for (q, read), printed in NOTE_MARKS.items():
+            if q == p:
+                hit = [j for j, l in enumerate(lines) if l.lstrip().startswith(read)]
+                if len(hit) != 1:
+                    sys.exit(f"NOTE_MARKS: page {p}: {read!r} begins {len(hit)} lines")
+                lines[hit[0]] = lines[hit[0]].replace(read, printed, 1)
         taken, at = set(), {}
         for first, n, blocks in structure.get(p, []):
             taken.update(range(first, first + n))
@@ -581,9 +588,6 @@ def main():
                 out.append("{break}")
                 continue
             if kind == "note":
-                for (q, read), printed in NOTE_MARKS.items():
-                    if q == p and l.startswith(read):
-                        l = printed + l[len(read):]
                 if NOTE_START.match(l) and (ind > 20 or not (cur and cur[0] == "note")):
                     flush()
                     m = NOTE_START.match(l)

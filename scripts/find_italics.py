@@ -55,7 +55,9 @@ def flags(words):
     """Italic flags on (score, token) pairs: high scorers, then fairly high neighbours."""
     n = len(words)
     # capitals are small capitals; "Cf" leans because the note's figure stands in its box; figures are never italic
-    caps = [t.isupper() and len(t) > 1 or t == "Cf" or t.isdigit() or GREEK.search(t) is not None for _, t in words]
+    # (but a word in capitals that leans far is italic: A.S.P. read as one word, a note's figure read as X before XP.)
+    caps = [(t.lstrip("0123456789").isupper() and len(t.lstrip("0123456789")) > 1 and (sc is None or sc < 1.2))
+            or t == "Cf" or t.isdigit() or GREEK.search(t) is not None for sc, t in words]
     # a short word in A or W (A, As, We, Awe) leans by its diagonal strokes, and so does a lone a or we: they seed a
     # phrase only when they lean far more
     f = [sc is not None and sc >= (LEANING if t[:1] in "AW" and len(t) <= 3 or t in ("a", "we") else HIGH) and not caps[i]
@@ -119,7 +121,8 @@ def page_phrases(pdf, text):
     for r in phrases:
         k0 = next(k for k, t in enumerate(toks) if t[1] == r[0][1])
         k1 = k0 + len(r) - 1
-        out.append((re.sub(r"\s+", " ", joined[r[0][1]:r[-1][2]]),
+        # a note's figure stands against its first word in the settled text (1Note sur …): it is not part of the phrase
+        out.append((re.sub(r"^\d+(?=[^\d\s])", "", re.sub(r"\s+", " ", joined[r[0][1]:r[-1][2]])),
                     toks[k0 - 1][0] if k0 else "", toks[k1 + 1][0] if k1 + 1 < len(toks) else ""))
     return out
 
@@ -155,16 +158,42 @@ def read_marks():
     return marks
 
 
+# the journals' abbreviations, which the book sets wholly in italic; the slant often misses their first capitals
+JOURNAL = re.compile(r"(?<![\w*])\*?(?:(?:Proc|Amer|Am|J|P|A)\*?\.\*? \*?)?S\*?\.\*? \*?P\*?\.\*?(?: \*?R\*?\.\*?)?(?!\w)")
+
+
+def journals(text):
+    out = []
+    for line in text.split("\n"):
+        def whole(m):
+            if "*" not in m.group() or line[:m.start()].count("*") % 2:     # all upright, or within a longer span
+                return m.group()
+            inner = m.group().replace("*", "")
+            return "*" + inner + "*"
+        out.append(JOURNAL.sub(whole, line))
+    return "\n".join(out)
+
+
+# pages whose text the layout moved: the note on the Preface's last page stands before the Translator's Note
+MOVED = {12: 15}
+
+
 def main():
     marks = read_marks()
     pages = page_text.load()
     src = SOURCE.read_text(encoding="utf-8")
     parts = re.split(r"(<!-- Page \d+ -->)", src)
+    found_by = {int(re.search(r"\d+", parts[k]).group()): None for k in range(1, len(parts), 2)}
+    for pdf in found_by:
+        found_by[pdf] = page_phrases(pdf, pages.get(pdf, ""))
+    for a, b in MOVED.items():
+        found_by[b] = found_by[a] + found_by[b]
+        found_by[a] = []
     rows, out, found_n, missed = [], [parts[0]], 0, 0
     for k in range(1, len(parts), 2):
         pdf = int(re.search(r"\d+", parts[k]).group())
         body = parts[k + 1]
-        found = page_phrases(pdf, pages.get(pdf, ""))
+        found = found_by[pdf]
         phrases = [ph for ph, _, _ in found]
         context = [(prev, nxt) for _, prev, nxt in found]
         phrases += [ph for (p, ph), m in marks.items() if p == pdf and m == "keep" and ph not in phrases]
@@ -207,6 +236,22 @@ def main():
                 found_n += 1
                 rows.append((pdf, ph, "", mark))
                 continue
+            if not m and len(ph.split()) >= 4:
+                # a long phrase in a note carried over from a page before: its end is joined to that page's note
+                # (a word of it may already stand in asterisks of its own)
+                loose = re.compile(r"\*?" + r"\*?\s+\*?".join(re.escape(w) for w in ph.split(" ")) + r"\*?")
+                for j in range(len(out) - 1, max(0, len(out) - 6), -2):
+                    hits = list(loose.finditer(out[j]))
+                    if len(hits) == 1:
+                        mm = hits[0]
+                        out[j] = out[j][:mm.start()] + "*" + mm.group().replace("*", "") + "*" + out[j][mm.end():]
+                        break
+                else:
+                    hits = []
+                if hits:
+                    found_n += 1
+                    rows.append((pdf, ph, "", mark))
+                    continue
             if not m:
                 rows.append((pdf, ph, "not found", mark))
                 missed += 1
@@ -218,6 +263,16 @@ def main():
         out += [parts[k], body]
     text = "".join(out)
     text = re.sub(r"\* +\*", " ", text)              # two phrases side by side: one
+    # an abbreviation in italic capitals, which the stop after each letter breaks into phrases: *A. S. P.*, *Proc. S. P. R.*
+    text = re.sub(r"\*([A-Z][a-z]{0,6})\*\. (?=\*[A-Z])", r"*\1. *", text)
+    while re.search(r"\. \*\*", text):
+        text = re.sub(r"\. \*\*", ". ", text)
+    text = re.sub(r"\*([^*\n]*?\b[A-Z][a-z]{0,6})\*\.(?=[,;:)])", r"*\1.*", text)
+    text = re.sub(r"\*\. \*", ". ", text)       # two italic phrases a stop parts: one (the stop is italic too)
+    text = journals(text)
+    text = re.sub(r"\*\*", "", text)
+    # a lone capital initial: upright (W. H. Myers, Mrs. A. V. B.); its strokes lean, and it stands beside italics
+    text = re.sub(r"(?<![\w*])\*([A-Z])\*(?=\.)", r"\1", text)
     text = re.sub(r"\b(\w{1,4})\*\. \*(?=[a-z])", r"\1. ", text)     # an abbreviation in italic: op. cit.
     # "a priori" and "a posteriori" are always italic but where they are quoted as words ('a priori'); the slant finds
     # the priori and misses the a

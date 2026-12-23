@@ -46,10 +46,14 @@ def roman(t):
     return ROMAN.sub(r"l\1", t)
 
 
+# Cyrillic letters the readings put for their Latin look-alikes (S. Р., p. м.): the book prints no Cyrillic
+CYRILLIC = str.maketrans("АВЕКМНОРСТХаеорсхум", "ABEKMHOPCTXaeopcxym")
+
+
 def load():
     pages = {int(n): x for n, x in re.findall(r"<!-- Page (\d+) -->\n\n(.*?)\n\n---\n",
                                                RECONCILED.read_text(encoding="utf-8"), re.S)}
-    pages = {p: roman(apostrophes(numbers(x))) for p, x in pages.items()}
+    pages = {p: roman(apostrophes(numbers(x.translate(CYRILLIC)))) for p, x in pages.items()}
     for p, old, new in PROOFREADING:
         n = pages.get(p, "").count(old)
         if n != 1:
