@@ -19,6 +19,7 @@ import difflib
 import html
 import re
 import sys
+import unicodedata
 import uuid
 import zipfile
 from datetime import datetime, timezone
@@ -589,6 +590,7 @@ def index_doc(page_file):
         if not line or line.startswith("<!--"):
             continue
         c = re.sub(r"^[‘“*]+", "", line)[0].upper()
+        c = {"Æ": "A", "Œ": "O"}.get(c, unicodedata.normalize("NFKD", c)[0])      # Æschylus, Élie: A, E
         if c != letter:
             letter = c
             letters.append(c)

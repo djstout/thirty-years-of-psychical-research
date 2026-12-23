@@ -37,9 +37,10 @@ WIT = ORIG / "witnesses"
 OFFSET = 20                                   # PDF page = printed page + 20 (roman: PDF page - 4)
 # The half-title, title, dedication and Contents (PDF 5-9, 17-19) are set by hand in build_epub.py; the half-titles of
 # Books II and III (PDF 67, 417) too. Blank: the backs of the Preface and the Translator's Note, the second half-title
-# and the backs of the Book half-titles. The index (PDF 649-666) is read on its own (index_draft.py).
+# and the backs of the Book half-titles. The index (PDF 649-666) is voted like the text; index_draft.py puts it in
+# column order.
 BLANK = {14, 16, 20, 21, 22, 67, 68, 417, 418}
-PAGES = [p for p in [11, 12, 13, 15, *range(23, 649)] if p not in BLANK]
+PAGES = [p for p in [11, 12, 13, 15, *range(23, 667)] if p not in BLANK]
 NL = "\n"
 
 TOKEN = re.compile(r"[A-Za-z0-9\u00C0-\u024F\u0370-\u03FF\u1F00-\u1FFF]+|\S")
