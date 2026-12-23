@@ -31,7 +31,6 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 23 | W |  |  |
 | 23 | Biblica magica et pneumatica |  |  |
 | 23 | Essai d’une bibliographie française de la Sorcellerie |  |  |
-| 24 | ra cpvÇixa |  |  |
 | 24 | Wyklady Jagiellonskie, Cracow |  | drop |
 | 24 | Wyklady Jagiellonskie |  | keep |
 | 25 | intention |  |  |
@@ -1145,7 +1144,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 248 | S |  |  |
 | 248 | P |  |  |
 | 248 | R |  |  |
-| 248 | Bibliographie der Wiinschelruthe |  |  |
+| 248 | Bibliographie der Wünschelruthe |  |  |
 | 249 | thought |  |  |
 | 249 | loc |  |  |
 | 249 | cit |  |  |
@@ -1183,10 +1182,8 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 256 | Mager, Les moyens de découvrir les eaux souterraines et de les utiliser |  | drop |
 | 256 | Les moyens de découvrir les eaux souterraines et de les utiliser |  | keep |
 | 257 | A notion |  |  |
-| 258 | éafiôoç |  |  |
 | 258 | Deductions from the Point of View of Cryptesthesia |  |  |
 | 258 | pragmatic |  |  |
-| 258 | IJeayga |  |  |
 | 258 | Ruten und Pendellehre |  |  |
 | 260 | der kluge Hans |  |  |
 | 260 | Muhamad, Zarif |  |  |
@@ -1969,7 +1966,6 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 452 | Psychic Structures at the Goligher Circle |  |  |
 | 452 | Revue Métapsychique |  |  |
 | 454 | the whole time |  |  |
-| 455 | oOévos |  |  |
 | 455 | Spiritualisme et spiritisme |  |  |
 | 455 | Sur les radiations humaines, A |  |  |
 | 455 | S |  |  |
@@ -2601,5 +2597,4 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 642 | assume the bodily and psychological aspect of vanished human personalities |  |  |
 | 642 | all this is a simple manner of expressing and understanding the greater part of the metapsychic phenomena |  |  |
 | 642 | it is not at all probable |  |  |
-| 643 | âaijuovsç |  |  |
 | 645 | Fragment of a Treatise on vacua |  |  |
