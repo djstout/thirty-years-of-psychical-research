@@ -11,7 +11,7 @@ release, raise EDITION, rebuild, commit and push, then run this.
 It rebuilds the EPUB and the PDF, runs check_epub.py and EPUBCheck, and stops if anything fails, if
 the tag exists already, or if the working tree differs from what is committed and
 pushed (the release is tagged at the pushed main). Then it attaches the files under the names the README's download
-links use (Matter.and.Memory.epub, Matter.and.Memory.pdf).
+links use (Thirty.Years.of.Psychical.Research.epub, Thirty.Years.of.Psychical.Research.pdf).
 
 The notes file is the release description, in Markdown. Its "Files" list should give the PDF's page count, which this
 script prints.
@@ -29,8 +29,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BUILD = ROOT / "build"
-NAME = "Matter and Memory"            # build/NAME.epub
-ASSET = "Matter.and.Memory"          # the file names on the release
+NAME = "Thirty Years of Psychical Research"            # build/NAME.epub
+ASSET = "Thirty.Years.of.Psychical.Research"          # the file names on the release
 STEPS = []                              # scripts that write committed files, run after the EPUB is built
 WORKLISTS = []                          # proofreading lists whose disagreements must be at zero
 EXTRA = []                      # further build files attached to the release, by extension
