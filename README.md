@@ -101,8 +101,9 @@ traced.
 
 You'll need Python 3 and Pillow. The PDF needs [WeasyPrint](https://weasyprint.org), and checking needs
 [EPUBCheck](https://www.w3.org/publishing/epubcheck/). Remaking the readings of the scan needs macOS (for Apple
-Vision), OpenJPEG and the page images of the three copies (see `scripts/read_scan.py` and
-`scripts/read_witnesses.py`).
+Vision), OpenJPEG, and the page images and OCR of the three copies from the Internet Archive (see `scripts/read_scan.py`,
+`scripts/read_witnesses.py` and `docs/plan.md`). Their readings and the settled text are already in `proofreading/`, so
+the steps from `layout.py` on need none of them.
 
 ```sh
 python3 scripts/reconcile.py     # the six readings compared and settled
@@ -118,7 +119,7 @@ epubcheck "build/Thirty Years of Psychical Research.epub"   # the official valid
 ### What's where
 
 ```
-original/        the scan, its OCR (the Internet Archive's hOCR) and its page numbers; witnesses/: the two other copies
+original/        the scan, its OCR (the Internet Archive's hOCR) and its page numbers
 artwork/         the cover, and the figures cut from the scan (scripts/figures.py)
 scripts/
   read_scan.py         the Apple Vision reading of every page
