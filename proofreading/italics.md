@@ -73,9 +73,10 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 40 | A |  |  |
 | 40 | S |  |  |
 | 40 | P |  |  |
-| 40 | Phénomènes métapsychiques d’autrefois, A |  |  |
+| 40 | Phénomènes métapsychiques d’autrefois, A |  | drop |
 | 40 | S |  |  |
 | 40 | P |  |  |
+| 40 | Phénomènes métapsychiques d’autrefois |  | keep |
 | 41 | possession |  |  |
 | 41 | Histoire du merveilleux |  |  |
 | 41 | animal magnetism |  |  |
@@ -472,7 +473,7 @@ By scripts/find_italics.py from the slant of each word. Mark a wrong row `drop`,
 | 123 | S |  |  |
 | 123 | P |  |  |
 | 124 | exactly |  |  |
-| 124 | M |  |  |
+| 124 | M |  | drop |
 | 124 | S |  |  |
 | 124 | P |  |  |
 | 124 | J |  |  |

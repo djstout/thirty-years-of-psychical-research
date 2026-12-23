@@ -28,10 +28,13 @@ PROOFREADING = [
     (242, 'eKteivarai for énreireTai.', 'εκτειναται for ἐκτείνεται.'),
     (160, 'from Fred •', 'from Fred ...'),
     (200, 'the heart. • • • Give', 'the heart. ... Give'),
+    (338, 'at 9. 30,', 'at 9.30,'),
+    (94, 'qu’on dit:', 'qu’on dît:'),
     # the book's misprints (proofreading/book-errors.md)
     (246, '(Eric Rorn-', '(Eric Korn-'),
     (325, 'The appara-', 'The appari-'),
     (364, 'utiliorquam', 'utilior quam'),
+    (95, 'Il se sauva. Moilère,', 'Il se sauva. Molière,'),
     (607, 'andozi di nuovo, ando ad applicicarsi', 'andosi di nuovo, ando ad applicarsi'),
     (378, 'Mme. de’ E., a somnam', 'Mme. de’E., a somnam'),
     (378, 'Mme. de’ E., without', 'Mme. de’E., without'),

@@ -235,16 +235,29 @@ HAND_LINES = {106: [(11, 17)], 107: [(18, 34)], 108: [(0, 19), (44, 57)], 109: [
               111: [(17, 33), (38, 54)], 112: [(4, 58)], 117: [(0, None)], 153: [(12, 26)], 210: [(18, 27)],
               211: [(2, 16)], 214: [(7, 19)], 250: [(24, 39)], 251: [(17, 29)], 256: [(18, 27)],
               278: [(28, 34), (36, 51)], 397: [(33, 41)], 545: [(2, 2)]}
-# Pages whose notes the space above them does not show: PDF page -> the line the notes begin at. Checked on the scan.
-NOTES_AT = {}
+# Pages whose notes the space above them does not show: PDF page -> the beginning of the line the notes begin at.
+# Checked on the scan.
+NOTES_AT = {40: "ou la stigmatisée", 53: "William Crookes, 1896", 118: "who was right 7 times",
+            131: "work of Mrs. Mary Eddy"}
+# Note lines that look set in but carry on their paragraph (a wide space in the line): (page, the line's beginning)
+NOTE_RUN_ON = [(530, "Les dernières séances")]
+# Stanzas the readings run together (the space between them is not kept): (page, the first line's beginning)
+STANZA_BEFORE = [(94, "Fatalité, lion"), (95, "Je n’ai pas réussi"), (95, "Après moi vint"), (95, "Il vint dans ce grand"),
+                 (95, "Il se sauva"), (95, "Mais que ce soit"), (95, "Tu n’es dompté"), (96, "Rentre dans ton silence")]
+# Lines of verse set in further than the rest of their stanza: (page, the line's beginning)
+VERSE_SET_IN = [(95, "Et Crésus"), (96, "Mais que l’âme"), (96, "Crocheter l’immense"), (96, "Par dessus l’épaule")]
 # Verse set flush left, its turnovers set in: PDF page -> (first line, last line). Checked on the scan.
 VERSE_AT = {}
 # Body text set beside a figure, so in from the left edge: PDF page -> (first line, last line). Checked on the scan.
 BESIDE_FIGURE = {151: (5, 14)}
 # Lines that carry on their paragraph though the line above seems to end one, and lines that begin one though their
 # indent reads too small: (PDF page, start of the line). Each checked on the scan.
-CARRY_ON = []
-NEW_PARAGRAPH = []
+CARRY_ON = [(35, "(1847-1872)")]
+NEW_PARAGRAPH = [(29, "4. Five hundred"), (41, "2. Knowledge"), (41, "3. Knowledge"), (41, "4. Knowledge"), (41, "5. Suspension")]
+# lines set in like verse that are prose: the turnovers of a numbered list's hanging indent, a line of narrative
+# between two poems: (page, the line's beginning)
+PROSE_LINES = [(29, "in Rome."), (29, "cupboard."), (29, "of 180 miles"), (35, "(1847-1872)"), (41, "not expressed;"),
+               (41, "ability to speak"), (96, "The Shadow of the Tomb")]
 GATHERING_MARK = re.compile(r"[A-ZА-Я]{1,2}\s?2?")
 MARK = r"(?:[*°®•†‡§¶‘]|\d{1,2})"     # ‘: a superior 1 the readings took for a quotation mark
 # note lines whose superior figure the readings took for a quotation mark or dropped: (page, as read) -> as printed
@@ -271,6 +284,27 @@ NOTE_MARKS = {
     (559, "“A. S. P., November"): "2A. S. P., November",
     (193, "XP. S. P. R."): "1P. S. P. R.",
     (265, "According to the Latin"): "1According to the Latin",
+    (40, "I endeavoured"): "1I endeavoured",
+    (89, "I have just received"): "1I have just received",
+    (110, "“The bibliography"): "1The bibliography",
+    (124, "M. S. P., 1897"): "1A. S. P., 1897",
+    (149, "XI do not give"): "1I do not give",
+    (161, "“If the original"): "1If the original",
+    (182, "Von R. Tischner"): "1Von R. Tischner",
+    (196, "“Some recent scripts"): "1Some recent scripts",
+    (201, "“La suggestion mentale et l’action"): "1La suggestion mentale et l’action",
+    (248, "Important monographs"): "1Important monographs",
+    (281, "“C. Richet, Presidential"): "1C. Richet, Presidential",
+    (302, "It has been necessary to abridge"): "1It has been necessary to abridge",
+    (437, "I have not published"): "1I have not published",
+    (482, "XU occultisme"): "1L’occultisme",
+    (490, "I claim here"): "1I claim here",
+    (504, "“To judge"): "1To judge",
+    (512, "” When an experiment"): "1When an experiment",
+    (525, "I make a point"): "1I make a point",
+    (535, "xThese notes"): "1These notes",
+    (596, "“Although such"): "1Although such",
+    (643, "In order to make this"): "1In order to make this",
 }
 NOTE_START = re.compile(rf"^{MARK}(?:\s+(?=\S)|(?=[A-ZÀ-Ý“‘(”’]))")
 
@@ -372,6 +406,7 @@ def classify(p, lines, g, taken):
     beside = {j for j, (i, _, x) in enumerate(rows) if p in BESIDE_FIGURE and BESIDE_FIGURE[p][0] <= i <= BESIDE_FIGURE[p][1]}
     verse = {j for j, (i, _, x) in enumerate(rows) if x and x[0] - edge(x[1]) > VERSE_INDENT
              or p in VERSE_AT and VERSE_AT[p][0] <= i <= VERSE_AT[p][1]} - beside
+    verse -= {j for j, (i, l, x) in enumerate(rows) if any(p == q and l.strip().startswith(w) for q, w in PROSE_LINES)}
     flags = small_flags(rows, m, verse)
     body = [(x[0], x[1]) for j, ((i, l, x), s) in enumerate(zip(rows, flags)) if x and not s and j not in verse]
     edge = left_edge(body or [(r[2][0], r[2][1]) for r in rows if r[2]])
@@ -393,7 +428,7 @@ def classify(p, lines, g, taken):
                 any(NOTE_START.match(rows[k][1]) for k in range(j + 1, len(rows))):     # (after a colon: a quotation)
             notes_from = j
     if p in NOTES_AT:
-        notes_from = next(j for j, r in enumerate(rows) if r[0] == NOTES_AT[p])
+        notes_from = next(j for j, r in enumerate(rows) if r[1].lstrip().startswith(NOTES_AT[p]))
     for j in range(notes_from, len(rows)):
         flags[j] = True
     out, prev_line, prev_short = {}, "", False
@@ -600,6 +635,8 @@ def main():
                     cur[1] = cur[1].rstrip() + NOTE_LINE + "| " + l.strip()
                 elif cur and cur[0] == "note" and cur[1].rsplit(NOTE_LINE, 1)[-1].startswith("| "):
                     cur[1] = cur[1].rstrip() + NOTE_LINE + l.strip()        # the prose again after the verse
+                elif cur and cur[0] == "note" and ind > 20 and not any(p == q and l.startswith(w) for q, w in NOTE_RUN_ON):
+                    cur[1] = cur[1].rstrip() + NOTE_LINE + l.strip()        # a new paragraph within the note
                 elif cur and cur[0] == "note":
                     cur[1] = join_lines(cur[1], l, words)
                 else:
@@ -611,7 +648,10 @@ def main():
                 if re.match(r"[a-z]", l) and out and out[-1].startswith("| "):      # a turnover
                     out[-1] += " " + l.strip()
                 else:
-                    out.append("| " + l.strip())
+                    if any(p == q and l.strip().startswith(w) for q, w in STANZA_BEFORE):
+                        out.append("|")                                     # a stanza ends
+                    em = "\u2003" if any(p == q and l.strip().startswith(w) for q, w in VERSE_SET_IN) else ""
+                    out.append("| " + em + l.strip())
                 first_on_page = False
                 continue
             # a line beginning in lower case carries on its paragraph, whatever its box says
