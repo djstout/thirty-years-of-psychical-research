@@ -79,7 +79,7 @@ def main():
 
     paras = []
     for n, t in text_files.items():
-        if n.endswith(("table.xhtml", "title.xhtml", "contents.xhtml", "epigraphs.xhtml", "about.xhtml")):
+        if n.endswith(("table.xhtml", "title.xhtml", "contents.xhtml", "epigraphs.xhtml", "dedication.xhtml", "about.xhtml")):
             continue
         t = re.sub(r'<div class="amulet".*?</div>', "", t, flags=re.S)          # Pascal's amulet: lines, not paragraphs
         t = re.sub(r"</table>\s*</div>\s*<p", '</table></div><p class="after-table"', t)
