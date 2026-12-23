@@ -141,7 +141,7 @@ Experimental method is relatively easy, whereas the method of observation is ext
 Spiritualists have intermingled religion and science to the great detriment of the latter.
 Not that I would blame the efforts of spiritualists; that would be gross ingratitude. While official science, followed by the immense majority of the public, rejected disdainfully without examination, and often with obvious ill-will, the work of Crookes, A. R. Wallace, and Zöllner, the spiritualists took up the facts and set to work upon them. But instead of making them matters of science, they made them matters of religion. They carried on their séances in a mystical atmosphere, with prayers; speaking of moral regeneration; preoccupied with mysteries; convinced that they were conversing with the dead; and losing themselves in infantile discursiveness. They refused to see that metapsychic facts are of the present, not of the beyond, for perhaps there is no beyond. “The beyond” has been their ruin, and they have lost themselves in puerile theology and theosophy.
 When a historian studies the Capitularies of Charlemagne, he is not thinking of the beyond; when a physiologist is measuring the muscular contractions of a frog he says nothing about ultraterrestrial spheres; when a chemist determines the amount of nitrogen in lecithin he says nothing about human survival. Metapsychics must be treated after the same manner, without dreams about ethereal worlds or psychic emanations; we must remain on the earth, take all theory soberly, and only consider humbly whether the phenomenon studied is true, without seeking to deduce the mysteries of past or future existences.
-For instance, when we are studying cryptesthesia and seeking to discover whether a sensitive will give the name we are thinking of, without any indication on our part, our whole attention should be vigilantly concentrated on giving absolutely no sign whatever, and on comparing the letters given by the subject with those in the name thought of according to the mathematical probability of 1: 25, since there are twenty-five letters in the alphabet. 1 If we are studying telekinesis, the limbs of the medium must be
+For instance, when we are studying cryptesthesia and seeking to discover whether a sensitive will give the name we are thinking of, without any indication on our part, our whole attention should be vigilantly concentrated on giving absolutely no sign whatever, and on comparing the letters given by the subject with those in the name thought of according to the mathematical probability of 1 : 25, since there are twenty-five letters in the alphabet. 1 If we are studying telekinesis, the limbs of the medium must be
 [1] The French alphabet has twenty-five letters only.
 
 <!-- Page 34 -->
@@ -549,8 +549,8 @@ Thus the work of analysis, demanding most scrupulous care, will be to examine wh
 ### 2. Chance and Mathematical Probability in Metapsychic Facts
 In experiments on lucidity two cases arise: sometimes a combination having a probability = P, that appears spontaneously; or the same combination having the same probability, but arising on demand. The evidential value in these two cases is not the same, and serious errors arise if this distinction is not observed.
 I ask Andrée: “What is the name of the person who wrote me this morning the letter I have in my wallet?” She answers, “It is the name of a flower—Marguerite.” Now the name is not Marguerite, but Helen. I suddenly remember having received a letter which I left at home that was signed Marguerite in large letters. I was not thinking of this letter. How is the probability to be calculated?
-If I had put the question having the letter from Marguerite in my wallet, the experiment would have been conclusive and the theory of probabilities would have had free play. It would have sufficed to know that there are about fifty very usual names, and the probability of a correct answer would then have been 1: 50, about the same as for a card drawn from a pack.
-But if I did not want the name Marguerite, conditions are changed. In the former case either of the two names would be correct; which reduces the probability at least to 2: 50. But it is necessary to go much further, for if another name had been given—Louise, Madeline, or Alice—might I not claim to have received yesterday a letter from Louise, one from Madeline the day before, and one from Alice three days ago? I am therefore hardly justified in saying that the experiment has been successful on a probability of 2: 50. An answer which is not a direct
+If I had put the question having the letter from Marguerite in my wallet, the experiment would have been conclusive and the theory of probabilities would have had free play. It would have sufficed to know that there are about fifty very usual names, and the probability of a correct answer would then have been 1 : 50, about the same as for a card drawn from a pack.
+But if I did not want the name Marguerite, conditions are changed. In the former case either of the two names would be correct; which reduces the probability at least to 2 : 50. But it is necessary to go much further, for if another name had been given—Louise, Madeline, or Alice—might I not claim to have received yesterday a letter from Louise, one from Madeline the day before, and one from Alice three days ago? I am therefore hardly justified in saying that the experiment has been successful on a probability of 2 : 50. An answer which is not a direct
 
 <!-- Page 76 -->
 
@@ -568,7 +568,7 @@ It is a terrible defect in metapsychic experiments that they can never be repeat
 + today’s successes can be repeated tomorrow. A particular medium may have given a series of good results on lucidity, and a few days later before a scientific committee every attempt to repeat a single one of these experiments may be a lamentable failure.
 This does not imply that we must give up experiment nor that we cannot use the mathematical theory of probability. We must begin experiment afresh. We need not imitate Don Quixote, who, having made his helmet, tested it by a heavy blow with his sword and broke it. He made another, but forebore to test it, lest it also should give way, and contented himself with it as it was.
 When a successful experiment has been made, we should not fear to repeat it, whether the result be to confirm or to invalidate it; on the contrary, we should apply some fresh test.
-As the number of successful experiments mounts up, the greater their value becomes. To take this instance of the names; it has been shown that the probability might be taken as 1: 50, but were actually 2: 50. Let us admit, for the reasons given above, that it might be 5: 50 or 1: 10. These odds against chance success are considerable, but not sufficient for a reliable conclusion; but if on ten successive days I obtain successful results, each having the probability of 1: 10, this amounts to odds probability of (1/10)¹⁰, which is moral certainty.
+As the number of successful experiments mounts up, the greater their value becomes. To take this instance of the names; it has been shown that the probability might be taken as 1 : 50, but were actually 2 : 50. Let us admit, for the reasons given above, that it might be 5 : 50 or 1 : 10. These odds against chance success are considerable, but not sufficient for a reliable conclusion; but if on ten successive days I obtain successful results, each having the probability of 1 : 10, this amounts to odds probability of (1/10)¹⁰, which is moral certainty.
 However, though we never get an uninterrupted series of successes, we can still use the calculus of probabilities, blending successes and failures by the classical formula for compounded probabilities:
 {formula} S!/(α! β!) × pᵅqᵝ
 where S is the number of trials in which there have been α successes on probability p, and β failures on probability q. Of course S = α + β.
@@ -593,7 +593,7 @@ Even without any intentional trickery there may be some error in the experiments
 At roulette all the niches are exactly equal, but if there is one a little larger than others, even the tenth of a millimeter, this imperceptible difference makes the calculus of probabilities inapplicable. On 360 trials, for instance, the number that is a little wider than others will come up twenty times instead of sixteen, as it should.
 The calculus of probabilities should be applied only when the experiments are unexceptionable.
 There is another reason for caution; some facts do not admit of calculation. Mrs. Green sees two young girls drowning, their hats floating on the water. At that moment two girls, one of them a niece that Mrs. Green had never seen, were drowned in Australia and their hats were seen floating on the water some hours after. The improbability could not possibly be put into figures.
-When Stella is asked the first name of G.’s son, and answers “Jean,” the probability may be considered comparatively easy to calculate. Is it? Am I to take all possible masculine names? There are about two hundred, about one hundred that are common, and perhaps thirty very common. According to the data chosen the probability will be 1: 200, or 1: 100 or 1: 30. Moreover, I must presume that there was not the slightest gesture of a stop at the letter J by the person running over the alphabet.
+When Stella is asked the first name of G.’s son, and answers “Jean,” the probability may be considered comparatively easy to calculate. Is it? Am I to take all possible masculine names? There are about two hundred, about one hundred that are common, and perhaps thirty very common. According to the data chosen the probability will be 1 : 200, or 1 : 100 or 1 : 30. Moreover, I must presume that there was not the slightest gesture of a stop at the letter J by the person running over the alphabet.
 In fine, we may use the calculus of probabilities; but with caution, for it facilitates over-bold statements.
 Further, it is a curious fact that calculation of probabilities seldom produces definite conviction; by a kind of half-justified instinct people refuse to admit inferences that are not evident at first sight.
 ### 3. Concerning Errors of Observation
@@ -944,13 +944,13 @@ It was always found that the number of successes was slightly in excess of the p
 
 + exceeding 100 on any day, there were 315 successes against a probable 280, the number of guesses being 1,132. This is still inconclusive.
 By experiments made in England by the same method with 17,653 guesses there were 4,760 successes, exceeding the probable number by 347. This is more distinctive, but still not very convincing. It seems possible, however, to distinguish persons possessed of more or less lucidity by this means.
-My friends G. F. and H. F. were certainly slightly sensitive. Working with the divining-rod when the odds were 1: 8, 1: 6, and 1: 48, we had the results stated below on five trials:
-| i: 8 i: 6 i: 48
-| 1st trial. Success. Failure. Failure.
-| 2d trial. Success. Failure. Failure.
-| 3d trial. Success. Success. Success.
-| 4th trial. Success. Failure. Failure.
-| 5th trial. Success. Success. Success.
+My friends G. F. and H. F. were certainly slightly sensitive. Working with the divining-rod when the odds were 1 : 8, 1 : 6, and 1 : 48, we had the results stated below on five trials:
+{th}  | *1 : 8* | *1 : 6* | *1 : 48*
+{tr} 1st trial | Success. | Failure. | Failure.
+{tr} 2d trial | Success. | Failure. | Failure.
+{tr} 3d trial | Success. | Success. | Success.
+{tr} 4th trial | Success. | Failure. | Failure.
+{tr} 5th trial | Success. | Success. | Success.
 Thus, the probability being 1 to 8, there were 5 successes on 5 trials. The probability of five consecutive successes is only 1 in 32,000. Cryptesthesia in this case is a moral certainty.
 On the other hand, A. P. and myself, who neither of us have any lucidity, operating side by side with G. F. and H. F., obtained:
 1. Success, failure, failure.
@@ -958,31 +958,23 @@ On the other hand, A. P. and myself, who neither of us have any lucidity, operat
 3. Failure, failure, failure.
 4. Failure, failure, failure.
 Showing no appreciable difference between the probable number and that actually obtained, quite different from the results by G. F. and H. F.
-A later series of trials made simultaneously by B., by S., and by myself with cards seen by no one, B. had 5 failures, I had 1 success, and S., who has mediumistic powers, had 2 successes. The compounded probability on two successes (each having the simple probability of 1: 52) is 1: 250.
+A later series of trials made simultaneously by B., by S., and by myself with cards seen by no one, B. had 5 failures, I had 1 success, and S., who has mediumistic powers, had 2 successes. The compounded probability on two successes (each having the simple probability of 1 : 52) is 1 : 250.
 We cannot enter into all the details given in Sir William Barrett’s report (Proc. S. P. R., Experimental Telepathy, Phantasms of the Living, i, 20-29; i, 47-65); but the importance of Sir Oliver Lodge’s experiment with young girls who were neither
 
 <!-- Page 107 -->
 
 + hypnotized nor mediums demands mention. 1 Mr. Malcolm Guthrie made the arrangements for the experiment, which was on the reproduction of drawings. In one instance the drawing to be guessed was the Union Jack, which was reproduced without hesitation.
 The conditions were perfect; and twenty years later Sir Oliver writes: “I declare positively that the experiment was entirely conclusive, and I have had no subsequent doubt of its validity.”
-218 trials were made by six persons, the probability being 1: 6. In 54 guesses Mrs. H. and Mrs. B., both of whom had some vague mediumistic power, had 22 successes, the probable number being 10 on chance alone. The four other persons in 162 trials had 45 successes against a probable 32; the ratio of the actual number to the probable one being 220 for Mrs. H. and Mrs. B., and 140 for the other four persons.
+218 trials were made by six persons, the probability being 1 : 6. In 54 guesses Mrs. H. and Mrs. B., both of whom had some vague mediumistic power, had 22 successes, the probable number being 10 on chance alone. The four other persons in 162 trials had 45 successes against a probable 32; the ratio of the actual number to the probable one being 220 for Mrs. H. and Mrs. B., and 140 for the other four persons.
 In an experiment made by Mr. Herdmann, a Cambridge professor, the results were:
-| Actual drawing.
-| Red.
-| Yellow.
-| R.
-| E.
-| Right-angled triangle.
-| Tetrahedron.
-| Five of clubs.
-| As guessed.
-| Red.
-| Golden color.
-| R.
-| E.
-| Isosceles triangle.
-| Pyramids of Egypt.
-| Five of spades.
+{th} *Actual drawing.* | *As guessed.*
+{tr} Red. | Red.
+{tr} Yellow. | Golden color.
+{tr} R. | R.
+{tr} E. | E.
+{tr} Right-angled triangle. | Isosceles triangle.
+{tr} Tetrahedron. | Pyramids of Egypt.
+{tr} Five of clubs. | Five of spades.
 Such experiments are very cogent. So likewise are those given by Ochorowicz in his excellent book on Mental Suggestion, which all should read who desire to take note of the many precautions that should be taken to eliminate causes of error.
 At Brighton in 1882, with G. A. Smith as percipient, Ed. Gurney and Myers obtained very remarkable results which the strange subsequent denials of Mr. Smith do not invalidate (Proc. S. P. R., viii, 536). 2
 [+] 10. Lodge, Nature, xxx, 145, and The Survival of Man, French translation, 1912, p. 26.
@@ -990,55 +982,31 @@ At Brighton in 1882, with G. A. Smith as percipient, Ed. Gurney and Myers obtain
 
 <!-- Page 108 -->
 
-| Name thought of.
-| Barnard.
-| Bellairs.
-| Johnson.
-| Regent Street.
-| Rembrandt Street.
-| Regent Street.
-| Hobhouse.
-| Hanter.
-| Regent Street.
-| Black.
-| Drack.
-| Blacke.
-| Queen Anne.
-| Quechy.
-| Queen.
-| Wissenschaft.
-| Wissie.
-| Wisenaft.
+{th} *Name thought of.* | *First answer.* | *Second answer.*
+{tr} Barnard. | Harland. | Barnard.
+{tr} Bellairs. | Hamphreys. | Ben Nevis.
+{tr} Johnson. | Jobson. | Johnson.
+{tr} Regent Street. | Rembrandt Street. | Regent Street.
+{tr} Hobhouse. | Hanter. | Regent Street.
+{tr} Black. | Drack. | Blacke.
+{tr} Queen Anne. | Quechy. | Queen.
+{tr} Wissenschaft. | Wissie. | Wisenaft.
 More recently Sir Oliver Lodge, experimenting with the Misses de Lyro, found that they had a curious joint sensitiveness. They held each other’s hands. The detail is given in The Survival of Man, pp. 44-45, and strictly speaking something not quite amounting to cryptesthesia might be admitted, not fraud, but a transmission by contact, a transposition of sensibility—a phenomenon very much akin to cryptesthesia. And “the guesses changed from ‘frequently correct’ to ‘quite wild,’ directly the knuckles or finger-tips or any part of the skin of the two hands ceased to touch. It was almost like the breaking of an electric circuit” (p. 45).
 It is to be noted that the answers were given very quickly, even for somewhat complicated figures. The number thought of, “3,145,” was given very rapidly as 3,146. The number being 715, the answer was “714; no, 715.” Nevertheless, and notwithstanding the authority of Lodge, I think these very interesting experiments fundamentally different from those in which there is no contact.
 In some good experiments by F. L. Usher and Burt, with themselves as percipients (they not being sensitives in the ordinary acceptation of the word), they verified that the guessing of a card was more nearly correct than chance would account for even when the operators were very far apart—London to Bristol (120 miles), and London to Prague (960 miles). On 60 trials the results were:
-| Actual
-| Probable number. number.
-| Complete successes.
-| . 4
-| 1. 1
-| Value of the card.
-| . 14
-| 4. 5
-| Colour of the card.
-| . 28
-| 30
+{th}  | *Actual number.* | *Probable number.*
+{tr} Complete successes | 4 | 1.1
+{tr} Value of the card | 14 | 4.5
+{tr} Colour of the card | 28 | 30
 At a smaller distance, in the same room, but full precautions
 
 <!-- Page 109 -->
 
 + being taken that no indication could be given by the agent, there were, on 36 trials:
-| Actual
-| Probable number. number.
-| Complete successes.
-| . 9
-| 0. 7
-| Value of the card.
-| . 15
-| 2. 7
-| Colour of the card.
-| . 20
-| 18
+{th}  | *Actual number.* | *Probable number.*
+{tr} Complete successes | 9 | 0.7
+{tr} Value of the card | 15 | 2.7
+{tr} Colour of the card | 20 | 18
 The totals are very satisfactory, for in 96 trials the number of successes was 13 against a probable number of only 2; while for the value of the card chosen the successes were 29 when chance alone would have indicated 7. 1
 The fact that in the case of the colour of the card the actual successes and the probable successes were both 48 shows that the experiments were very well conducted. Other experiments have been made with drawings; some of these are interesting but do not lend themselves to a calculation by probabilities. We shall return to these when speaking of clairvoyance by sensitives.
 An important paper on lucidity was presented at Königsberg in 1913 as an inaugural address by Max. Hoppe (Ueber Hellsehen, Berlin, Haussmann, 1916). His analysis of cases of lucidity as applied to guessing of cards and numbers is methodical and detailed. He establishes that even when operating with sensitive subjects, the proof is not rigorously exact, which I readily grant; but it must also be admitted that definite proof of cryptesthesia is not to be reached by this kind of experiment. Mediums and somnambulists dislike these tests which do not move their sensitive faculties like an automobile accident or a fire. Nevertheless his criticism is acute. He criticizes my own experiments on Léonie with justice; I had, however, no need to wait for this criticism to admit their very moderate value. Nor does he admit the lucidity of Mr. Reese. On this point, however, his objections seem to me valueless. He made experiments with one single person with negative results, but that proves nothing whatever. In short Mr. Hoppe confines himself to criticism (quite legitimate criticism) of my old experiments in 1884. I think he would find it difficult to maintain his position in view of my later experiments and those of the large number of men of science who have made a study of lucidity.
@@ -1047,30 +1015,14 @@ An important paper on lucidity was presented at Königsberg in 1913 as an inaugu
 <!-- Page 110 -->
 
 Dr. Blair Thaw of New York, experimenting with Miss Thaw, has obtained very clear cases of cryptesthesia applied to colours, the telepathic mental suggestion being very evident (Hyslop, Science and a Future Life, pp. 25-30).
-| Colour thought of.
-| Light red.
-| Green.
-| Yellow.
-| Light yellow.
-| Dark red.
-| Dark blue.
-| Orange.
-| First answer.
-| Light red.
-| Green.
-| Blue.
-| Light yellow.
-| Blue.
-| Orange.
-| Green.
-| Second answer.
-| Light red.
-| Light red.
-| Yellow.
-| Yellow.
-| Dark red.
-| Dark blue.
-| Heliotrope.
+{th} *Colour thought of.* | *First answer.* | *Second answer.*
+{tr} Light red. | Light red. | Light red.
+{tr} Green. | Green. | Light red.
+{tr} Yellow. | Blue. | Yellow.
+{tr} Light yellow. | Light yellow. | Yellow.
+{tr} Dark red. | Blue. | Dark red.
+{tr} Dark blue. | Orange. | Dark blue.
+{tr} Orange. | Green. | Heliotrope.
 The Misses Wingfield, who certainly have remarkable mediumistic powers, made a series of 400 experiments which would be equivalent to demonstration if there be no defect in the method—a point on which I am not able to judge.
 In 400 trials the probable number of successes is 4; the number obtained by thought-reading was 27. In 21 cases the digits were reversed. The odds against both results are very large, and the number of successes amounts to a moral certainty that a cause other than chance was in play (Ph. of the L., ii, 653, 669). But were the experiments unexceptionable?
 Miss Lindsay and Mr. Shilton also had a number of successes far higher than the probable number (A. S. P., 1909, xix, 123). 1
@@ -1081,102 +1033,59 @@ One subject experimented on by Lombroso had his eyes and ears completely sealed 
 <!-- Page 111 -->
 
 + for him to read. The first word was Margharita; he wrote Maria and then Margharita. Amore was written; he wrote Moirier, then Amore. Andrea was written; he wrote Andrea.
-Dr. J. Ch. Roux, while a student, made some unexceptionable experiments with a pack of 32 cards, definitely evidential of cryptesthesia. He had 5 complete successes, the compounded probability being 1: 3000.
+Dr. J. Ch. Roux, while a student, made some unexceptionable experiments with a pack of 32 cards, definitely evidential of cryptesthesia. He had 5 complete successes, the compounded probability being 1 : 3000.
 In another series of 81 trials he had 54 successes, as against 20 if due to chance alone. There were also 8 successes when chance would have given 1 only (A. S. P., iii, 1893, 295).
 A schoolmaster whose name is not given made an experiment with a class, not with cards, but with six letters. In 7 experiments of 30 trials each with several scholars at the same time, the probable number was 594 °, say 990; the number of vowels indicated by the percipients was 1050, slightly, but only slightly, in excess of the chances. However, in all 7 experiments there was some excess.
-| Probable result.
-| Actual result.
-| 180
-| 196
-| 170
-| 180
-| 150
-| 154
-| 140
-149
-40
-44
-175
-179
-135
-148
-The probability of excess over the single probabilities being ½, it follows that the probability that there would be an excess of ½ in 7 trials is, say 1: 128.
+{th} *Probable result.* | *Actual result.*
+{tr} 180 | 196
+{tr} 170 | 180
+{tr} 150 | 154
+{tr} 140 | 149
+{tr} 40 | 44
+{tr} 175 | 179
+{tr} 135 | 148
+The probability of excess over the single probabilities being ½, it follows that the probability that there would be an excess of ½ in 7 trials is, say 1 : 128.
 If instead of taking the whole of the 39 trials, we take only the first 12, the result is much higher.
-| Probable result.
-| 108
-| 102
-| 90
-| 84
-| 24
-| 105
-| 81
-| Actual result.
-| 129
-| 109
-| 105
-| 86
-| 32
-| 110
-| 90
+{th} *Probable result.* | *Actual result.*
+{tr} 108 | 129
+{tr} 102 | 109
+{tr} 90 | 105
+{tr} 84 | 86
+{tr} 24 | 32
+{tr} 105 | 110
+{tr} 81 | 90
 being 661 against a probable 594.
 
 <!-- Page 112 -->
 
 An experiment in telepathy with cards on a little girl of thirteen by Oliver Lodge gave some interesting results. We will quote only those in which the father of the child did not see the card (Report on a case of telepathy; J. S. P. R., May, 1913, 103).
-| Card drawn.
-| Card named.
-| Five of diamonds.
-| Five of clubs.
-| Four of hearts.
-| Two of hearts.
-| Four of hearts.
-| Three of hearts.
-| Four of hearts.
-| Four of hearts.
-| Ace of hearts.
-| Ace of hearts.
-| King of diamonds.
-| An eight.
-| King of diamonds.
-| A king.
-| King of diamonds.
-| King of clubs.
-| King of diamonds.
-| King of hearts.
-| Ten of diamonds.
-| Ten of diamonds.
-| Ace of diamonds.
-| Two of clubs.
-| Three of diamonds.
-| Four of spades.
-| Three of spades.
-| Two of hearts.
-| Three of spades.
-| Four of spades.
-| Three of spades.
-| Two of spades.
-| Three of spades.
-| Two of hearts.
-| Knave of clubs.
-| Picture card.
-| Knave of clubs.
-| Knave of clubs.
-| Ten of clubs.
-| Picture card.
-| Ten of clubs.
-| A six.
-| Ten of clubs.
-| Nine of clubs.
-| Ten of hearts.
-| An eight.
-| Ten of hearts.
-| Picture card.
-| Ten of hearts.
-| A seven.
-| Ten of hearts.
-| Heart.
-| Ten of hearts.
-| Ten of hearts.
+{th} *Card drawn.* | *Card named.*
+{tr} Five of diamonds. | Five of clubs.
+{tr} Four of hearts. | Two of hearts.
+{tr} Four of hearts. | Three of hearts.
+{tr} Four of hearts. | Four of hearts.
+{tr} Ace of hearts. | Ace of hearts.
+{tr} King of diamonds. | An eight.
+{tr} King of diamonds. | A king.
+{tr} King of diamonds. | King of clubs.
+{tr} King of diamonds. | King of hearts.
+{tr} Ten of diamonds. | Ten of diamonds.
+{tr} Ace of diamonds. | Two of clubs.
+{tr} Three of diamonds. | Four of spades.
+{tr} Three of spades. | Two of hearts.
+{tr} Three of spades. | Four of spades.
+{tr} Three of spades. | Two of spades.
+{tr} Three of spades. | Two of hearts.
+{tr} Knave of clubs. | Picture card.
+{tr} Knave of clubs. | Knave of clubs.
+{tr} Ten of clubs. | Picture card.
+{tr} Ten of clubs. | A six.
+{tr} Ten of clubs. | Nine of clubs.
+{tr} Ten of hearts. | An eight.
+{tr} Ten of hearts. | Picture card.
+{tr} Ten of hearts. | A seven.
+{tr} Ten of hearts. | Heart.
+{tr} Ten of hearts. | Ten of hearts.
 It is very instructive that the child succeeded well when the card had been seen by Lodge, and failed when he had not seen it; so that Lodge is inclined to think (without expressly saying so), that the case was one of telepathy and not of lucidity, in other words, that the cryptesthesia was the result of mental transmission.
 The experiments of Mr. Henry Rawson with drawings are quite conclusive and would involve absolute certainty of telepathic cryptesthesia if there were no defect in the experiment,
 
@@ -1198,19 +1107,18 @@ It is as well to note that some persons are better endowed with the faculty than
 The excess over probability is considerable, but some reserves must be made in regard to this plan of choosing only the best of the experiments. 1
 We cannot follow out the very lengthy details given by Mr. Coover. In spite of all his efforts his own results actually prove a slight, though very slight, degree of something more than chance in guesses at a card drawn, whether it be due to telepathy or to lucidity.
 Pickmann, who gave public séances in thought-reading, probably by muscular indications from the person whose hand he held, possibly had some degree of cryptesthesia. He seems to have given a very successful exhibition of mental suggestion to Lombroso. 2
-He came to visit me one day, and I tried an experiment that seems unexceptionable. While Pickmann was in another room I spread an entire pack of 52 cards on the table. I chose one of these cards at random, looking at it closely but without touching it, and endeavouring to visualize it. I then fetched Pickmann from the next room, and placing him with his back to the cards asked him to name the card I had thought of. He succeeded at the first trial, 1: 52, which pleased us both. But three further trials failed.
+He came to visit me one day, and I tried an experiment that seems unexceptionable. While Pickmann was in another room I spread an entire pack of 52 cards on the table. I chose one of these cards at random, looking at it closely but without touching it, and endeavouring to visualize it. I then fetched Pickmann from the next room, and placing him with his back to the cards asked him to name the card I had thought of. He succeeded at the first trial, 1 : 52, which pleased us both. But three further trials failed.
 I will also mention, passim, another experiment, though it stands alone and chance may have had something to do with it.
 [+] ‘Experiments in Psychical Research, Stanford University (Calif). Analysé in P. S. P. R. par F. G. S. Schiller; November, 1916, xxx, 261-273.
 [2] Cited by Delanne (Gaz. litt., Turin, 1892), but being unable to refer to the original, I cannot say exactly under what conditions the experiment may have been made.
 
 <!-- Page 115 -->
 
-> + Fig. 1.-Three experiments by Mr. Guthrie and Miss Edwards. The drawings on the right are the reproductions of Mr. Guthrie’s original designs on the left. Miss Edwards’s eyes were bandaged, but she was too far away to see
-| anything even had this not been done.
 
 <!-- Page 116 -->
 
-That morning I had bought a pack of tarot cards in order to use them in card-guessing experiments. During the day Henry Ferrari came to see me. I said, “Let us try an experiment. Look carefully at one of these tarots; I will try to divine which you have looked at.” After a few moments, I said, without knowing why, “It is of peasants reaping or harvesting.” The card represented a skeleton holding a scythe. There was only one card with a scythe in the pack, and I had not looked through the pack.
++ That morning I had bought a pack of tarot cards in order to use them in card-guessing experiments. During the day Henry Ferrari came to see me. I said, “Let us try an experiment. Look carefully at one of these tarots; I will try to divine which you have looked at.” After a few moments, I said, without knowing why, “It is of peasants reaping or harvesting.” The card represented a skeleton holding a scythe. There was only one card with a scythe in the pack, and I had not looked through the pack.
+{figure 1} Fig. 1.—Three experiments by Mr. Guthrie and Miss Edwards. The drawings on the right are the reproductions of Mr. Guthrie’s original designs on the left. Miss Edwards’s eyes were bandaged, but she was too far away to see anything even had this not been done.
 It is to be regretted that studies of cryptesthesia in normal persons are so seldom made, both because the calculation of probabilities is very easy, and because it leads to the discovery of those who possess some degree of lucidity. But it must not be supposed that it is very easy to make unexceptionable experiments. On the contrary, the experiments are exceedingly delicate and certain rules must be observed:
 1. The agent must be absolutely motionless, be silent, and have his back turned to the percipient. This is fundamental.
 2. The choice of the number, the card, or the drawing must be made by pure chance.
@@ -1224,52 +1132,15 @@ These methods are not emotional or dramatic like experiments made with powerful 
 
 <!-- Page 117 -->
 
-| 1. Vegetable kingdom.
-| Oak,
-| Rose,
-| Mushroom,
-| Potatoes,
-| Field of wheat,
-| Palm-tree.
-| 2. Animal kingdom.
-| Fish,
-| Spider,
-| Horse,
-| Elephant,
-| Pigeon,
-| Flock of sheep.
-| 4. Manufactured objects.
-| Key,
-| Book,
-| Lamp,
-| Carriage,
-| Ship,
-| Gun.
-| 6. Historical pictures.
-| The Crucifixion,
-| Battle of Eylau,
-| Death of Cæsar,
-| The Pyramids,
-| Millet’s “Angelus,”
-| The Marriage at Cana.
-> The designs should be numbered from 1 to 36, and would be printed on 36 cards. The subjects chosen are such that no confusion is possible. In each group there would be two in blue, two in red, and two in yellow. Probability in choice would then be 1: 6 for the group, 1: 3 for the colour, and 1: 36 for the subject, and 1: 18 for group and colour combined.
-> Experiment would be made in the following manner:
-> 1. For telepathic lucidity. The teacher would draw one of the 36 cards, look at it attentively, mentally pronouncing the name. He would then ask every pupil to write down his guess at the card without any communication with those next him. This would be the first answer.
-> 2. For non-telepathic lucidity. One or two minutes after the first experiment, the teacher would draw one of the 36 cards, but would not look at it, so that no one would know what card had been drawn. The children would then write a second answer.
-> By repeating this experiment with 30 pupils for ten days, we should have 600 replies, which would be enough for some inference.
-> We hold such packs of cards at the Metapsychic Institute, Paris, at the disposal of any one who would consent to undertake this experiment.
-> Of course every answer must be included without any exception, and no opportunity must be given to the pupils to see the face of the teacher during the experiment for telepathic lucidity. The names of the children should be attached to their answers to ascertain those who may have exceptional powers.
-> M. Carré, a teacher at Oissery, was obliging enough to make this experiment. With telepathy, i. e., when he knew the card chosen (probability 1: 36), he obtained with 27 pupils, giving 1,215 answers, 31 successes, the probable number being 33. This result is entirely due to chance.
-> When the teacher did not know the card, the number of answers was 1,125, with 25 pupils, and there were 48 successes, the probable number being only 31. There were considerable differences between different pupils.
-> The probable number on 90 answers for each pupil being 2, there was one
+[+] 1. *Vegetable kingdom.* Oak, Rose, Mushroom, Potatoes, Field of wheat, Palm-tree. 2. *Animal kingdom.* Fish, Spider, Horse, Elephant, Pigeon, Flock of sheep. 3. *Celebrated men.* Æsop, Cæsar, Christopher Columbus, Napoleon, Charlemagne, President Carnot. 4. *Manufactured objects.* Key, Book, Lamp, Carriage, Ship, Gun. 5. *Anatomical.* Ear, Eye, Skeleton, Hand, Heart, Mouth and lips. 6. *Historical pictures.* The Crucifixion, Battle of Eylau, Death of Cæsar, The Pyramids, Millet’s “Angelus,” The Marriage at Cana. The designs should be numbered from 1 to 36, and would be printed on 36 cards. The subjects chosen are such that no confusion is possible. In each group there would be two in blue, two in red, and two in yellow. Probability in choice would then be 1 : 6 for the group, 1 : 3 for the colour, and 1 : 36 for the subject, and 1 : 18 for group and colour combined. Experiment would be made in the following manner: 1. *For telepathic lucidity.* The teacher would draw one of the 36 cards, look at it attentively, mentally pronouncing the name. He would then ask every pupil to write down his guess at the card without any communication with those next him. This would be the first answer. 2. *For non-telepathic lucidity.* One or two minutes after the first experiment, the teacher would draw one of the 36 cards, but would not look at it, so that no one would know what card had been drawn. The children would then write a second answer. By repeating this experiment with 30 pupils for ten days, we should have 600 replies, which would be enough for some inference. We hold such packs of cards at the Metapsychic Institute, Paris, at the disposal of any one who would consent to undertake this experiment. Of course every answer must be included without any exception, and no opportunity must be given to the pupils to see the face of the teacher during the experiment for telepathic lucidity. The names of the children should be attached to their answers to ascertain those who may have exceptional powers. M. Carré, a teacher at Oissery, was obliging enough to make this experiment. With telepathy, i. e., when he knew the card chosen (probability 1 : 36), he obtained with 27 pupils, giving 1,215 answers, 31 successes, the probable number being 33. This result is entirely due to chance. When the teacher did not know the card, the number of answers was 1,125, with 25 pupils, and there were 48 successes, the probable number being only 31. There were considerable differences between different pupils. The probable number on 90 answers for each pupil being 2, there was one
 
 <!-- Page 118 -->
 
-+ undeniable. The results are clear. Chance is not a factor in physical and chemical experiments; why should it be in metapsychic science? If an event takes place against odds of 1: 100,000 I shall not decide that it has come about by chance, and two or three equally unlikely events occurring give a certainty that there is some cause in action. The whole crux is that the experimental method should have been perfect. All our efforts should be concentrated on this.
++ undeniable. The results are clear. Chance is not a factor in physical and chemical experiments; why should it be in metapsychic science? If an event takes place against odds of 1 : 100,000 I shall not decide that it has come about by chance, and two or three equally unlikely events occurring give a certainty that there is some cause in action. The whole crux is that the experimental method should have been perfect. All our efforts should be concentrated on this.
 We conclude, therefore, from these experiments to which the calculus of probabilities can be applied, that lucidity or transmission of thought is a reality even among normal persons, without calling in hypnotism or spiritualism. In other words, there is a faculty of cognition other than the usual faculties; it exists in nearly all human beings, even those that seem least sensitive, but in these latter it is so slight as to be almost negligible.
 This faculty is more readily called into play by keen emotion or by some violent event than for the cognition of a number or a card, though by these means it may be made apparent to some small extent. In most non-sensitives it is so vague and so indistinct that it is difficult to verify, but by making a large number of experiments a trace of its existence can be found.
 It is probable that this cryptesthesia is often telepathic, but the telepathy is but one of its forms, perhaps the commonest. Experiments on normal persons indicate both telepathy and lucidity, and both are probable, however feeble and imperfect they may be. It follows that the thought of one man is mysteriously linked to that of others. We are not isolated, but are in some obscure connection with our fellows; there is some truth in the idea of what has been called the soul of the crowd. A current of sympathy or anger, of indignation or enthusiasm, powerful though undefinable, may lead to well-nigh unanimous who was right 7 times and two who were right 6 times. This would appear to provide material for interesting research.
-> M. Warcollier has suggested an ingenious proceeding—to utilize the old game of “meeting”: taking the 13 diamonds from the pack, lay them down back upwards without the face having been seen. The player who has not seen the diamonds takes 13 clubs in his hand and places one on each diamond. The probability of success, i. e., that both cards will be of the same value, is 1: 13. Interest may be given if the banker pays 13 pence at each success and receives a penny for each non-success. The play is fair and amusing. Would the problem be different according as the banker knows the diamond (telepathy), or does not know it (lucidity)? The club cards are seen by the player, the diamonds are not.
+> M. Warcollier has suggested an ingenious proceeding—to utilize the old game of “meeting”: taking the 13 diamonds from the pack, lay them down back upwards without the face having been seen. The player who has not seen the diamonds takes 13 clubs in his hand and places one on each diamond. The probability of success, i. e., that both cards will be of the same value, is 1 : 13. Interest may be given if the banker pays 13 pence at each success and receives a penny for each non-success. The play is fair and amusing. Would the problem be different according as the banker knows the diamond (telepathy), or does not know it (lucidity)? The club cards are seen by the player, the diamonds are not.
 
 <!-- Page 119 -->
 
@@ -1543,13 +1414,14 @@ One day Pierre Janet set her “travelling.” In her hypnotic sleep she went to
 <!-- Page 146 -->
 
 In fact my laboratory in the Rue Vauquelin caught fire at six that morning, November 15th, and was burnt out. 1
-| Fig. 2.—Rough sketch made from the description by Alice.
+{figure 2} Fig. 2.—Rough sketch made from the description by Alice.
 Léonie gave me one day a splendid example of lucidity, though it was accidental rather than experimental, and the details referred
 [1] There were two premonitions (or monitions, for the hour at which the dreams took place is not recorded). That night, between the 14th-15th of November, two of my most intimate friends, M. Ferrari and J. Héricourt, both dreamed, independently of each other, of flames and fire.
 
 <!-- Page 147 -->
 
 + to quite unimportant facts. Experimenting with her one evening, without success, with cards and numbers, I spoke to her of my friend J. P. Langlois and said, “What has happened to him?” She at once said somewhat disrespectfully, “He has burnt his paw. Why is he not more careful in pouring out?” “Pouring out what?” “A red liquor in a little bottle... his skin has blistered at once.” Nothing could have been more correct. Two hours before, J. P. Langlois, who was my chief laboratory assistant, in preparing some hypobromide of soda had poured out the bromine (the red liquor), too fast and some had gone on his hand and arm, making an extensive blister. Léonie could not have gone to the laboratory and no one had come from it to my house. I was then alone in Paris and had said nothing to any one about the accident that had happened two hours previously.
+{figure 3} Fig. 3.—The clock in Mr. C.’s house as sketched by P. Renouard.
 Dr. Backmann, of Kalmar, Sweden, observed a young girl, Alma L., who gave him many instances of lucidity in hypnotic sleep. One seems to indicate something more than lucidity. She was asked to go to the director-general of the pilot service at Stockholm, where she had never been. She saw the director sitting at his table, and described the room exactly. The order was then given her to take the bunch of keys that she had seen on the table and to place her hand on his shoulder to draw his attention. Alma declared that the director noticed her. Afterwards, the director, who had not the least suspicion that any experiment was being tried upon him, said that he was conscious of a strange feeling on the day and hour in question. He was busy at his table, when, without any kind of reason, his eyes fell on the bunch of keys near him on the table, which he was not accustomed to put there. He thought he saw a woman’s form. Thinking it to be the housemaid, he took no notice. But, on the fact being repeated, he called (to her) and got up to see what was the matter. Neither the servant nor any other had been in his room. He heard no noise nor perceived any movement of the keys (A. S. P., 1892, ii, 68).
 A man having been arrested for murder, one of Dr. Backmann’s subjects, Agda Olsen, described very exactly the house where the crime had been committed, and though she had never seen the murderer, said that he had a cicatrice on his right hand. The constable of Kalmar, Ljung, who had examined the accused, had not observed the cicatrice, and only after Dr. Backmann had told him did he verify the fact, resulting from an old abscess.
 
@@ -1578,27 +1450,20 @@ Alice, who is not a professional medium and has never been
 
 + hypnotized except by myself, has given me very good examples of lucidity.
 One day at the house of M. Héricourt, having made the sketch of a photograph frame chosen by him (shown in Fig. 4), to be submitted to Alice by me she said: “It is a locket (médaillon), an oval in a frame, the head of a man. He has braid on his chest, it is high-necked; it can be closed. There are six or seven lines of braid. He is not bareheaded, but wears a military cap which has three stripes. There are four stripes on the lower part of the sleeve, round it. It is the picture of some one who is thin, perhaps seated. I recognize him, but I cannot say who he is.”
-| Fig. 4.
-| FIG. 5.
-| Representing the sketch of the frame containing the second (Fig. 5).
-> Fig. 4 was placed in a thick sealed envelope. Alice saw Fig. 5, though this was not in the envelope, but was in the frame itself at M. Héricourt’s house. There were therefore two distinct phases in the cryptesthesia.
+{figure 4-5} Figs. 4 and 5.—Representing the sketch of the frame containing the second (Fig. 5). Fig. 4 was placed in a thick sealed envelope. Alice saw Fig. 5, though this was not in the envelope, but was in the frame itself at M. Héricourt’s house. There were therefore two distinct phases in the cryptesthesia.
 The description accords with the photograph of which only the frame had been sketched and placed in the sealed envelope submitted to Alice. This photograph which Héricourt had under his eyes when sketching the frame is of himself in uniform. Alice had never seen him in this attire, and did not know he had been an officer. If an inference can be drawn it would favour
 
 <!-- Page 151 -->
 
 + telepathy rather than lucidity. Alice seeing the former, thought in Héricourt’s mind, but not the sketch in the envelope.
-My eminent friend, Th. Ribot, editor of the Revue Philosophique, was present at another experiment with Alice. He brought a photograph in a thick envelope. I told Alice that it
-| was the photograph of a town. She said, “It is not a street only; it is a general view of a town, a certain house is the most prominent ob- ject. It was this house that they wanted to take more than the rest; it dominates the
-| Fig. 6. Fig. 7.
-| Sketch by Ferrari (Fig. 6) and reproduction by Alice (Fig. 7).
-rest. To get to the house one has to go upwards and turn round to the left.” The photograph (of Toledo) agrees closely with the description.
+My eminent friend, Th. Ribot, editor of the Revue Philosophique, was present at another experiment with Alice. He brought a photograph in a thick envelope. I told Alice that it was the photograph of a town. She said, “It is not a street only; it is a general view of a town, a certain house is the most prominent object. It was this house that they wanted to take more than the rest; it dominates the rest. To get to the house one has to go upwards and turn round to the left.” The photograph (of Toledo) agrees closely with the description.
+{figure 6-7} Figs. 6 and 7.—Sketch by Ferrari (Fig. 6) and reproduction by Alice (Fig. 7).
 The sketch above (Fig. 6) was given me by H. Ferrari who was not present. I did not know what was in the envelope, which was taken at random from among twenty others. The experiment is faultless and the reproduction very good (Fig. 7). Comment is needless, except that the conditions being unexceptionable the result must be due to cryptesthesia or to chance.
 
 <!-- Page 152 -->
 
-M. Hanriot handed me a lightly made sketch on triple folded paper in a closed envelope. I was absolutely ignorant of the nature of the drawing. Alice gave a confused description, but her words aroused the idea of a serpent. She said, “Interlaced curves along a stem, like an anchor.” I then thought of the imprint on the books published by d’A. A. Renouard, my great-grandfather, and drew it. Hanriot’s sketch was of a serpent. Drawing (a bunch of grapes) placed in an opaque envelope, the contents of
-| which I am ignorant of.
-> Drawing made by Alice. She made five drawings in succession (which I do not give here, brevitatis causa), each approaching nearer the final result.
+M. Hanriot handed me a lightly made sketch on triple folded paper in a closed envelope. I was absolutely ignorant of the nature of the drawing. Alice gave a confused description, but her words aroused the idea of a serpent. She said, “Interlaced curves along a stem, like an anchor.” I then thought of the imprint on the books published by d’A. A. Renouard, my great-grandfather, and drew it. Hanriot’s sketch was of a serpent.
+{figure 8} Fig. 8.—Drawing (a bunch of grapes) placed in an opaque envelope, the contents of which I am ignorant of. Drawing made by Alice. She made five drawings in succession (which I do not give here, *brevitatis causa*), each approaching nearer the final result.
 On January 24, 1888, I gave Alice three sketches unseen by myself:
 (A) A sword; she drew two fencing foils, together.
 (B) A drum; she said, “A hat.”
@@ -1610,24 +1475,15 @@ Eugénie, a professional somnambulist who sometimes gave good instances of lucid
 
 + horse’s head, the small head of a sheep or an ox. “The original was the head of a gazelle in outline. 1
 Further details would take up more space than this aspect of metapsychic phenomena warrants.
-These experiments with Eugénie and Alice are of special interest, for in them there is no question of telepathy or mental transmission; it is a matter of cryptesthesia. Even if one could imagine that the luminous rays could filter through opaque bodies,
-| FIG. 9.
-| Last drawing given by Alice for the bunch of grapes.
-such retinal hyperesthesia would be a modality of cryptesthesia. I will close this part of the subject with six examples:
-Sketch in closed envelope.
-A table.
-An anchor.
-A bottle.
-Knave of hearts.
-A sword.
-A hat and drum.
-| Description.
-| An oval and a stick (Eugénie).
-| A sword with cross handle (Eugénie).
-| A bird with head and neck (Eugénie).
-| A Maltese cross (Alice).
-| Foils (Alice).
-| A hat (Alice).
+These experiments with Eugénie and Alice are of special interest, for in them there is no question of telepathy or mental transmission; it is a matter of cryptesthesia. Even if one could imagine that the luminous rays could filter through opaque bodies, such retinal hyperesthesia would be a modality of cryptesthesia. I will close this part of the subject with six examples:
+{figure 9} Fig. 9.—Last drawing given by Alice for the bunch of grapes.
+{th} *Sketch in closed envelope.* | *Description.*
+{tr} A table. | An oval and a stick (Eugénie).
+{tr} An anchor. | A sword with cross handle (Eugénie).
+{tr} A bottle. | A bird with head and neck (Eugénie).
+{tr} Knave of hearts. | A Maltese cross (Alice).
+{tr} A sword. | Foils (Alice).
+{tr} A hat and drum. | A hat (Alice).
 ‘Experiments in Thought Transference, P. S. P. R., 1888, xii, 169-216.
 
 <!-- Page 154 -->
@@ -1635,7 +1491,7 @@ A hat and drum.
 Messrs. Schmoll and Mabire made one hundred and twenty-one trials with drawings, apparently under less exacting conditions, since the guesser was surrounded by persons who all knew the design to be reproduced by mental vision. Moreover, the sketch was not in a closed envelope, the paper being open, though the back of the subject was turned to it and the eyes closed. The results were occasionally very good; there were six very striking successes in the one hundred and twenty-one trials. This is beyond the limits of chance, though not very greatly.
 #### (b) Conclusions
 A close study of these instances of cryptesthesia, of which I could quote many more, no doubt will discover some that are not very conclusive. Some may be due to chance, and others to defective experiment; but there are so many that have been so carefully observed and with such scrupulous exactitude that doubt is impossible.
-Looking at the whole evidence, no one can imagine a great error lasting through a whole century, accepted by distinguished scientific men, admitted by sceptics, and passing a multitude of tests. Chances of 1: 1000 or 1: 10,000 do not continually recur in experimental work; and we are working against far more remote probabilities. The event against which there are real odds of 1: 1000 does not come to pass.
+Looking at the whole evidence, no one can imagine a great error lasting through a whole century, accepted by distinguished scientific men, admitted by sceptics, and passing a multitude of tests. Chances of 1 : 1000 or 1 : 10,000 do not continually recur in experimental work; and we are working against far more remote probabilities. The event against which there are real odds of 1 : 1000 does not come to pass.
 It has not been sufficiently considered that in daily life improbable events rarely happen. We evolve in a connected series of small and very likely events. The visits I receive, the letters I write, the persons I meet, and the news given to me are very rarely improbable. Probable and likely events rule our lives. It is a simple truism to say so, nevertheless it must be said.
 An inference must be drawn from this—we do not foresee the unlikely. Therefore when some unlikely event is indicated by monitory or premonitory cryptesthesia there must be a cause for it, and this cause is some unknown vibration received subconsciously.
 To take a concrete instance among hundreds, Mr. Fraser Harris sees mentally his wife talking to a beggar who is holding a broom. This is an unlikely event of which he would not have thought unless something had conveyed this image to his brain. It is absurd to refer it to chance. The case is analogous
@@ -1732,7 +1588,7 @@ Has your father travelled in the West?
 | (d) Did the accident take place on a bridge?
 | (e) Is it some time since the accident took place?
 | (f) Was he ill in consequence of the accident?
-Out of 420 persons, 105 answered the general question affirmatively, 10 had been in a railway accident, one of these only, on a bridge. None of the 420 answered “Yes” to all the questions, so that the probability is certainly less than 1: 420; but on the separate probability of each question, compounded for the whole, the figures come out as odds of 1 to 2,500,000,000; which amounts to moral certainty that chance could not have produced Mrs. Piper’s results. The method that I employed with Stella is simpler, but leads to the same conclusion—the results cannot be explained by chance if the conditions of experiment are strict, as I believe both mine and Hyslop’s to have been.
+Out of 420 persons, 105 answered the general question affirmatively, 10 had been in a railway accident, one of these only, on a bridge. None of the 420 answered “Yes” to all the questions, so that the probability is certainly less than 1 : 420; but on the separate probability of each question, compounded for the whole, the figures come out as odds of 1 to 2,500,000,000; which amounts to moral certainty that chance could not have produced Mrs. Piper’s results. The method that I employed with Stella is simpler, but leads to the same conclusion—the results cannot be explained by chance if the conditions of experiment are strict, as I believe both mine and Hyslop’s to have been.
 William James relates (Am. S. P. R., 1909, iii, 470) some experiments made with Mrs. Piper that seem to him to be
 [1] Chance coincidence and guessing in a mediumistic experiment (Proc. Am. S. P. R., August, 1919, xiii, 1-89).
 
@@ -1767,10 +1623,10 @@ An incident of spiritist cryptesthesia obtained by table-tipping
 
 <!-- Page 167 -->
 
-+ was observed at Cambridge by Helen Verrall (J. S. P. R., March, 1907, 36). On the 29th of January, at 6 P. M., the following words were dictated: “Fellow of Royal Society Potter, dead this afternoon, 4: 30, Editor of Physiological Review London 43 Bel-size Gardens Kensington, married, five children.”
-The message applied well enough to the eminent physiologist, Foster (not Potter) an F. R. S., married, the father of five children, who lived in London (the address is incorrect), who died in the night of the 28th, not at 4: 30 on the 29th. The news only reached Cambridge late in the evening of the 29th by the London evening papers of that day; and Helen Verrall and Mr. Bayfield, who was at the table with her, had seen no one or looked at any paper. It is also to be noted that Mr. Michael Foster had been professor of physiology at Cambridge and, like Helen Verrall’s father, belonged to that university.
++ was observed at Cambridge by Helen Verrall (J. S. P. R., March, 1907, 36). On the 29th of January, at 6 P. M., the following words were dictated: “Fellow of Royal Society Potter, dead this afternoon, 4 : 30, Editor of Physiological Review London 43 Bel-size Gardens Kensington, married, five children.”
+The message applied well enough to the eminent physiologist, Foster (not Potter) an F. R. S., married, the father of five children, who lived in London (the address is incorrect), who died in the night of the 28th, not at 4 : 30 on the 29th. The news only reached Cambridge late in the evening of the 29th by the London evening papers of that day; and Helen Verrall and Mr. Bayfield, who was at the table with her, had seen no one or looked at any paper. It is also to be noted that Mr. Michael Foster had been professor of physiology at Cambridge and, like Helen Verrall’s father, belonged to that university.
 I had several very clear experiments with Stella, a young lady who is not a professional medium and only took up spiritualism by chance. One day she found that on putting her hand on a table or planchette she obtained curious answers. She gave me striking examples of lucidity; I could not, however, decide whether this was telepathic or otherwise.
-I made my experiments as strict as possible. In these experiments three persons were present—Stella, myself, and G., a B. Sc., and a skilful physician who had never seen Stella. I myself knew nothing at all of G.’s family. During these experiments not only did G. not touch the table, but he had his back turned to it, said no word, and made no sign. In the eight séances held, Stella gave the first names of G. ‘s wife, brothers, son, father, and father-in-law, names of which both Stella and I were entirely ignorant. Taking a probability of 1: 40 based on there being about 40 usual Christian names of men and the same number for women, the odds against successful results by chance are (1/40)⁶; that is, 1 to 25,000,000,000, which is moral, if not mathematical, certainty.
+I made my experiments as strict as possible. In these experiments three persons were present—Stella, myself, and G., a B. Sc., and a skilful physician who had never seen Stella. I myself knew nothing at all of G.’s family. During these experiments not only did G. not touch the table, but he had his back turned to it, said no word, and made no sign. In the eight séances held, Stella gave the first names of G. ‘s wife, brothers, son, father, and father-in-law, names of which both Stella and I were entirely ignorant. Taking a probability of 1 : 40 based on there being about 40 usual Christian names of men and the same number for women, the odds against successful results by chance are (1/40)⁶; that is, 1 to 25,000,000,000, which is moral, if not mathematical, certainty.
 The calculus of probabilities must be handled with caution, for it is not quite accurate to say that there were no failures, so that compounding failures with successes, the probability cannot be placed so high as (1/40)⁶. Exaggerating the failures, we will admit six hesitations equivalent to failures. Then according to the formula S!/(α! β!) pᵅqᵝ (see p. 57 ante), admitting six
 
 <!-- Page 168 -->
@@ -1881,7 +1737,7 @@ Grasset, in his book published in 1908, would seem to have deliberately omitted 
 + mentions poor and uncertain ones he has no difficulty in deducing the nullity of telepathy (cryptesthesia). But this is not fair discussion. The stories in L’Echo du merveilleux, and likewise the accounts given by Aksakoff, are often very questionable both as observations and in their interpretation. 1
 Mrs. C., who is in no way a professional medium, gave a séance to Messrs. Venzano and Bozzano in the Minerva circle at Genoa. At the outset the raps indicated to Mrs. C. that her infant Robert, whom she had left at home quite well, was in high fever. She at once left and found that the child was very feverish, the servant being very anxious about him. The incident is not demonstrative, for various reasons.
 Mr. Venzano, experimenting with the Misses G. (non-professional), whose hands were the only ones on the table (rappings). was thinking of a friend some years dead. This name was given and also that of a fellow-student of himself and his dead friend. Near the close of the séance the name Cipriani was given. Searching his memory, Venzano recollected that this was the familiar name of an octogenarian relation several years dead. Then, unrequested, the table gave the name Teresa Bartolini, who was the wife of Cipriani (A. S. P., 1905, xv, 694).
-At a private séance in the house of Mme. J. H. at Paris, Rue Saint-Charles (xv arr.) near the fortifications, on July 31, 1914, the Count Ugo Baschieri exclaimed suddenly, “An important person is about to be assassinated. What quantities of blood! What is the time?” The clock showed 9: 40 p. m. “Well, something has happened near the Boulevard des Italiens.” On that date, between 9: 35 and 9: 40, about three hundred yards from the Boulevard des Italiens, M. Jaurés was the victim of a cowardly assassination.
+At a private séance in the house of Mme. J. H. at Paris, Rue Saint-Charles (xv arr.) near the fortifications, on July 31, 1914, the Count Ugo Baschieri exclaimed suddenly, “An important person is about to be assassinated. What quantities of blood! What is the time?” The clock showed 9 : 40 p. m. “Well, something has happened near the Boulevard des Italiens.” On that date, between 9 : 35 and 9 : 40, about three hundred yards from the Boulevard des Italiens, M. Jaurés was the victim of a cowardly assassination.
 This cannot be classed as a premonition, for the event took place simultaneously with the announcement. Of course chance may be invoked as usual by persons who are resolved to deny everything, but that is a very poor explanation.
 This case much resembles that of the assassination of Queen Draga mentioned later on, and also the well-known case cited by De Vesme, of Apollonius of Tyana, who during a lecture at
 [1] Grasset, loc. cit., 316. The chapter on the detail of facts is but 13 pages, of which two are devoted to Mme. Couesdon, the seeress of the Rue Saint-Denis, and two to Mr. Dace, the well-known (?) young occultist. Is such criticism worthy of M. Grasset?
@@ -1968,10 +1824,8 @@ Here I would indicate a new method which I devised for verifying cryptesthesia. 
 
 + perimenting with a medium endowed with the special sensitiveness required; but Sir William Barrett has shown that it may succeed with others. In any case this method with a hidden alphabet has great advantages and deserves trial, though I would not insist upon it, as mediums are best left to act according to their intuitions in choosing the method by which answers are obtainable. 1
 These experiments were carried out with Gustave Ollendorff, Henri Ferrari, Louis Olivier, Albert Père, and Gaston Fournier —nearly all deceased, alas, my faithful and beloved comrades! The medium was my deeply regretted friend, Gaston Fournier, then aged thirty-two, a kindly man, clear-sighted and reliable.
-The experiments were made in the following manner: G., the medium, placed his hands on the table, every tilt setting in
-> Fig. io.—Arrangements for experiment with a hidden alphabet. E. D. C. are at the tilting table with their backs to A. and B., who have the alphabet before
-| them. The bell is so fixed as to ring if the table tilts.
-motion an electric bell. C. and D. also had their hands on the table but did not influence it.
+The experiments were made in the following manner: G., the medium, placed his hands on the table, every tilt setting in motion an electric bell. C. and D. also had their hands on the table but did not influence it.
+{figure 10} Fig. 10.—Arrangements for experiment with a hidden alphabet. E. D. C. are at the tilting table with their backs to A. and B., who have the alphabet before them. The bell is so fixed as to ring if the table tilts.
 At three or four yards’ distance on another table, and behind a sheet of cardboard, the alphabet was placed so that G., who had his back turned to it, could not see it. A. and B. sit at this table. A. runs over the alphabet with a pencil, B. writes down the letter at which the table tilts, he being made aware of this by the sound of the bell.
 [1] See Ch. Richet, La suggestion mentale et le calcul des probabilités, Rev. Philosophique, October, 1883, 609. Des mouvements inconscients (Hommage à M. Chevreul), Paris, Alcan, août 1886 et Revue de l ‘hypnotisme, 1886, 170 and 209. An excellent analysis has been given in P. S. P. R., 1884, fasc. vii, 239. Relation of diverse experiences, etc., P. S. P. R., June, 1888, 138.
 
@@ -2010,7 +1864,7 @@ A better experience, analogous to the above, is also reported by Mrs. Travers-Sm
 
 + contained the shipwreck of the Titanic. “William East” might well stand for William Stead.
 Although the case of Sir Hugh Lane does not prove the monition, it stands as evidence for the production of messages by a hidden alphabet, and therefore is a good case of cryptesthesia. Mrs. Travers-Smith has given several other decisive proofs.
-A professor of the University of Groningen, Mr. Heymans, undertook some experiments in a manner different from that described above which gave very interesting results. His medium was a non-professional, a student. He has not as yet published anything, but he wrote me the letter given below: “Our experiments in telepathy were carried out in two rooms at my laboratory, one over the other. The blindfolded subject was placed in the lower room behind a screen enclosing him on three sides, and with an opening in front through which his hand could pass. This hand can move over a board divided like a chess-board into forty-two squares. In the ceiling of this room, made of reinforced concrete, there is an opening about thirteen inches by twenty-one inches, closed top and bottom by sheets of glass. Looking through this window one of us in the upper room can see the board and the hand of the subject, and he tries mentally to direct the hand to a given square determined by lot. The upper room being kept dark, the subject can see nothing even if he were not blindfolded. No sound can penetrate the ceiling; even by shouting one cannot make oneself understood. Nevertheless the correct square (probability 1: 48) was indicated 32 times in 80 trials. The mathematical probability of 32 successes on 80 trials is (tô) 21-”
+A professor of the University of Groningen, Mr. Heymans, undertook some experiments in a manner different from that described above which gave very interesting results. His medium was a non-professional, a student. He has not as yet published anything, but he wrote me the letter given below: “Our experiments in telepathy were carried out in two rooms at my laboratory, one over the other. The blindfolded subject was placed in the lower room behind a screen enclosing him on three sides, and with an opening in front through which his hand could pass. This hand can move over a board divided like a chess-board into forty-two squares. In the ceiling of this room, made of reinforced concrete, there is an opening about thirteen inches by twenty-one inches, closed top and bottom by sheets of glass. Looking through this window one of us in the upper room can see the board and the hand of the subject, and he tries mentally to direct the hand to a given square determined by lot. The upper room being kept dark, the subject can see nothing even if he were not blindfolded. No sound can penetrate the ceiling; even by shouting one cannot make oneself understood. Nevertheless the correct square (probability 1 : 48) was indicated 32 times in 80 trials. The mathematical probability of 32 successes on 80 trials is (tô) 21-”
 There may be telepathy in this case, but there certainly is cryptesthesia, for there are two factors involved, (1) the carrying out of the agent’s thought by telepathy, which is one of the modalities of cryptesthesia; and (2) after the square has been thought of, the movement to that square; which can only be cryptesthesia.
 The care with which this eminent psychologist has made these experiments renders them very valuable.
 It would be very interesting to resume experiments (using the hidden alphabet) with powerful mediums, who might doubtless be trained to correspond in this manner. In any case it is obvious that cryptesthesia admits of great varieties in experimentation and conceals unforeseen possibilities.
@@ -2190,14 +2044,14 @@ Visual hyperesthesia, no doubt, is in play in the case of M., a hysterical patie
 
 + at Alexandria. When her eyes were closed by fingers pressing on her eyelids, she read at once the titles of books; and in a dull light with her eyelids closed as before, she read the handwriting on a post-card. With a book held so high that it would have been impossible for her to read it even had her eyes been open, the same results were obtained. But this case of retinal hyperesthesia was not studied with the same precision as Chowrin’s cases.
 Dr. Naum Kotik1 secured some good instances of cryptesthesia with Sophie B., a young girl of fourteen. Her father was an inebriate who finally committed suicide in an asylum. When this man was present, though no one could detect a word or gesture to indicate anything, Sophie could guess her father’s thought in a surprising manner; but these experiments cannot be taken into serious consideration, for deception is too easy; though occasionally, in her father’s absence, Sophie was able to tell the thought of Dr. Kotik. Here are some examples:
-| Dr. Kotik’s thought. Sophie’s answer.
-| Spitschka.
-| Noshik.
-| Instrument like that used by glass makers.
-| A button, a coin.
-| A Pa... da...
-| Bulawka.
-| Noshik... Noshiry.
+{th} *Dr. Kotik’s thought.* | *Sophie’s answer.*
+{tr} Spitschka. | Spitschka.
+{tr} Noshik. | Noshik.
+{tr} Plessimeter. | Instrument like that used by glass makers.
+{tr} A coin. | A button, a coin.
+{tr} Patron. | A Pa . . . da . . .
+{tr} Bulewka. | Bulawka.
+{tr} Noshnizy. | Noshik . . . Noshiry.
 (The Russian words signify matches, a knife, scissors, gum, a ring, etc.)
 The experiment succeeded even when Sophie, the percipient, was separated from the agent (her father or M. Kotik) by a closed door.
 Dr. Kotik concludes absolutely for mental transmission; he even goes so far as to indicate its laws, saying that it is mainly transmitted in a phonetic form and loses some of its energy in passing through a wall.
@@ -2206,20 +2060,13 @@ He made some further experiments with Lydia W., a girl of ‘Die Emanation der p
 <!-- Page 211 -->
 
 + eighteen, well educated, and an automatic writer. The proofs of spiritist cryptesthesia were many. To cite one only:
-| Dr. Kotik’s thought.
-| Lydia’s answer.
-| Lumière.
-| Lumière.
-| Baiser.
-| ?
-| Neige.
-| ?
-| Daprer.
-| D’après.
-| Cheval.
-| Cheval.
-| Journal.
-| Journal.
+{th} *Dr. Kotik’s thought.* | *Lydia’s answer.*
+{tr} Lumière. | Lumière.
+{tr} Baiser. | ?
+{tr} Neige. | ?
+{tr} Daprer. | D’après.
+{tr} Cheval. | Cheval.
+{tr} Journal. | Journal.
 There was always a phonetic resemblance between the thought and the word indicated, even when Lydia was making a mistake.
 This transmission, however, might be visual, for in another series of experiments, Dr. Kotik looked at a post-card that Lydia could not see, and she wrote automatically a description, sometimes very accurate, of what the card contained. It would seem that this mental transmission was improved when agent and percipient were linked by a wire.
 Finally Dr. Kotik tried fixing his thought (of an object, a landscape, or a sentiment) on blank paper, giving the blank sheet to Lydia to guess what his thought had been. The results were astonishing. I will give one instance only.
@@ -2249,18 +2096,13 @@ M. Warcollier, a chemical engineer, has made numerous and very methodical experi
 
 + eliminated by reason of coincidence that seems really due to chance, 10 were half successful, and 7 were complete successes. The mathematical probabilities are, however, difficult to estimate.
 Comparing the different modalities of telepathy that M. Warcollier has studied by methods that would take too much space to detail here, he classifies the comparative facility of transmission as under:
-| Colours
-| 70 per cent.
-| Attitudes
-| 55 per cent.
-| Drawings
-| 45 per cent.
-| Objects
-| 38 per cent.
-| Ideas
-| 37 per cent.
-| 10 per cent.
-| 10 per cent.
+{tr} Colours | 70 per cent.
+{tr} Attitudes | 55 per cent.
+{tr} Drawings | 45 per cent.
+{tr} Objects | 38 per cent.
+{tr} Ideas | 37 per cent.
+{tr} Mental images | 10 per cent.
+{tr} Words and figures | 10 per cent.
 This is an interesting attempt at classification which requires the fuller confirmation that can only be given by numerous experiments; and it is not easy to find those who, like M. Warcollier, are at the same time both sensitives and also competent to make exact calculations and analyses.
 That M. Warcollier is a sensitive is shown by an instance of cryptesthesia happening to himself. Late one evening he went to the house of a friend in the country. He went to bed, fell asleep, and, partially waking up, he saw by the light of the night-lamp a large quadrangular corded package in yellow packing paper. He cried out, “What is that package?” Mme. Warcollier, waking up, was astonished, for there was no such package in the room; her husband then described the thing, which had in fact been taken to that room by mistake and had been left there some time before M. Warcollier’s arrival, and then taken away.
 M. Abronowski, quoted by M. Warcollier, out of 324 trials, the odds in each separate case being 1 to 3, had 157 successes, say 50 per cent., a total that greatly exceeds the probable number. In these experiments there was hand-contact, which takes away a good deal of their value. However, with one percipient more sensitive than the other, Jeanne Hirschberg, 62 per cent. of successes were obtained without hand-contact. Both M. Warcollier and M. Abronowski have advanced some timid hypotheses to explain telepathy. There is good reason for timidity; the hypothesis that brain A vibrates by transmission of the vibration of brain B is no adequate general explanation, for very often there is
@@ -2608,20 +2450,13 @@ Thus regarded the question seems very simple, but this simplicity is only in see
 ### 2. Summary of the Facts
 The bending of the rod over water-springs or metals is incontestably true. It has recently been fully verified, with all possible care, and the phenomenon can no more be denied than any fact of chemistry or physiology. I will quote only the more recent experiments, those of M. Paul Lemoine made at Toulouse in the chemical laboratory of the Catholic Institute. The Abbé Caubin, a very experienced dowser, was able to reveal the presence of divers metallic masses. The kind of rod used has some influence on the result. With a wooden rod there were eight successes out of eight trials; with a copper rod four successes in seven trials; iron gave two in four; and glass none in five trials.
 The following experiments are very interesting: different weights of gold induced movements of the rod at distances greater or less according to the greater or less weight of the metal. The Abbé Caubin knew the amount of metal placed for trial, but M. Lemoine convinced himself that voluntary movements by the operator did not enter into the matter. Further trials resulted in the figures below:
-Distance at which the
-| Mass of gold (grams?). rod began to turn (metres).
-| 3
-| 1.70
-| 16
-| 2.20
-| 32
-| 2.70
-| 48
-| 64
-| 3.30
-| 4.00
-| 90
-| 4.60
+{th} *Mass of gold (grams?).* | *Distance at which the rod began to turn (metres).*
+{tr} 3 | 1.70
+{tr} 16 | 2.20
+{tr} 32 | 2.70
+{tr} 48 | 3.30
+{tr} 64 | 4.00
+{tr} 90 | 4.60
 There was a series of trials, published in 1913 by H. Mager, at the Forest of Vincennes at which it was clearly proved that masses of metals buried in the ground could be discovered equally well as moving water. The discovery of moving underground water has almost become a trade and cannot be doubted: the government engineers in different lands use the faculty of dowsers to discover water; this is done in various districts of
 
 <!-- Page 251 -->
@@ -2630,18 +2465,11 @@ There was a series of trials, published in 1913 by H. Mager, at the Forest of Vi
 Although the history of the divining-rod is only indirectly connected with metapsychics, the fact itself is of such import that the recent works proving it must be mentioned here. 1
 To A. Martel, who was quite sceptical, Viré indicated exactly (underlined by Martel) on the surface of the ground, for more than a thousand yards, the course of a subterranean stream. It matters little that he knew the country, for the surface gives no indication of an underground flow. Martel also gives the successes obtained in German Africa.
 Summing up his results, M. Viré has sent me an unpublished note in which he gives the figures below from fully verified trials since 1913 by Messrs. Pélaprat, Probst, Jouffreau, A. Viré, Colonel Vallantin, and the Abbé Mermet:
-| Number of
-| Experiments.
-| Subterranean water. 19
-| Subterranean cavities. 23
-| Metals and metallic veins. 11
-| Coal. 9
-| Percentage of
-| Successes.
-| 89
-| 87
-| 80
-| 55
+{th}  | *Number of Experiments.* | *Percentage of Successes.*
+{tr} Subterranean water | 19 | 89
+{tr} Subterranean cavities | 23 | 87
+{tr} Metals and metallic veins | 11 | 80
+{tr} Coal | 9 | 55
 Calculation by percentages underrates the successes, for a remarkable positive result greatly outweighs many failures. The probability is not 1 to 2, but very much less.
 For instance, M. Pélaprat and M. Viré (in an unpublished experiment) showed Mr. A. C., councillor of state, where to sink a well on his property at Juillac (Depart. Lot). Several borings had been made without results. Messrs. Pélaprat and Viré indicated a thin stream of water thirteen metres below the
 [1] I give prominence to the work of M. Armand Viré, D. es-Sc., president of Archæological Society, who is a skilful dowser, Bulletin d’histoire naturelle, and Comptes rendus de l ‘Academie des Sciences, December 22, 1913, clvii, 1460. See also E. A. Martel, Traité des Eaux souterraines, Paris, Doin, 1921, 740-752, and P. Landesque, Hydrologie et Hydroscopie, Paris, Dunod, 1920. 1. See Verband zur Klärung der Wünschelruthfrage, Stuttgart, 1912. 2. Besides the monograph by Barrett, see Sanitary Record, May 2, 1913. 3. The analysis of the work of the Congress of Halle has been given by E. Noel in the journal l’Eau (November 15, 1913). V. Das Wasser (Leipzig, 1913). M. Argner is the editor of a review devoted solely to this subject, Die Wünschelruthe, Leipzig (1909-1921).
@@ -2652,7 +2480,7 @@ For instance, M. Pélaprat and M. Viré (in an unpublished experiment) showed Mr
 English results agree with those of French and German dowsers.
 M. Landesque, of the French Government Engineering School (Ponts et Chaussées) gives an account of his experiences in Tunisia, in a very interesting book from which I will cite only the following characteristic incident: The military post at Ramsa had a well outside the camp. M. Landesque indicated a spring within the camp at a depth of six metres. The boring was made but no water found. M. Landesque advised to go a little deeper and one metre farther down the spring was discovered.
 These facts are very important, and M. Martel on an impartial summary of all opinions concludes in favour of a rhabdic force, and adds that additional experiments are desirable; in which I concur, not to establish the undeniable facts, but to throw light on the conditions under which they occur. The interesting fact, verified by many experiments, is that the rod turns in the hands of the dowser when over subterranean water; and this fact is pregnant with many important theoretical inferences.
-In one experiment (Mager, loc. cit., 24), two dowsers, Falcoz and Probst, recognized metal plates wrapped in paper. Five different metals were used. Both dowsers agreed in naming the metals correctly. Therefore on ten experiments each having a probability of 1: 5 there were ten successes, which gives the certitude of (½) 1 °. But since the fact is established there is no more need to calculate chances than to do so to establish the deflection of the magnetic needle by an electric current.
+In one experiment (Mager, loc. cit., 24), two dowsers, Falcoz and Probst, recognized metal plates wrapped in paper. Five different metals were used. Both dowsers agreed in naming the metals correctly. Therefore on ten experiments each having a probability of 1 : 5 there were ten successes, which gives the certitude of (½) 1 °. But since the fact is established there is no more need to calculate chances than to do so to establish the deflection of the magnetic needle by an electric current.
 That some persons still hesitate over the matter is due to a wish to use the divining-rod as a measuring instrument. It is desired to use it for industrial purposes, and then the depth and direction of flow are important matters. This knowledge varies with the skill of the dowser; but we are not here concerned with the exactitude of the revelations by the rod, but only whether there is an emanation, or as I propose to call it, “a rhabdic force” acting on the nervo-muscular system of the man and through him on the rod.
 It seems to me that this cannot be in doubt (Marage, Revue Scientifique, February 14, 1920); but is the problem one of physics or of metapsychics?
 By our definition of metapsychics the movement of the rod would seem to be excluded from that science, since there cannot be any question here of intelligent forces setting human
@@ -2698,14 +2526,12 @@ Everything takes place as if there were conduction of this force from the ground
 This force does not emanate only from water. The old trials were almost invariably to find water, but recent experiments have shown that metals also have definite reactions.
 These reactions differ according to the metal used. This has been proved by J. de Tristan, H. Mager, 1 and Paul Lemoine.
 The results obtained independently of each other by H. Mager and P. Lemoine, aided by the Abbé Caubin, agree closely. Taking one gram of gold as sufficient to act on the rod, the quantities of other metals necessary to produce the same results are as follows:
-| Silver
-| 1. 2 grams
-| Nickel
-| 6 grams
-| 15 grams
-| 40 grams
-| 75 grams
-| 125 grams
+{tr} Silver | 1.2 grams
+{tr} Nickel | 6 grams
+{tr} Aluminum | 15 grams
+{tr} Zinc | 40 grams
+{tr} Lead | 75 grams
+{tr} Copper | 125 grams
 These figures must not be taken as exact, like magnetic measurements, but they are sufficient to show that rhabdic force is amenable to physical measurement.
 This establishes a fact of the first importance—that a certain force emanates from metals, sheets of water, and metallic salts, and this force acts with sufficient energy on the organism of certain persons to induce strong unconscious muscular contractions.
 There is no effect without its cause. If subterranean water induces deflections of the rod, it must act as a cause—that is, as a force—on the rod. Evidently the action is by the intermediary of the muscles, but that does not make it the less true that there is a new physical force whose direction and conduction can be measured.
@@ -2884,7 +2710,7 @@ It is frequently objected that monitions may be due to chance. It is desirable t
 
 <!-- Page 273 -->
 
-+ millions of casual events that might be the subject of monitions. Now it has only been possible to ascertain (with difficulty) about 500 cases; therefore, the ratio of actual to possible cases is 500 to 100,000,000,000, or 1: 200 millions or less. Therefore, alike in France and in England only one two-hundredth-millionth, or at most, one hundred-millionth, of possible cases has eventuated. This is a very small number; so small as to be negligible, and if all the inaccurate observations, exaggerations, and defects of memory were eliminated, the number would be much smaller still.”
++ millions of casual events that might be the subject of monitions. Now it has only been possible to ascertain (with difficulty) about 500 cases; therefore, the ratio of actual to possible cases is 500 to 100,000,000,000, or 1 : 200 millions or less. Therefore, alike in France and in England only one two-hundredth-millionth, or at most, one hundred-millionth, of possible cases has eventuated. This is a very small number; so small as to be negligible, and if all the inaccurate observations, exaggerations, and defects of memory were eliminated, the number would be much smaller still.”
 This objection somewhat resembles the remark of the sceptic who, seeing the votive offerings of sailors saved from shipwreck to their patron, St. Peter, asked to see the names of those who were drowned in spite of their prayers.
 N. Vaschide has been unable to obtain any positive evidence, and his criticism is not very logical. Against all common-sense he begins by denying probabilities, and then he invokes the calculus of probabilities to support his denial. Then having found on enquiry that the hallucinations he has brought forward were not veridical, he concludes that the enquiry conducted by the S. P. R. is illusory. But in such a case science cannot prove a negative and I can only compare his negation to that of the Venetian doctor who replied to Harvey that the heart might be heard to contract in London, but that in Venice nothing of the sort could be perceived.
 We may reply to Vaschide:
@@ -2893,9 +2719,9 @@ We may reply to Vaschide:
 
 <!-- Page 274 -->
 
-+ accepting only those that are well supported by documentary evidence, we have about 250 cases. In sixty years there are said to be 750 million deaths. If, then, only one in ten thousand persons have been moved to action by the enquiry, the ratio is 250: 75,000, say, 1: 300. Such would seem to be near the proportion of those who have had a monition among those who might be expected to reply. One in three hundred is a small proportion, but it is no longer a negligible quantity.
++ accepting only those that are well supported by documentary evidence, we have about 250 cases. In sixty years there are said to be 750 million deaths. If, then, only one in ten thousand persons have been moved to action by the enquiry, the ratio is 250 : 75,000, say, 1 : 300. Such would seem to be near the proportion of those who have had a monition among those who might be expected to reply. One in three hundred is a small proportion, but it is no longer a negligible quantity.
 (3) The hypothesis of chance coincidence becomes quite untenable when the time of the monition coincides exactly with the event. J. has left his friend F., when F. was very slightly indisposed. Soon after J. in his own home sees the apparition of F., and asks his wife, “What is the time?” Twelve minutes to nine.” “Then,” says J., “F. has died at 8.48. I have just seen him.” In fact, F. has died between 8.35 and 9 o’clock, or, taking the mean, at 8.45. The times are exactly concordant.
-The probability that J. should have one, and only one, hallucination in his whole life and that it should agree exactly with the time of F. ‘s death can be calculated fairly closely. There are 96 quarter-hours in the day, and 365 days in the year. Taking twenty years of J.’s experience that gives a probability of 1: 700,000 against a chance coincidence. C. Flammarion (Revue Spirite, February, 1921), by another method of calculation reaches a probability of 1: 800,000,000 on the same data; but whether 1: 700,000 or 1: 800,000,000, the moral improbability of chance coincidence is the same.
+The probability that J. should have one, and only one, hallucination in his whole life and that it should agree exactly with the time of F. ‘s death can be calculated fairly closely. There are 96 quarter-hours in the day, and 365 days in the year. Taking twenty years of J.’s experience that gives a probability of 1 : 700,000 against a chance coincidence. C. Flammarion (Revue Spirite, February, 1921), by another method of calculation reaches a probability of 1 : 800,000,000 on the same data; but whether 1 : 700,000 or 1 : 800,000,000, the moral improbability of chance coincidence is the same.
 Is it not much more rational to suppose that J., who is neither a mystic nor subject to hallucinations, had at that precise minute a monition, the only one in his whole life, because some actual vibration awakened his dormant cryptesthesia?
 (4) But the chief reason for dismissing the hypothesis of chance is that the details furnished by the monition are often so exact and so abundant that fortuitous coincidence is out of the question. Mme. Escourru at Paris, looking at the portrait of her son, sees the left eye bleeding and the eyeball out of its socket; and on the same day her son, a captain of Zouaves, is wounded in this very manner at the assault on La Puebla in Mexico.
 Mrs. Green dreams of two young girls driving in a one-horse carriage drowned in a lake, their two hats floating on the water; and at that very time, the girls, one of whom is her niece, having gone for a drive with a friend, are drowned in Australia on the
@@ -2941,28 +2767,16 @@ In cases of accident the vision is almost always subsequent to death. Myers cite
 If the time-curve of post-mortem apparitions were drawn, it would show a very rapid fall within the first few days after death, becoming almost nil for longer periods.
 Possibly when the casual fact is near, the lapse of time is less than when it is distant.
 M. Warcollier, analyzing the data of telepathic monitions given in sundry enquiries, draws up the statistics given below:
-| 194 64 per cent.
-| 106 36 per cent.
-| 161 54 per cent.
-| 139 46 per cent.
-| Men
-| Percipients Women
+{tr} Agents | Men | 194 | 64 per cent.
+{tr}  | Women | 106 | 36 per cent.
+{tr} Percipients | Men | 161 | 54 per cent.
+{tr}  | Women | 139 | 46 per cent.
 He has also compared cases occurring in the waking and sleeping states, including in the latter, fainting, coma, and dying.
-| Agent.
-| Percipient.
-| No. of cases.
-| Waking.
-| Waking
-| 7
-| Waking.
-| Sleeping.
-| Sleeping.
-| Agent.
-| Percipient.
-| Waking
-| Sleeping.
-| Waking.
-| Sleeping.
+{th} *Agent.* | *Percipient.* | *No. of cases.*
+{tr} Waking. | Waking. | 7
+{tr} Waking. | Sleeping. | 13
+{tr} Sleeping. | Waking. | 19
+{tr} Sleeping. | Sleeping. | 59
 
 <!-- Page 279 -->
 
@@ -2996,7 +2810,7 @@ Longet, professor of physiology in the Paris Faculty of Medicine, sees in a drea
 Mr. Weld sees his son Philip walking on the road with two imaginary persons.
 Miss Barr sees a hand drawing her bed-curtain and on this hand a ring which she recognizes as belonging to her cousin, Captain X., who was dying in Canada from an accident (Phant. of the Living, 416).
 Mr. Brighton in his cabin on shipboard has a very complicated dream in which he sees two forms descending on the ropes that held the hawsers of the boat. They emit musical sounds that
-> “C. Richet, Presidential discourse to the S. P. R., February 6, 1905, Proc. S. P. R., iv. The name Henry was quite correctly given against (calculated) odds of 1: 20.
+> “C. Richet, Presidential discourse to the S. P. R., February 6, 1905, Proc. S. P. R., iv. The name Henry was quite correctly given against (calculated) odds of 1 : 20.
 
 <!-- Page 282 -->
 
@@ -3623,7 +3437,7 @@ When Mrs. Thompson, taking my son’s watch, says, “Three generations mingled,
 <!-- Page 349 -->
 
 + given her this knowledge, but no other person could have perceived it.
-The sensibility of individuals to cryptesthesia may vary as 1: 100,000, whereas their sensibilities to sounds, colours, lights, and odours may be as 10,000 to 10,001.
+The sensibility of individuals to cryptesthesia may vary as 1 : 100,000, whereas their sensibilities to sounds, colours, lights, and odours may be as 10,000 to 10,001.
 This is not all. When a vision appears to B., and he thinks he sees A., it is not proved that the form A. that B. thinks he sees is A., in the ordinary meaning of seeing. All we can say is that he has the notion of A., and that he interprets this objectively as A. Something that calls up A. in his mind reaches him; but what is it precisely? The transformation of the vague notion of A. into a visual image of A. is an entirely subjective phenomenon.
 There is no hypothesis here; it is mere fact. In some well-authenticated cases B. has been surrounded by persons who see nothing where B. sees something distinctly. Therefore B. ‘s perception has been subjective in the ordinary sense of the word.
 I give below some instances which should have been collective if the phenomenon had not been entirely subjective.
@@ -3635,7 +3449,7 @@ Mr. King, of the Royal Military College, returning home with his friends through
 
 + that an old lady of whom he was very fond had died of heart disease at 10 p. m. precisely (Tel. Halluc., 247).
 Bertha Hurly frequently went to visit Mrs. Evans, an old woman who was ill but in no immediate danger. One evening at table she saw a form dressed like Mrs. Evans cross the room and disappear. “I said, ‘Who is that?’ and my mother replied, ‘What is the matter with you?’ I said, ‘That woman who went from one door to the other was Mrs. Evans.’ They all laughed at me.” At that hour Mrs. Evans was in delirium and died the next morning at eight o’clock.
-Mr. B., taking tea with his son and his son’s wife, said suddenly, “Who is looking in at the window?” No one could have got up to that particular window, but Mr. B. insisted that he had seen the face of a pale woman with dark hair. He was quieted only when they had gone round the house and found no one. The time was 5: 45 p. m., and Mrs. B.’s mother died in Guernsey at that same hour (Tel. Halluc., 180).
+Mr. B., taking tea with his son and his son’s wife, said suddenly, “Who is looking in at the window?” No one could have got up to that particular window, but Mr. B. insisted that he had seen the face of a pale woman with dark hair. He was quieted only when they had gone round the house and found no one. The time was 5 : 45 p. m., and Mrs. B.’s mother died in Guernsey at that same hour (Tel. Halluc., 180).
 Mr. Mouat, on reaching his office, saw an employee speaking to the porter and also the Rev. Mr. H. standing at the door. The clergyman, who worked at the same office, did not usually arrive so early. Another clerk coming down the stairs also saw Mr. H., and went out without getting any answer from him to a jesting remark. Mr. Mouat, being left alone with Mr. H., looked straight at him, was surprised at his melancholy expression, and remarked that he was wearing no cravat. “What is the matter?” he said, “You seem troubled.” H. made no reply but continued to look steadily. At this moment the clerk returned, but saw nothing, and H. disappeared. On the one hand it is averred that neither the clerk nor the porter saw H., and on the other, that H. was out of London on that day (Tel. Halluc., 358).
 This case is more perplexing than the others, for two persons out of four saw Mr. H. and spoke to him, while two others saw nothing. The materialization (to adopt this word provisionally) only seemed to be such to two persons. It was therefore not an objective fact, or rather it belonged to both categories.
 ##### (a) Collective Monitions, Non-simultaneous and Non-identical
@@ -3788,14 +3602,14 @@ For instance, many cases are known in which A., in a somnambulistic state, annou
 The range of the latter is difficult to determine. An acute mind in possession of the exact facts can to some degree foresee the future event. In an academical election, for instance, he may say, “X. will be elected, and not Y., for M. and N. will both vote for him. O. will not vote, and though Y. counts on M., N., and O., he will have three votes less than he counts on. X. will have 21 votes and Y. only 17.” This is only shrewdness. So if a young man is seen to enter a gambling house with two hundred-franc notes it might be said, “In an hour that young man will be cleaned out.”
 But the predictions of shrewdness, however acute, are not necessarily correct. Y. may be elected in spite of A.’s correct calculations; the young man may possibly win. Genuine premonitions are not due to shrewdness; they are often concerned with minute details that no sagacity could foresee and no chance could account for.
 Before we can admit a metapsychic premonition, chance must be completely eliminated.
-A. goes to Monte Carlo and, looking at the roulette-table, says, “Red will come up.” The probability is 1: 2, and if he is right the result is, of course, one of two probabilities. If he says, “7 will come up,” and again is right, the probability is 1: 37. But gamesters often have such anticipations which prove correct and they are blind enough to forget the thirty-six cases in which the anticipation failed.
+A. goes to Monte Carlo and, looking at the roulette-table, says, “Red will come up.” The probability is 1 : 2, and if he is right the result is, of course, one of two probabilities. If he says, “7 will come up,” and again is right, the probability is 1 : 37. But gamesters often have such anticipations which prove correct and they are blind enough to forget the thirty-six cases in which the anticipation failed.
 Every alleged premonition is a special case to be studied and analyzed in full detail to eliminate auto-suggestion, perspicacity, and chance.
 
 <!-- Page 367 -->
 
 To show how chance may intervene I will quote the following personal fact which I do not in the least imagine to be a premonition, but consider entirely fortuitous: On the 20th of May, 1918, I was in Paris, and being about to start for the ambulances at the front, I wrote in my pocket diary under the dates May 20th and September 24th, “Finis belli.”
 On the 20th of May no perspicacity could foresee the end of the war. To all appearances, and my own opinion was in agreement, the war would last another year; but on the 24th of September the Bulgarian armistice was signed, and that date is nearly as important with regard to the end of the war as November 11, 1918, when the general armistice took effect.
-If the calculus of probabilities be applied to the above, from the 20th of May, 1918, to the same date a year later, there are 360 days, and since two dates are specified we may put the odds against one of them being right as 2: 360 or 1: 180, a probability fairly comparable to that of predicting that first the ace of hearts and then a club would be drawn from a pack of cards, 1 / 52 x ¼, say, 1 / 208. I have no notion why I wrote “Finis belli” under September 24th. I never but once made any similar forecast, and that turned out wrong. It would be absurd to consider this a premonition; it is a mere coincidence, curious enough but fortuitous.
+If the calculus of probabilities be applied to the above, from the 20th of May, 1918, to the same date a year later, there are 360 days, and since two dates are specified we may put the odds against one of them being right as 2 : 360 or 1 : 180, a probability fairly comparable to that of predicting that first the ace of hearts and then a club would be drawn from a pack of cards, 1 / 52 x ¼, say, 1 / 208. I have no notion why I wrote “Finis belli” under September 24th. I never but once made any similar forecast, and that turned out wrong. It would be absurd to consider this a premonition; it is a mere coincidence, curious enough but fortuitous.
 I think that Dr. Conan Doyle’s Piave, to which I shall allude further on, is similarly fortuitous.
 (3) The conditions under which the alleged fact has been received and noted down must be examined with the greatest care. Paramnesia—false memory—that leads a person to imagine in all good faith that the event or the landscape that he sees is not new to his eyes, plays strange parts and is sometimes so strong as to lead a person to affirm a premonition when there has been none.
 The only answer to this serious objection is that before the alleged prediction is realized it should have been written down, or circumstantially told to two or three persons. If an exact register were kept of dreams supposed to be premonitory, it would be possible to compare the number of those that were verified with those that were not. Several investigators have suggested classifications for premonitions—e. g., Mrs. Sidgwick, F. W. H. Myers, and Bozzano.
@@ -4052,7 +3866,7 @@ The good faith of the duchess and Dr. Cooper being unquestionable, the premoniti
 Bozzano places premonitions made long before the event in a special class by themselves. A very remarkable one is as follows:
 Mr. Edisburg was a medical student, who, in 1859, had a dream of which he could only recall the date “June 9, 1864.” He spoke of it to the assistant surgeon, saying, “It is the date of my death or of some great misfortune,” and he wrote on the hatrack of the antechamber in the hospital, “June 9, 1864, J. F. E.”
 Five years passed. Mr. Edisburg married, and his wife died on the 9th of June, 1864. Returning to the hospital he and two of his friends verified the date written on the rack.
-If the calculus of probabilities be applied to this wonderful premonition, we might set the odds at 1: 365 x 5, or say 1: 1,800 (as if the red came up eleven times running at roulette). This, however, would be grossly against good sense, for it would omit all consideration of the cause whereby this date was presented to the mind of the dreamer. To return to the analogy of the roulette-wheel, it is one thing to say, “I know that the red will not come up eleven times running” and quite another to say that this has happened in the course of a long series of trials. The premonition consists in the fact that the date was indicated only once, and correctly. If eighteen students were each to indicate some fateful
+If the calculus of probabilities be applied to this wonderful premonition, we might set the odds at 1 : 365 x 5, or say 1 : 1,800 (as if the red came up eleven times running at roulette). This, however, would be grossly against good sense, for it would omit all consideration of the cause whereby this date was presented to the mind of the dreamer. To return to the analogy of the roulette-wheel, it is one thing to say, “I know that the red will not come up eleven times running” and quite another to say that this has happened in the course of a long series of trials. The premonition consists in the fact that the date was indicated only once, and correctly. If eighteen students were each to indicate some fateful
 
 <!-- Page 391 -->
 
@@ -4117,11 +3931,11 @@ M. Gallet, student of medicine at Lyons, was preparing some examination work in 
 
 + shortly after the Paris newspapers arrived, announcing the election of Casimir-Périer by 451 votes. 1
 Gallet is now a physician at Annecy, and a senator of Savoy; Varay is a physician also, at Annecy; Delorme is a pharmacist at Thonon; Boucher, a physician at Cruseilles. All four certify to the strict truth of the fact, which they remember quite clearly.
-The candidature of Casimir-Périer was very doubtful, and unlikely: the betting was on Brisson or Dupuy. The probability of his election was very slight, but even admitting an equal chance for the first three candidates the probability that one of them would get 451 votes out of 845 is 1: 845. But the basis of calculation is very defective. Chance may always be invoked, it is a convenient way of avoiding thought. What was the cause that impelled Gallet to write on the margin of his anatomical notes, “Casimir-Périer has been elected by 451 votes”? This case is, to my thinking, one of the most decisive proofs of premonition on record.
+The candidature of Casimir-Périer was very doubtful, and unlikely: the betting was on Brisson or Dupuy. The probability of his election was very slight, but even admitting an equal chance for the first three candidates the probability that one of them would get 451 votes out of 845 is 1 : 845. But the basis of calculation is very defective. Chance may always be invoked, it is a convenient way of avoiding thought. What was the cause that impelled Gallet to write on the margin of his anatomical notes, “Casimir-Périer has been elected by 451 votes”? This case is, to my thinking, one of the most decisive proofs of premonition on record.
 Several cases of premonition on games of chance, lotteries, and races have been noted.
 A cousin of my own, living in the country, who never bet on races, heard one evening, on putting out her lamp, loud plaudits and shouts of Clamart, Clamart. She re-lit the lamp and all was silent. On her putting out the light the plaudits began again. She thought at first that it must be the name of the station on the Paris-Versailles line shouted by the porters; but suddenly remembered that a horse of that name was running. She staked on Clamart, without knowing exactly what this bound her to. Clamart was the winner.
 Charles Cascel, two months before the ballot for military service, saw something undefined in his room on which there appeared the number 90 in large figures. He shut his eyes and re-opening them still saw the figures 90. Frightened by this, he
-[1] The results of the voting were: | Voters: 845. Votes | Casimir-Périer. 45 1 | A. Brisson. 195 | Dupuy. 97 | Général Février. 33 | Arago. 27 | Divers. 22
+[1] The results of the voting were: | Voters: 845. Votes. | Casimir-Périer, 451. | A. Brisson, 195. | Dupuy, 97. | Général Février, 33. | Arago, 27. | Divers, 22.
 
 <!-- Page 398 -->
 
@@ -4129,7 +3943,7 @@ Charles Cascel, two months before the ballot for military service, saw something
 Several analogous cases have been collected by Professor Hulin of the University of Ghent.
 To estimate justly the value of such divinations we ought to know how many have failed, for too often the successes are noted and the failures are forgotten. The calculus of probabilities is only applicable if strict records be kept of all trials, and if failures are taken into account as well as successes, which is very seldom done.
 Some interesting facts relative to roulette at Monte Carlo were collected by a friend of mine, an experienced physicist and mathematician, who communicated to me the results of his methodical enquiries and calculations of probability. His wife, Lydia, aged thirty, and the mother of a family, had some occasional premonitions, of which only the following have been accurately noted:
-On the 2d of May, after seven or eight days on which Marcel had steadily lost, she said, I dreamed that we should win on 14. Marcel then staked eighteen consecutive times on twelve numbers: the 14 won. On these twelve numbers of his system, four only succeeded, among which was the 14. The odds were therefore 4: 12 or 1: 3, which counts for nothing. But the 14 was repeated twice, it came up a second time immediately after winning a first time. Gamesters make a practice of leaving their stake on a winning number, and the probability of its coming up again is 1: 37; so that the probability of the 14 turning up a second time was 1 / 3X1 / 37, or 1 / 111; so that its turning up is not very marvellous. But on May 3d Lydia dreamed again that she would win on the 31. The event of the previous day with the 14 was repeated in exactly the same sequence; so that the two successes took place against odds of 1: 12,000.
+On the 2d of May, after seven or eight days on which Marcel had steadily lost, she said, I dreamed that we should win on 14. Marcel then staked eighteen consecutive times on twelve numbers: the 14 won. On these twelve numbers of his system, four only succeeded, among which was the 14. The odds were therefore 4 : 12 or 1 : 3, which counts for nothing. But the 14 was repeated twice, it came up a second time immediately after winning a first time. Gamesters make a practice of leaving their stake on a winning number, and the probability of its coming up again is 1 : 37; so that the probability of the 14 turning up a second time was 1 / 3X1 / 37, or 1 / 111; so that its turning up is not very marvellous. But on May 3d Lydia dreamed again that she would win on the 31. The event of the previous day with the 14 was repeated in exactly the same sequence; so that the two successes took place against odds of 1 : 12,000.
 It was observed that in the course of numerous trials Marcel never had a repetition after winning on one number; the only repetitions he had were of the 14 and the 31.
 To realize how faint was the chance of correct prediction, it will be found to work out that only once in thirty-two years of daily trials would two named numbers come up in succession.
 On the two following days Lydia named two other numbers that did not come up at all.
@@ -4142,8 +3956,8 @@ On the fifth day she said 32 and 35, without knowing why. On 124 trials the winn
 | 32—7 times. 3—6 times.
 | Other numbers, less than 6 times.
 The 32 and the 35 therefore came up nearly twice as often as was to be looked for. It will be remarked that 34 is intermediate between 32 and 35.
-The probability can be roughly calculated as follows: Supposing that the 32 and the 35 came up 14 times when they should have come up 6, 8, or say 7 times, that would mean that they had come up 7 times more than was probable. This is a probability of (½) 7, say 1: 128. To simplify matters we will suppose that the compounded probability on the five days’ play (with two failures) is 1: 110 instead of 1: 111. Then, according to the recognized formula, the total probability in round numbers is 1: 130,000.
-The sixth day Lydia dreamed that she would win on the 16. At a given moment she staked on the 16, which won, the probability being 1: 37. So that on the six compounded trials the odds against correct prediction by chance alone would be 1: 5,000,000.
+The probability can be roughly calculated as follows: Supposing that the 32 and the 35 came up 14 times when they should have come up 6, 8, or say 7 times, that would mean that they had come up 7 times more than was probable. This is a probability of (½) 7, say 1 : 128. To simplify matters we will suppose that the compounded probability on the five days’ play (with two failures) is 1 : 110 instead of 1 : 111. Then, according to the recognized formula, the total probability in round numbers is 1 : 130,000.
+The sixth day Lydia dreamed that she would win on the 16. At a given moment she staked on the 16, which won, the probability being 1 : 37. So that on the six compounded trials the odds against correct prediction by chance alone would be 1 : 5,000,000.
 It is true that this calculation cannot be considered strictly accurate, for the repetition is taken into account for the first two days, the most frequent numbers on the fifth day and a single number turning up on one trial only on the sixth day; all different facts not strictly comparable.
 It should be added that later on Lydia had only failures. Still, taking into account the compound event when odds were so great, the fact that the numbers were indicated before the event confirms the conclusion that premonition may sometimes occur with reference to games of chance. The problem is, however, too obscure for anything more than a mere mention of the facts. M. E. Desbeaux has published an interesting note on this subject (A. S. P., 1909, xix, 127).
 Lombroso mentions the case of Rosa Tirone, quoted by Bozzano (lxxxviii). In November, 1908, she dreamed that her fiancé, who had died not long before, said to her, “I do not wish you to be a servant any longer; play the numbers 4, 53, 25, and 30,” and he added, “I am thirsty, get some water in a bucket and give me to drink.” The four numbers named were winners, and
@@ -4151,7 +3965,7 @@ Lombroso mentions the case of Rosa Tirone, quoted by Bozzano (lxxxviii). In Nove
 <!-- Page 400 -->
 
 + if Rosa had played the fifth number which corresponds, according to popular opinion, to giving drink to the thirsty, she would have won on this also.
-The previsions mentioned by E. Carreras regarding lotteries (La Previsione dei Numeri. Luce e Ombra, 1919, xix, 127) cannot be considered evidential, for if R. could guess winning numbers more often than chance would account for, he ought to have realized considerable sums of money. It may therefore be inferred that the list given by him to M. Carreras is not complete, as indeed M. Carreras indicates (da veri indizi debbo credere che ve ne furono alcune oltre che anderono perdute). On 150 drawings of numbers with two figures, five such numbers at each drawing, the probability is 1: 20. R. chose 106 times. The probable number of successes was 5.3, say 6, but he had 19 successes. The excess is notable, but not more than might be referable to chance, especially if all the numbers played (probably losing numbers) have not been given.
+The previsions mentioned by E. Carreras regarding lotteries (La Previsione dei Numeri. Luce e Ombra, 1919, xix, 127) cannot be considered evidential, for if R. could guess winning numbers more often than chance would account for, he ought to have realized considerable sums of money. It may therefore be inferred that the list given by him to M. Carreras is not complete, as indeed M. Carreras indicates (da veri indizi debbo credere che ve ne furono alcune oltre che anderono perdute). On 150 drawings of numbers with two figures, five such numbers at each drawing, the probability is 1 : 20. R. chose 106 times. The probable number of successes was 5.3, say 6, but he had 19 successes. The excess is notable, but not more than might be referable to chance, especially if all the numbers played (probably losing numbers) have not been given.
 It has been remarked, not without reason, that if there were any power of divination, even subconscious, with regard to games of chance, lotteries, races, etc., fortunes might be won, whereas nothing of the kind takes place. But it may be answered that verified premonitions are extremely rare, sporadic, and very exceptional. The spirit breathes where it will (spirat ubi vult), and the fateful number will not be discovered by poring over a series of figures with set purpose.
 Not only is prophecy rare in those who have the power, but those who have it are very few; so that if sometimes there really are divinations, these are so infinitesimally few by comparison with normal anticipations as to be practically negligible.
 Charles Linnæus relates in his autobiography (1823) that when he was at college, where his intelligence was not highly rated, a seeress told him, “You will be a professor, you will travel to distant lands, and will be the most celebrated man in the kingdom” (xcv).
@@ -4572,25 +4386,21 @@ It cannot be supposed that these objects are held up by a
 
 <!-- Page 445 -->
 
-FIGS. 11 AND 11A. TELEKINESIS BY STANISLAWA TOMCZYK (AFTER OCHOROWICZ). 1. Raising a pair of scissors.
-2. Raising a box of matches.
-| The negatives are so sharp that if there were a thread it would be visible.
 
 <!-- Page 446 -->
 
-thread, for a ball cannot be balanced on a thread, which would, moreover, appear in the photograph. Stanislawa turns up her sleeves to the elbow, washes her hands in soap and warm water, after which her hands remain always in full view. A commission at Warsaw composed of physicians, physiologists, and engineers carefully verified these facts and despite the furious opposition of Professor Cybulski, who denied the facts while declining to examine them, certified to their entire authenticity.
-| Fig. ‘12.—Telekinesis by Stanislawa Tomczyk (After
-| Schrenck-Notzing).
-> The rising of a ball. The fluidic thread, by enlarging (Fig. 13) becomes visible, starting from the nail and showing swellings in its path.
++ thread, for a ball cannot be balanced on a thread, which would, moreover, appear in the photograph. Stanislawa turns up her sleeves to the elbow, washes her hands in soap and warm water, after which her hands remain always in full view. A commission at Warsaw composed of physicians, physiologists, and engineers carefully verified these facts and despite the furious opposition of Professor Cybulski, who denied the facts while declining to examine them, certified to their entire authenticity.
+{figure 11} Figs. 11 and 11a.—Telekinesis by Stanislawa Tomczyk (After Ochorowicz). 1. Raising a pair of scissors. 2. Raising a box of matches. The negatives are so sharp that if there were a thread it would be visible.
+{figure 12} Fig. 12.—Telekinesis by Stanislawa Tomczyk (After Schrenck-Notzing). The rising of a ball. The fluidic thread, by enlarging (Fig. 13) becomes visible, starting from the nail and showing swellings in its path.
 In telekinesis with small objects even in full light, fraud is always possible if the observers are not fully vigilant; for such small objects may be displaced by a thread. Ochorowicz has worked out this question in his experiments with Miss Tomczyk. There are cases in which the object is moved without any thread, and others in which a thread does appear; but this thread is
 
 <!-- Page 447 -->
 
-+ Fig. 13.—Enlargement of Fig. 12.
 
 <!-- Page 448 -->
 
 + not the hair or fine wire of a conjuring trick, it is a fluidic thread. “I have felt,” says Ochorowicz, “this thread on my hand, on my face, on my hair. When the medium separates her hands the thread gets thinner and disappears; it gives the same sensation as a spider’s web. If it is cut with scissors its continuity is immediately restored (p. 262). It seems to be formed of points; it can be photographed and is then seen to be much thinner than an ordinary thread. It starts from the fingers. Needless to remark that the hands of the medium were very carefully examined before every experiment” (A. S. P., 1910, xx, 208).
+{figure 13} Fig. 13.—Enlargement of Fig. 12.
 Ochorowicz cites a curious observation made by the Chevalier Peretti with Eusapia at Genoa. A glass having been raised by Eusapia without contact, she cried out, “The thread, look at the thread.” Peretti took the thread and pulled it; it broke and suddenly disappeared.
 This “fluidic thread” should be compared with the fluidic emanations from Marthe Béraud. The minute details given by Ochorowicz should be carefully studied.
 Instead of quoting the experiments by Ochorowicz, I will cite those by the Warsaw Committee (A. S. P., 1910, xx, 37):
@@ -4609,14 +4419,12 @@ Mary Graham, aged about seventeen, was making some table-turning experiments wit
 
 <!-- Page 450 -->
 
-Mr. W. J. Crawford, D. Sc., lecturer in engineering at the Municipal Technical Institute, Belfast, has published an epoch-making book on Telekinesis, Experiments in Psychical Science (Watkins, 1919). His lamented death is a great loss to science. In 1916-1917 he experimented in a private circle with a non-Figs. 14, 15, 16.—DIAGRAMS TO EXPLAIN THE THEORY OF AN ECTOPLASMIC
-| CANTILEVER (AFTER CRAWFORD).
-> The dotted lines indicate the cantilever. Miss Goligher is supposed to be sitting on the chair, which is upon the platform of a weighing machine. The extruded substance acts on the table at P, sometimes taking a purchase on the ground, as in Fig. 15, sometimes acting as a cantilever (Fig. 14).
-> In Fig. 16, the ectoplasm is represented as it generally occurs, enlarged where it proceeds from the medium and where it acts on the table. It is invisible, though it has weight, gives a sensation on contact, and can make an imprint on plastic or coloured substances.
+Mr. W. J. Crawford, D. Sc., lecturer in engineering at the Municipal Technical Institute, Belfast, has published an epoch-making book on Telekinesis, Experiments in Psychical Science (Watkins, 1919). His lamented death is a great loss to science. In 1916-1917 he experimented in a private circle with a non-
 
 <!-- Page 451 -->
 
 + professional medium, Miss Kathleen Goligher. Table-movements were produced without contact of any kind. “I have seen,” says Mr. Crawford, “hundreds of these levitations. Sometimes a chair would rise off its four feet and remain in the air for several minutes.”
+{figure 14-16} Figs. 14, 15, 16.—Diagrams to Explain the Theory of an Ectoplasmic Cantilever (After Crawford). The dotted lines indicate the cantilever. Miss Goligher is supposed to be sitting on the chair, which is upon the platform of a weighing machine. The extruded substance acts on the table at P, sometimes taking a purchase on the ground, as in Fig. 15, sometimes acting as a cantilever (Fig. 14). In Fig. 16, the ectoplasm is represented as it generally occurs, enlarged where it proceeds from the medium and where it acts on the table. It is invisible, though it has weight, gives a sensation on contact, and can make an imprint on plastic or coloured substances.
 By different instruments that cannot be here described, Crawford measured the forces proceeding from the medium. When she was placed on a weighing machine he found that during the levitation of light objects their weight was added to that of the medium. In other words, the effect as regards weight was as if the medium were herself lifting the objects. Conversely when the table is pressed downwards as if fixed to the floor, so that a strong man can only lift it with much effort, the weight of the medium on the weighing machine is diminished, in one case by thirty-seven pounds, in another case by fifty-nine pounds.
 Crawford drew the inference that a rigid rod proceeds from the body of the medium. This is quite conformable to our experiments with Eusapia. By this means heavy bodies can be psychically raised. According to him there are two modes of procedure according to the weight of the object to be raised. “The cantilever method is made use of for light bodies or when the applied forces are small, and the strut method for heavy bodies or when the applied forces are large” (p. 108). It would seem also (as discovered by Ochorowicz and some others) that other sitters also lose weight slightly during the levitation experiments.
 No photographs were taken, 1 and precautions such as were used with Eusapia were not taken. But Crawford decided, with good reason, that he would not exhaust his medium; he found that the flashlight greatly disturbed her (p. 147). This prudent conduct cannot be blamed, for he was able to observe the phenomena bv good (red) light, and to verify again and again that there was no contact. He says, “All the phenomena can be demonstrated with the greatest ease to be genuine to the last details.”
@@ -4635,15 +4443,11 @@ I copy textually from my notes: “I hold Linda’s two hands, her head and knee
 
 <!-- Page 453 -->
 
-+ Fa’ll *, \ °) cumC i <) oy. ~ et A6 & 7-.
-_ Cr. At fonte nay, Fig. 17.—Ectoplasm of Linda Gazzera (After Charles Richet and
-| George de Fontenay)
-Experience of April 19, 1905.
-> De Fontenay at the right, Argentine on the left. I was holding my right hand continuously without interruption. The hand which appeared high above behind the curtain was released by a fluidic thread from the head of Linda. One could see the nails and all the phalanges. Experienced at home in my library.
 
 <!-- Page 454 -->
 
 + myself, Mme. Charles Richet, and Mme. F. I held Linda’s hands the whole time (underlined in my notes), so that I can be absolutely certain that she did nothing with her hands. Mme. F. ‘s chair was taken from her and removed to the middle of the room, then given back to her; I received a flower that I had placed on a shelf as high as the cupboard hardly to be reached by the hand, and higher than the head. I was touched by something from behind the curtain, though I could not affirm that it was a hand.
+{figure 17} Fig. 17.—Ectoplasm of Linda Gazzera (After Charles Richet and George de Fontenay). Experience of April 19, 1905. De Fontenay at the right, Argentine on the left. I was holding my right hand continuously without interruption. The hand which appeared high above behind the curtain was released by a fluidic thread from the head of Linda. One could see the nails and all the phalanges. Experienced at home in my library.
 “Telekinetic experiments succeed well with Linda and she is more easily controlled than Eusapia, for she scarcely moves at all, while Eusapia is in continual jerky movement. In the first experiments the ectoplasmic hand that I felt was cold and stiff; in the fourth experiment it was warm, articulated, and supple.”
 J. Maxwell observed occasional movements of objects without contact in the case of a certain medium, A. These were infrequent, but as they took place in full daylight, even when Maxwell only was present, and without the usual procedure of spiritist séances, they could be verified under excellent conditions, leaving no room for doubt.
 The one phenomenon shown by A., devoid of all mysticism, was as clear and simple as an elementary phenomenon of physiological physics. A. placed her hands near some object and tried to draw it towards her; and sometimes the object moved a few centimetres. When alone with A. I have seen her thus move a fan. This was in full sunlight on a very warm day. The movement was not strong, but the essential fact is that there was movement.
@@ -5225,14 +5029,12 @@ In a memorable letter (March, 1874) Crookes says:” I have at last obtained the
 
 <!-- Page 514 -->
 
-+ down, and I had the satisfaction of seeing that she was not dressed like Katie but was wearing her usual dress of black velvet.... Not more than three seconds had elapsed between the time when I saw Katie before me till I raised Miss Cook again on the sofa. ... The gas was then turned out, and Katie asked for the phosphorus lamp; and after having shown herself by its light for several seconds, she put it back in my hands, saying, Now come in and see my medium. I went in and saw Miss Cook on the sofa.
-| FIG. 18.—PHOTOGRAPH OF WILLIAM CROOKES AND KATIE KING
-| (Taken probably in 1872.)
-Another day Katie said that she would show herself at the same time as Miss Cook.... I saw Miss Cook, dressed in black velvet, apparently asleep; she did not move when I took her hand. Raising the lamp I looked round and saw Katie standing close behind Miss Cook. She was clothed in flowing white draperies. Holding one of Miss Cook’s hands and kneeling down by her I raised and lowered the lamp so as to see Katie’s whole figure and to convince myself that it was really Katie. She did not speak
++ down, and I had the satisfaction of seeing that she was not dressed like Katie but was wearing her usual dress of black velvet.... Not more than three seconds had elapsed between the time when I saw Katie before me till I raised Miss Cook again on the sofa. ... The gas was then turned out, and Katie asked for the phosphorus lamp; and after having shown herself by its light for several seconds, she put it back in my hands, saying, Now come in and see my medium. I went in and saw Miss Cook on the sofa. Another day Katie said that she would show herself at the same time as Miss Cook.... I saw Miss Cook, dressed in black velvet, apparently asleep; she did not move when I took her hand. Raising the lamp I looked round and saw Katie standing close behind Miss Cook. She was clothed in flowing white draperies. Holding one of Miss Cook’s hands and kneeling down by her I raised and lowered the lamp so as to see Katie’s whole figure and to convince myself that it was really Katie. She did not speak
 
 <!-- Page 515 -->
 
 + but moved her head. Three times I examined Miss Cook carefully to be sure that the hand I was holding was really the hand of a living woman, and three times I turned the light on Katie and regarded her attentively. At last Katie signed to me to leave. I went to another part of the cabinet and ceased to see her, but did not leave the room till Miss Cook had waked up and two of the sitters had brought in a light.
+{figure 18} Fig. 18.—Photograph of William Crookes and Katie King (Taken probably in 1872.)
 “Katie is six inches taller than Miss Cook; yesterday, with bare feet, she was four and one-half inches taller. Her neck was bare and did not show the cicatrice that is on Miss Cook’s neck. Her ears are not pierced, her complexion is very fair, and her fingers much longer than those of Miss Cook.”
 Later, Crookes says (p. 193): “I have often raised one side of the curtain and then the seven or eight persons in the laboratory could see both Katie and Miss Cook in the full light of the electric lamps. We could not see the medium’s face because of the shawl covering it, but we could see her feet and her hands: we could see her moving as if in pain and could hear her moans.”
 Katie King had long before announced that she would be able to remain with her medium only for a short time, and that she must soon bid her farewell. The last séance was on May 21, 1874. There was then a dramatic scene at which Sir William Crookes was present. Katie gave her last instructions, and went to Miss Cook who was lying insensible on the floor. Katie touched her and said, Wake up, Florence, I must now leave you. Miss Cook awoke and with tears besought Katie to remain with her, but in vain; Katie of the white robe disappeared. Crookes held up the fainting medium and Katie was seen no more.
@@ -5292,10 +5094,10 @@ Besides these photographs of hands there are others of the luminous mass usually
 
 <!-- Page 522 -->
 
-> Fig. 19.—EUSAPIA PALADINO. Photograph taken by G. de Fontenay. Eusapia’s two hands were held by the experimenters, nevertheless two hands are visible over her head.
 
 <!-- Page 523 -->
 
+{figure 19} Fig. 19.—Eusapia Paladino. Photograph taken by G. de Fontenay. Eusapia’s two hands were held by the experimenters, nevertheless two hands are visible over her head.
 Eusapia’s materializations have been demonstrated not only by photography, but also by metapsychic moulds. 1
 Morselli reports one case of a mould of the face (very faint) under test conditions, and he gives a reproduction of a much clearer impression of hands, 3 though in this latter case he thinks there may have been unconscious fraud.
 Per contra, the plaster impressions obtained by De Fontenay are excellent. In an experiment during which Flammarion continuously controlled Eusapia’s head and bust, the impression of a face was taken on plaster. It is manifestly Eusapia’s face.
@@ -5313,13 +5115,8 @@ After these strange facts had been verified by General and Mme. Noel in a series
 
 + sions. In the following year I returned to Algiers resolved to repeat the experiments under more rigorous conditions.
 The medium was Marthe Béraud, the daughter of an officer, betrothed to General Noel’s son, who died in the Congo before the marriage. She is a very intelligent and lively young lady, wears her hair short, and is a bright-eyed brunette. Subsequently to the Algiers experiments she has given proofs of strong mediumistic powers. She was the subject observed by Mme. Bisson and Dr. Schrenck-Notzing under the pseudonym of Eva.
-The experiments at Algiers were held in a small, isolated building over a stable. The window was blocked up and remained shut at all times. The only door was locked at the beginning of
-| C
-| N
-| B
-Fig. 20.—Diagram of the cabinet at the Villa Carmen.
-> A B, the curtains, opening at M, N. M, Marthe’s chair; N, that of Aischa. We were before the curtain. X, place of origin of the materialization that moved to O. every séance. It is the only room in the building, and before every séance everything was minutely inspected by Delanne and myself. Two curtains were stretched across one corner of the room as shown in Fig. 20, the curtain being about two and a half yards long, so as to make a kind of dark cabinet. We sat about half a yard, or even sometimes nearer, in front of these curtains.
-Those present were General and Mme. Noel, Mlle. X., Delanne, and myself, also Marthe Béraud’s two younger sisters, Marie and Paule, who sat far from the curtain. Light was given by a photographer’s red lamp. Within the curtains were two chairs, minutely inspected, one for Marthe and one for a negress, Aischa. The part played by Aischa seems absolutely nil. Mme. Noel made a point of her being present, but our best results occurred in Aischa’s absence.
+The experiments at Algiers were held in a small, isolated building over a stable. The window was blocked up and remained shut at all times. The only door was locked at the beginning of every séance. It is the only room in the building, and before every séance everything was minutely inspected by Delanne and myself. Two curtains were stretched across one corner of the room as shown in Fig. 20, the curtain being about two and a half yards long, so as to make a kind of dark cabinet. We sat about half a yard, or even sometimes nearer, in front of these curtains. Those present were General and Mme. Noel, Mlle. X., Delanne, and myself, also Marthe Béraud’s two younger sisters, Marie and Paule, who sat far from the curtain. Light was given by a photographer’s red lamp. Within the curtains were two chairs, minutely inspected, one for Marthe and one for a negress, Aischa. The part played by Aischa seems absolutely nil. Mme. Noel made a point of her being present, but our best results occurred in Aischa’s absence.
+{figure 20} Fig. 20.—Diagram of the cabinet at the Villa Carmen. A B, the curtains, opening at M, N. M, Marthe’s chair; N, that of Aischa. We were before the curtain. X, place of origin of the materialization that moved to O.
 Everything that took place in the room could be seen perfectly
 
 <!-- Page 525 -->
@@ -5344,12 +5141,11 @@ It seems to me impossible, however slight and supple Marthe may be, that she sho
 <!-- Page 527 -->
 
 + plained, and the sinking into the floor afterwards? when very shortly after we saw Marthe sitting quietly in her chair, asleep.
-Several photographs were taken by Delanne and myself, stereo-
-> Fig. 21.—Photograph of Bien Boa. Marthe is seen seated. Note the helmet covered with drapery, the height of the figure which is in front of Marthe, not apparently supported by lower limbs. Her stereoscopic photograph is much better than this one. scopic and other. They show some interesting details on which
-Sir Oliver Lodge has made acute criticisms, saying that they were the best metapsychic photographs that he had seen.
+Several photographs were taken by Delanne and myself, stereoscopic and other. They show some interesting details on which Sir Oliver Lodge has made acute criticisms, saying that they were the best metapsychic photographs that he had seen.
 
 <!-- Page 528 -->
 
+{figure 21} Fig. 21.—Photograph of Bien Boa. Marthe is seen seated. Note the helmet covered with drapery, the height of the figure which is in front of Marthe, not apparently supported by lower limbs. Her stereoscopic photograph is much better than this one.
 The softness and semi-vaporous outline of the hands are curious; likewise the veil surrounding the phantom has indeterminate outlines contrasting strongly with the sharp outline of Aischa’s shoulder. A thick, black, artificial-looking beard covers the mouth and chin. A whitish fluidic mass is noticeable in front of the curtain. This cannot be a photographic error, though we only noticed it on the plate; it appears on both photographs taken with different cameras. The plane of the phantom is in front of Marthe. Bien Boa would seem to be a bust only floating in space in front of Marthe, whose bodice can be seen. Low down, between the curtain and Marthe’s black skirt, there seem to be two small whitish rods like supports to the phantom form.
 The only defective side to the experiment as evidenced by the photograph is that Marthe’s left arm which seems resting on Aischa’s chair appears empty, though the vacuity is not complete; but Marthe’s bodice, knees, and body are so clearly discernible that this apparent emptiness of the left sleeve does not seem to be a serious objection, though I am careful to draw attention to this point.
 It is absolutely impossible that this phantom should be a stranger invading the cabinet; and it is impossible that Marthe could have invested herself with a helmet and sheet, and induce at the same time the white cloud in front of the curtain. Everything happens as though fluidic vapour emerged from her head and her right side, masking both, and rising into the air without any means of support but her head and body.
@@ -5388,13 +5184,11 @@ The white substance was seen on the medium’s left shoulder, then on her abdome
 
 <!-- Page 532 -->
 
-> + Fig. 22.—Ectoplasm of Marthe-Eva (After Mme. Bisson and Schrenck-Notzing).
-> Enlargement of the negative. On the right the head of Marthe, whose neck and chin are clearly visible. Fluidic extended matter that seems to proceed from her hair and neck hangs down like bonnet-ribbons.
-> On the left the beginning of a materialized face, still imperfect and covered by a veil. The nostrils are barely found (experiment of December 30, 1911).
 
 <!-- Page 533 -->
 
 + in sight holding the curtain during the whole time. A white and brownish mass was visible on Eva’s knees. On a sign Schrenck entered the cabinet suddenly, put on the light, and took Eva’s hands, while Klapka tried to seize the white substance, but could grasp nothing, for it disappeared at once. The experiment was resumed, in spite of the terror evinced by Eva of this attempt, and the face of a man appeared, which vanished after a few seconds.
+{figure 22} Fig. 22.—Ectoplasm of Marthe-Eva (After Mme. Bisson and Schrenck-Notzing). Enlargement of the negative. On the right the head of Marthe, whose neck and chin are clearly visible. Fluidic extended matter that seems to proceed from her hair and neck hangs down like bonnet-ribbons. On the left the beginning of a materialized face, still imperfect and covered by a veil. The nostrils are barely found (experiment of December 30, 1911).
 At the séance of June 13, 1913, in presence of Dr. Bourbon and Mme. Bisson (see p. 208), the substance emerged from the medium’s mouth; at its end was a materialized finger. M. Bourbon took hold of this as it came from Eva’s mouth, and verified the bone in it, and also that it was flexible. This finger came right through the tulle with which the medium’s head was covered, the tulle showing no sign of being torn (Schrenck-Notzing, Pl. xxi). The apparition (the form of a man, much larger than Eva, with long moustaches) came out of the cabinet, began to speak, and went to Mme. Bisson, who kissed him on his cheek. The sound was quite audible.
 The experiment of November 30, 1912 (Schrenck-Notzing, p. 379 and Fig. 107, Pl. xi), is particularly interesting. Both of Eva’s hands can be seen holding the curtain. The white substance then exuded from the left shoulder, falling over the chest. This substance became more and more dense and finally took the shape of a human face; Schrenck, who up to that time had kept Eva’s hands in sight or had held them, let go his hold at Eva’s request, and the form then became clearer.
 It is to be noted that these faces (and many others), as shown by the photographs, are not in relief. They are like drawings; and, more strange still, something like folds in the paper of a drawing are visible; as if a drawing had been folded three or four times and unfolded to be photographed, so that the materializations are in these cases flat, or materialized drawings.
@@ -5432,6 +5226,7 @@ This amazing experiment, the first, was followed by yet another, the third, stil
 
 <!-- Page 538 -->
 
+{figure 23} Fig. 23.—Ectoplasms of Marthe (after my drawings).
 “After half an hour’s wait, the curtains open of themselves. On the floor is a small white tract that grows into an ovoid, puts out an extension, and mounts on the arm of the chair. At this
 
 <!-- Page 539 -->
@@ -5440,8 +5235,7 @@ This amazing experiment, the first, was followed by yet another, the third, stil
 
 <!-- Page 540 -->
 
-| I6.
-15. closely: the stem is a greyish white, less white than the trimming of Marthe’s bodice and softer in outline. There are swellings in it like an empty snake-skin whilst the two masses, B and X, seem
++ closely: the stem is a greyish white, less white than the trimming of Marthe’s bodice and softer in outline. There are swellings in it like an empty snake-skin whilst the two masses, B and X, seem
 
 <!-- Page 541 -->
 
@@ -5475,14 +5269,15 @@ Two phases can be distinguished: a rudimentary phase, a sort of rough draft, and
 <!-- Page 544 -->
 
 + the organized form may probably appear immediately without being preceded by the indistinct cloudy phase.
-To confirm the authenticity of the phenomena, I cannot do better than reproduce side by side the notes taken by me in 1906 and those published by Geley in 1920. I have changed nothing in
-| C. Richet’s Notes (1906).
-| On the ground a small white
-> tract which grows, makes an ovoid mass, and puts forth a prolongation. This mounts on the arm of the chair. At this moment there are visible two horns like those of a snail which seem to direct the movements. A lower mass, X, on the ground; and an upper mass, B, united to the former, which has climbed over the arm of the chair. I can look at this formation from a very short distance. The stem is greyish white, with swellings like an empty snake-skin. The mass X is on Marthe’s knees, while the mass B spreads itself on the floor like an amœba. The mass X is greyish, gelatinous, and barely visible. It is then on Marthe’s knees. Little by little it seems to split into digits at its end. It is like the embryo of a hand, ill-formed but clear enough to enable me to say that it is a left hand seen from the back. Fresh progress: the little finger separates almost completely: then the following changes, very quick but very clear: a hand with closed fingers, seen from the back, with a little finger extended, an ill-formed thumb, and higher up a swelling that resembles the carpal bones. I think I see the creases in the skin. either. We experimented quite separately with Marthe, I in 1906 and Geley in 1910. We did not communicate our notes to each
+To confirm the authenticity of the phenomena, I cannot do better than reproduce side by side the notes taken by me in 1906 and those published by Geley in 1920. I have changed nothing in either. We experimented quite separately with Marthe, I in 1906 and Geley in 1910. We did not communicate our notes to each
 
 <!-- Page 545 -->
 
 + other nor publish anything. They are therefore quite independent results.
+{label} C. Richet’s Notes (1906).
+> On the ground a small white tract which grows, makes an ovoid mass, and puts forth a prolongation. This mounts on the arm of the chair. At this moment there are visible two horns like those of a snail which seem to direct the movements. A lower mass, X, on the ground; and an upper mass, B, united to the former, which has climbed over the arm of the chair. I can look at this formation from a very short distance. The stem is greyish white, with swellings like an empty snake-skin. The mass X is on Marthe’s knees, while the mass B spreads itself on the floor like an amœba. The mass X is greyish, gelatinous, and barely visible. It is then on Marthe’s knees. Little by little it seems to split into digits at its end. It is like the embryo of a hand, ill-formed but clear enough to enable me to say that it is a left hand seen from the back. Fresh progress: the little finger separates almost completely: then the following changes, very quick but very clear: a hand with closed fingers, seen from the back, with a little finger extended, an ill-formed thumb, and higher up a swelling that resembles the carpal bones. I think I see the creases in the skin.
+{label} Geley’s Notes. “From the Unconscious to the Conscious,” 1919.
+> “From the mouth of Eva there descends to her knees a cord of white substance of the thickness of two fingers; this ribbon takes under our eyes varying forms, that of a large perforated membrane, with swellings and vacant spaces; it gathers itself together, retracts, swells, and narrows again. Here and there from the mass appear temporary protrusions, and these for a few seconds assume the form of fingers, the outline of hands, and then re-enter the mass. Finally the cord retracts on itself, lengthens to the knees, its end rises, detaches itself from the medium and moves towards me. I then see the extremity thicken like a swelling, and this terminal swelling expands into a perfectly modelled hand. I touch it; it gives a normal sensation; I feel the bones, and the fingers with their nails. Then the hand contracts, diminishes, and disappears in the end of the cord.” (Page 57, English translation.)
 It is impossible to suppose that Geley (whom I hardly knew in 1910) and myself were similarly hallucinated five years apart by the same illusion.
 Geley, after describing very precisely the variations in the gelatinous embryo-plastic mass, adds, “I do not say merely ‘There was no trickery.’ I say,” There was no possibility of trickery. Nearly all the materializations took place under my own eyes, and I have observed the whole of their genesis and development.’”
 I can say exactly the same.
@@ -5570,9 +5365,8 @@ It is difficult or impossible to imagine that these are frauds or illusions. Fra
 
 <!-- Page 553 -->
 
-+ a whole series of costumes would be needed, to be bought at a shop and to be used at the séances where hands were held, if not rigorously, yet sufficiently well. And why should this be done? If Mme. Lacombe wished to deceive she might have given stranger things. There is no reason to suspect the good faith of Mme.
-| Fig. 24.—Materialization of M. Furtado, with a death’s-head (after Mme. Frondoni-Lacombe).
-Furtado, who was very sceptical, nor of Mme. Ponsa, who was Mme. Lacombe’s intimate friend.
++ a whole series of costumes would be needed, to be bought at a shop and to be used at the séances where hands were held, if not rigorously, yet sufficiently well. And why should this be done? If Mme. Lacombe wished to deceive she might have given stranger things. There is no reason to suspect the good faith of Mme. Furtado, who was very sceptical, nor of Mme. Ponsa, who was Mme. Lacombe’s intimate friend.
+{figure 24} Fig. 24.—Materialization of M. Furtado, with a death’s-head (after Mme. Frondoni-Lacombe).
 Although it is probable that Countess Castelvitch was the principal medium, Madeleine Frondoni-Lacombe also had remarkable phenomena in full light when alone with her friend, Mme. d’An-drade (p. 208), who also had some manifestations that seem genuine. Holding both of Mme. d’Andrade’s hands, Mme. Lacombe saw in full sunlight a parasol rise up, lower itself, and ad-
 
 <!-- Page 554 -->
@@ -6332,16 +6126,11 @@ As all degrees of personification are observed, the manifesting
 
 <!-- Page 629 -->
 
-+ personalities rarely or never show such strong individuality as did George Pelham, so conformable to the actual person who lived. Sometimes, as in the case of Phinuit, G. P.’s predecessor, the personalities produced are imaginary. John King is probably a fanciful creation of Eusapia; and Rector, Imperator, and Mentor are fanciful creations of Stainton Moses. The queerest personalities can easily be evoked by hypnotic suggestions. The only difference between the somnambule and the medium is that while the actions
-| ‘isumicv
-| ■ p enan a Ccjcxtt
-Fig. 25.—Comparison of the authentic signatures of the Syndic Chaumontet and
-| the Curé Burnier with those written by Helen Smith. The top and bottom lines are from Helen’s hand.
-| (After Flournoy, loc. cit., p. 409.)
-of the former are due to the verbal suggestion of the magnetizer, those of the latter are due to an auto-suggestion whose origin is unknown. Since it is impossible to accept as authentic the childish personifications of common hypnotism, why should we accept those that are a little more perfect? The transition from the one to the other is gradual; where are we to stop? What criterion have we for saying “This one is true, that is imaginary?” We see so many that are obviously imaginary that we can scarcely avoid the inference that all are.
++ personalities rarely or never show such strong individuality as did George Pelham, so conformable to the actual person who lived. Sometimes, as in the case of Phinuit, G. P.’s predecessor, the personalities produced are imaginary. John King is probably a fanciful creation of Eusapia; and Rector, Imperator, and Mentor are fanciful creations of Stainton Moses. The queerest personalities can easily be evoked by hypnotic suggestions. The only difference between the somnambule and the medium is that while the actions of the former are due to the verbal suggestion of the magnetizer, those of the latter are due to an auto-suggestion whose origin is unknown. Since it is impossible to accept as authentic the childish personifications of common hypnotism, why should we accept those that are a little more perfect? The transition from the one to the other is gradual; where are we to stop? What criterion have we for saying “This one is true, that is imaginary?” We see so many that are obviously imaginary that we can scarcely avoid the inference that all are.
 
 <!-- Page 630 -->
 
+{figure 25} Fig. 25.—Comparison of the authentic signatures of the Syndic Chaumontet and the Curé Burnier with those written by Helen Smith. The top and bottom lines are from Helen’s hand. (After Flournoy, *loc. cit.*, p. 409.)
 The ease and frequency with which factitious personalities are produced renders the production of real personifications very doubtful.
 We may hesitate a moment when Helen accurately reproduces Burnier’s signature, for she signs like Burnier, whose writing she has doubtless never seen; but she also incarnates Cagliostro and Marie Antoinette! Why, then, should the personification of Burnier be more real than that of Marie Antoinette, of Cagliostro, of an Indian prince, or any other of the manifestly imaginary creations? The similitude of writing need not trouble us; for there is nothing to show that cryptesthesia may not extend even to that: Helen Smith sees before her the signature of Burnier by her cryptesthesia and then she imagines herself to be Burnier in virtue of the natural tendency of mediums to impersonate.
 T. Flournoy, to whom we owe an admirable study of Helen Smith, does not even go so far as to admit cryptesthesia. He supposes that there is a revival of an old remembrance, and thinks (without, however, advancing any proof) that Helen Smith must have seen a signature of Burnier at some time or other. In order to reach this point he is obliged to make a long series of unlikely suppositions. It seems to me more reasonable to admit cryptesthesia, proved by thousands of observations and experiments, and extremely probable in an excellent medium like Helen Smith.

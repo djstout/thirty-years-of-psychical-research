@@ -165,16 +165,82 @@ STRUCTURE = [
     (598, 18, 1, ["### 3. Telekinesis in Haunted Houses"]),
     (611, 17, 1, ["### 4. Conclusions"]),
     (615, 0, 1, ["# Book IV: Conclusion", "## I"]),
+    # the figures, each with its caption as printed (in capitals and small capitals here and there: set in roman); a
+    # figure waits for the end of the paragraph it stands in. Lines of the captions and the figures' own lettering go.
+    (115, 0, 4, ["{figure 1} Fig. 1.—Three experiments by Mr. Guthrie and Miss Edwards. The drawings on the right are "
+                 "the reproductions of Mr. Guthrie’s original designs on the left. Miss Edwards’s eyes were bandaged, but "
+                 "she was too far away to see anything even had this not been done."]),
+    (146, 2, 1, ["{figure 2} Fig. 2.—Rough sketch made from the description by Alice."]),
+    (146, 5, 0, ["{figure 3} Fig. 3.—The clock in Mr. C.’s house as sketched by P. Renouard."]),
+    (150, 17, 6, ["{figure 4-5} Figs. 4 and 5.—Representing the sketch of the frame containing the second (Fig. 5). "
+                  "Fig. 4 was placed in a thick sealed envelope. Alice saw Fig. 5, though this was not in the envelope, "
+                  "but was in the frame itself at M. Héricourt’s house. There were therefore two distinct phases in the "
+                  "cryptesthesia."]),
+    (151, 15, 2, ["{figure 6-7} Figs. 6 and 7.—Sketch by Ferrari (Fig. 6) and reproduction by Alice (Fig. 7)."]),
+    (152, 7, 4, ["{figure 8} Fig. 8.—Drawing (a bunch of grapes) placed in an opaque envelope, the contents of which I am "
+                 "ignorant of. Drawing made by Alice. She made five drawings in succession (which I do not give here, "
+                 "*brevitatis causa*), each approaching nearer the final result."]),
+    (153, 8, 2, ["{figure 9} Fig. 9.—Last drawing given by Alice for the bunch of grapes."]),
+    (188, 14, 3, ["{figure 10} Fig. 10.—Arrangements for experiment with a hidden alphabet. E. D. C. are at the tilting "
+                  "table with their backs to A. and B., who have the alphabet before them. The bell is so fixed as to ring "
+                  "if the table tilts."]),
+    (445, 0, 4, ["{figure 11} Figs. 11 and 11a.—Telekinesis by Stanislawa Tomczyk (After Ochorowicz). 1. Raising a pair "
+                 "of scissors. 2. Raising a box of matches. The negatives are so sharp that if there were a thread it "
+                 "would be visible."]),
+    (446, 8, 4, ["{figure 12} Fig. 12.—Telekinesis by Stanislawa Tomczyk (After Schrenck-Notzing). The rising of a ball. "
+                 "The fluidic thread, by enlarging (Fig. 13) becomes visible, starting from the nail and showing swellings "
+                 "in its path."]),
+    (447, 0, 1, ["{figure 13} Fig. 13.—Enlargement of Fig. 12."]),
+    (450, 5, 11, ["{figure 14-16} Figs. 14, 15, 16.—Diagrams to Explain the Theory of an Ectoplasmic Cantilever (After "
+                  "Crawford). The dotted lines indicate the cantilever. Miss Goligher is supposed to be sitting on the "
+                  "chair, which is upon the platform of a weighing machine. The extruded substance acts on the table at P, "
+                  "sometimes taking a purchase on the ground, as in Fig. 15, sometimes acting as a cantilever (Fig. 14). "
+                  "In Fig. 16, the ectoplasm is represented as it generally occurs, enlarged where it proceeds from the "
+                  "medium and where it acts on the table. It is invisible, though it has weight, gives a sensation on "
+                  "contact, and can make an imprint on plastic or coloured substances."]),
+    (453, 0, 9, ["{figure 17} Fig. 17.—Ectoplasm of Linda Gazzera (After Charles Richet and George de Fontenay). "
+                 "Experience of April 19, 1905. De Fontenay at the right, Argentine on the left. I was holding my right "
+                 "hand continuously without interruption. The hand which appeared high above behind the curtain was "
+                 "released by a fluidic thread from the head of Linda. One could see the nails and all the phalanges. "
+                 "Experienced at home in my library."]),
+    (514, 8, 2, ["{figure 18} Fig. 18.—Photograph of William Crookes and Katie King (Taken probably in 1872.)"]),
+    (522, 0, 2, ["{figure 19} Fig. 19.—Eusapia Paladino. Photograph taken by G. de Fontenay. Eusapia’s two hands were "
+                 "held by the experimenters, nevertheless two hands are visible over her head."]),
+    (524, 12, 7, ["{figure 20} Fig. 20.—Diagram of the cabinet at the Villa Carmen. A B, the curtains, opening at M, N. "
+                  "M, Marthe’s chair; N, that of Aischa. We were before the curtain. X, place of origin of the "
+                  "materialization that moved to O."]),
+    (527, 3, 4, ["{figure 21} Fig. 21.—Photograph of Bien Boa. Marthe is seen seated. Note the helmet covered with "
+                 "drapery, the height of the figure which is in front of Marthe, not apparently supported by lower limbs. "
+                 "Her stereoscopic photograph is much better than this one."]),
+    (532, 0, 7, ["{figure 22} Fig. 22.—Ectoplasm of Marthe-Eva (After Mme. Bisson and Schrenck-Notzing). Enlargement of "
+                 "the negative. On the right the head of Marthe, whose neck and chin are clearly visible. Fluidic extended "
+                 "matter that seems to proceed from her hair and neck hangs down like bonnet-ribbons. On the left the "
+                 "beginning of a materialized face, still imperfect and covered by a veil. The nostrils are barely found "
+                 "(experiment of December 30, 1911)."]),
+    (537, 0, 0, ["{figure 23} Fig. 23.—Ectoplasms of Marthe (after my drawings)."]),     # drawn over pp. 517–520
+    (540, 0, 2, []),                                                    # the drawings' numbers 16, 15
+    (544, 5, 38, []),               # the two columns of notes, set after the paragraph they interrupt (hand.md, 545)
+    (553, 5, 2, ["{figure 24} Fig. 24.—Materialization of M. Furtado, with a death’s-head (after Mme. "
+                 "Frondoni-Lacombe)."]),
+    (629, 8, 6, ["{figure 25} Fig. 25.—Comparison of the authentic signatures of the Syndic Chaumontet and the Curé "
+                 "Burnier with those written by Helen Smith. The top and bottom lines are from Helen’s hand. (After "
+                 "Flournoy, *loc. cit.*, p. 409.)"]),
 ] + [(p, i, 1, [f"## {n}"]) for p, i, n in [
     (616, 34, "II"), (617, 27, "III"), (618, 30, "IV"), (619, 28, "V"), (620, 9, "VI"), (621, 26, "VII"), (622, 5, "VIII"),
     (624, 28, "IX"), (625, 21, "X"), (625, 34, "XI"), (634, 34, "XII"), (637, 4, "XIII"), (637, 10, "XIV"), (638, 13, "XV"),
     (639, 4, "XVI"), (643, 23, "XVII"), (644, 6, "XVIII")]]
-# Passages set by hand from the scan (proofreading/hand.md): PDF page -> (first line, line after the last) replaced
-HAND_LINES = {}
+# Passages set by hand from the scan (proofreading/hand.md): PDF page -> [(first line, line after the last)] replaced
+# (None: to the foot of the page; the same first line twice: inserted before it, replacing nothing)
+HAND_LINES = {106: [(11, 17)], 107: [(18, 34)], 108: [(0, 19), (44, 57)], 109: [(2, 15)], 110: [(4, 28)],
+              111: [(17, 33), (38, 54)], 112: [(4, 58)], 117: [(0, None)], 153: [(12, 26)], 210: [(18, 27)],
+              211: [(2, 16)], 214: [(7, 19)], 250: [(24, 39)], 251: [(17, 29)], 256: [(18, 27)],
+              278: [(28, 34), (36, 51)], 397: [(33, 41)], 545: [(2, 2)]}
 # Pages whose notes the space above them does not show: PDF page -> the line the notes begin at. Checked on the scan.
 NOTES_AT = {}
 # Verse set flush left, its turnovers set in: PDF page -> (first line, last line). Checked on the scan.
 VERSE_AT = {}
+# Body text set beside a figure, so in from the left edge: PDF page -> (first line, last line). Checked on the scan.
+BESIDE_FIGURE = {151: (5, 14)}
 # Lines that carry on their paragraph though the line above seems to end one, and lines that begin one though their
 # indent reads too small: (PDF page, start of the line). Each checked on the scan.
 CARRY_ON = []
@@ -193,16 +259,17 @@ def geometry():
 
 
 def hand_pages():
-    """{PDF page: [blocks]} from proofreading/hand.md (lines beginning with % are comments)."""
+    """{(PDF page, first line): [blocks]} from proofreading/hand.md, each passage under "<!-- Page P:A -->" (lines
+    beginning with % are comments; a line's "⏎" is a line break within a note)."""
     if not HAND.exists():
         return {}
     out, cur = {}, None
     for line in HAND.read_text(encoding="utf-8").splitlines():
-        m = re.fullmatch(r"<!-- Page (\d+) -->", line.strip())
+        m = re.fullmatch(r"<!-- Page (\d+):(\d+) -->", line.strip())
         if m:
-            cur = out.setdefault(int(m.group(1)), [])
+            cur = out.setdefault((int(m.group(1)), int(m.group(2))), [])
         elif line.strip() and cur is not None and not line.startswith("%"):
-            cur.append(line)
+            cur.append(line.replace("⏎", NOTE_LINE))
     return out
 
 
@@ -277,8 +344,9 @@ def classify(p, lines, g, taken):
     widest = max((x[2] - x[0] for x in boxed), default=0)
     edge = left_edge([(x[0], x[1]) for x in boxed if x[2] - x[0] >= 0.85 * widest] or [(x[0], x[1]) for x in boxed])
     # verse (and lines set like it: a centred attribution): set in well beyond a paragraph's indent
+    beside = {j for j, (i, _, x) in enumerate(rows) if p in BESIDE_FIGURE and BESIDE_FIGURE[p][0] <= i <= BESIDE_FIGURE[p][1]}
     verse = {j for j, (i, _, x) in enumerate(rows) if x and x[0] - edge(x[1]) > VERSE_INDENT
-             or p in VERSE_AT and VERSE_AT[p][0] <= i <= VERSE_AT[p][1]}
+             or p in VERSE_AT and VERSE_AT[p][0] <= i <= VERSE_AT[p][1]} - beside
     flags = small_flags(rows, m, verse)
     body = [(x[0], x[1]) for j, ((i, l, x), s) in enumerate(zip(rows, flags)) if x and not s and j not in verse]
     edge = left_edge(body or [(r[2][0], r[2][1]) for r in rows if r[2]])
@@ -306,7 +374,7 @@ def classify(p, lines, g, taken):
     out, prev_line, prev_short = {}, "", False
     for j, (i, l, x) in enumerate(rows):
         kind = "note" if j >= notes_from else "verse" if j in verse else "small" if flags[j] else "body"
-        ind = (x[0] - edge(x[1])) if x else 0
+        ind = (x[0] - edge(x[1])) if x and j not in beside else 0
         short = bool(x) and right - x[2] > SHORT
         ends = short and re.search(r"[.?!:’”)\]]\W*$", l) is not None
         # a line set in after a full line that breaks off mid-sentence is not a new paragraph
@@ -426,6 +494,8 @@ def main():
     cur = None      # the open block: [kind, text]
     ended = False   # the last body line ended a paragraph short of the right edge
 
+    pending = []    # figures to set after the paragraph that runs on past them
+
     def flush():
         nonlocal cur
         if cur:
@@ -445,19 +515,26 @@ def main():
         for first, n, blocks in structure.get(p, []):
             taken.update(range(first, first + n))
             at[first] = blocks
-        if p in HAND_LINES:
-            a, b = HAND_LINES[p]
+        for a, b in HAND_LINES.get(p, []):
             b = len(lines) if b is None else b
             taken.update(range(a, b))
-            at[a] = ["{hand}"]
+            at.setdefault(a, []).append(f"{{hand {a}}}")
         rows = classify(p, lines, g, taken)
         first_on_page = True
         for i in range(len(lines)):          # in printed order, so a heading falls where it stood
-            if i in at and at[i]:
+            figures = [b for b in at.get(i, []) if b.startswith("{figure")]
+            pending.extend(figures)            # a figure waits for the end of the paragraph it interrupts
+            blocks = [b for b in at.get(i, []) if b not in figures]
+            if blocks:
                 flush()
+                out.extend(pending)
+                pending.clear()
                 ended = False
-                for b in at[i]:
-                    out.extend(hand.get(p, []) if b == "{hand}" else [b])
+                for b in blocks:
+                    m = re.fullmatch(r"\{hand (\d+)\}", b)
+                    if m and not hand.get((p, int(m.group(1)))):
+                        sys.exit(f"hand.md has no passage for page {p}, line {m.group(1)}")
+                    out.extend(hand[p, int(m.group(1))] if m else [b])
                 first_on_page = False
             if i not in rows:
                 continue
@@ -505,6 +582,9 @@ def main():
                 prev = next((o for o in reversed(out) if o.strip() and "<!--" not in o and not re.match(r"\[\S+\] ", o)), "")
                 cont = first_on_page and not starts and prev and not prev.startswith(("#", "{", "|"))
                 flush()
+                if not cont:
+                    out.extend(pending)
+                    pending.clear()
                 if block == "body":
                     cur = ["cont" if cont else "body", l]
                 else:
@@ -512,6 +592,7 @@ def main():
             first_on_page = False
         flush()
     flush()
+    out.extend(pending)
     OUT.write_text("\n".join(out).lstrip() + "\n", encoding="utf-8")
     HYPHENS.write_text("# Hyphens kept at a line end\n\nBy scripts/layout.py: check each on the scan; a word to join goes in "
                        "JOIN.\n\n" + "".join(f"- {w}\n" for w in sorted(set(KEPT))), encoding="utf-8")

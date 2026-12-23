@@ -22,7 +22,8 @@ def numbers(t):
     a time (108. 42, 10. 30): the book sets none. A figure of one digit after a point is a note mark, left alone (the
     few such decimals are in proofreading.py), as are lists of pages (pp. 122, 282)."""
     t = THOUSANDS.sub(lambda m: m.group(1) + m.group(2).replace(", ", ","), t)
-    return DECIMAL.sub(r"\1.\2", t)
+    t = DECIMAL.sub(r"\1.\2", t)
+    return re.sub(r"(?<=\d) ?: ?(?=\d)", " : ", t)          # a ratio, set 1 : 6 as the book sets it
 
 
 CONTRACTION = re.compile(r"(?<=[A-Za-z.])’ (?=(?:s|t|ll|re|ve|d|m|clock)\b)")

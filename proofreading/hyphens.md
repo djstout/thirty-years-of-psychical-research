@@ -76,7 +76,6 @@ By scripts/layout.py: check each on the scan; a word to join goes in JOIN.
 - grey-headed
 - half-invisible
 - half-sleep
-- ill-formed
 - ill-understood
 - in-adaequaten
 - in-law
@@ -86,7 +85,6 @@ By scripts/layout.py: check each on the scan; a word to join goes in JOIN.
 - mal-observation
 - mani-festar
 - night-lamp
-- non-Figs
 - non-metapsychic
 - old-fashioned
 - om-nino
