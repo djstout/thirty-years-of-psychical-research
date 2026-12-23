@@ -23,6 +23,7 @@ def numbers(t):
     few such decimals are in proofreading.py), as are lists of pages (pp. 122, 282)."""
     t = THOUSANDS.sub(lambda m: m.group(1) + m.group(2).replace(", ", ","), t)
     t = DECIMAL.sub(r"\1.\2", t)
+    t = re.sub(r"\b(\d{1,3})\. (\d\d)\b(?=[,;])", r"\1.\2", t)        # a time or a decimal: 10. 30, 108. 42
     return re.sub(r"(?<=\d) ?: ?(?=\d)", " : ", t)          # a ratio, set 1 : 6 as the book sets it
 
 
@@ -31,11 +32,15 @@ ELISION = re.compile(r"\b([dlLDjJnNsScCmMtTO]|[Qq]u|aujourd|[Jj]usqu|[Ll]orsqu|[
 # the readings also take the apostrophe of a French elision for an opening quotation mark, often with a space before
 ELISION_OPEN = re.compile(r"\b([dlLDjJnNcC]|[Qq]u) ?‘ ?(?=[A-Za-zÀ-ÿœŒæÆ])")
 
+# a possessive after an initial: the readings set A. ‘s, the book A.’s
+INITIAL_S = re.compile(r"\b([A-Z][a-z]?\.) ?[‘’] ?s\b")
+
 
 def apostrophes(t):
     """The readings set a space after an apostrophe: o’ clock, G.’ s, d’ Arc. The book sets none, after an English
     contraction or a French elision. A closing quotation mark keeps its space."""
     t = CLOCK.sub("o’clock", OER.sub("o’er", t))                    # o ‘clock, ơ ‘clock, ơ’ clock; ơ ‘er
+    t = INITIAL_S.sub(r"\1’s", t)                                  # A. ‘s vision: A.’s
     return ELISION_OPEN.sub(r"\1’", ELISION.sub(r"\1’", CONTRACTION.sub("’", t)))
 
 

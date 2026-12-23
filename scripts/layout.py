@@ -535,8 +535,8 @@ def join_lines(a, b, words):
                 return a[:-1] + b
             KEPT.append(f"{m1.group(1)}-{m2.group(1)}")
         return a + b
-    if a.endswith(("—", "‘", "“")):
-        return a + b
+    if a.endswith(("—", "‘", "“")) or b.startswith("—") and not b.startswith("——"):
+        return a + b                                     # a dash at either end of a line: "it seems to me / —to"
     return a + " " + b
 
 

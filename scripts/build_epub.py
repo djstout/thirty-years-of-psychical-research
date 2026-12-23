@@ -1,19 +1,21 @@
 #!/usr/bin/env python3
-"""Build the Anamnesis Edition EPUB of *Matter and Memory* (Henri Bergson, authorized translation by Nancy Margaret
-Paul and W. Scott Palmer; Swan Sonnenschein & Co., London, and The Macmillan Co., New York, 1911).
+"""Build the Anamnesis Edition EPUB of *Thirty Years of Psychical Research* (Charles Richet, translated from the
+French by Stanley De Brath; The Macmillan Company, New York, 1923).
 
-    python3 scripts/build_epub.py      # writes build/Matter and Memory.epub
+    python3 scripts/build_epub.py      # writes build/Thirty Years of Psychical Research.epub
 
-Sources, all made from free readings of the scan and settled on the scan itself (docs/plan.md):
+Sources, all made from free readings of the scan and settled on the scan itself:
   proofreading/text-final.md   the text, page by page (scripts/layout.py, notes.py, find_italics.py); its markup is
-                               described in scripts/layout.py; ⟦…⟧ is a marginal note, where it stands beside the text
+                               described in scripts/layout.py
+  scripts/contents.py          the printed Contents, entry by entry
   proofreading/index.md        the index, line by line (when it is ready)
   proofreading/about.html      the note on the text
-  artwork/figure-N.jpg         the five figures, cut from the scan
+  artwork/figure-ID.jpg        the figures, cut from the scan (scripts/figures.py)
 
-Page numbers: the `<!-- Page N -->` markers are pages of the scan PDF. The printed page is N - 22 from Chapter I
-(scan 23, p. 1) to the end of the index (scan 361, p. 339); the title to the Contents (scans 3-22) are pp. i-xx.
+Page numbers: the `<!-- Page N -->` markers are pages of the scan PDF. The printed page is N - 20 from the half-title
+(scan 21, p. 1) to the end of the index (scan 666, p. 646); the half-title to the Contents (scans 5-20) are pp. i-xvi.
 """
+import difflib
 import html
 import re
 import sys
@@ -22,7 +24,11 @@ import zipfile
 from datetime import datetime, timezone
 from pathlib import Path
 
+from PIL import Image
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import contents as printed  # noqa: E402
+import figures  # noqa: E402
 import layout  # noqa: E402
 import text as page_text  # noqa: E402
 
@@ -32,25 +38,28 @@ INDEX_MD = ROOT / "proofreading" / "index.md"
 ABOUT = ROOT / "proofreading" / "about.html"
 COVER = ROOT / "artwork" / "cover.jpg"
 CSS = Path(__file__).resolve().parent / "book.css"
-OUT = ROOT / "build" / "Matter and Memory.epub"
-BOOK_ID = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, "reader-edition/matter-and-memory/1911"))
+TITLE = "Thirty Years of Psychical Research"
+OUT = ROOT / "build" / f"{TITLE}.epub"
+BOOK_ID = "urn:uuid:" + str(uuid.uuid5(uuid.NAMESPACE_URL, "reader-edition/thirty-years-of-psychical-research/1923"))
 
 # The Anamnesis Edition: its number (raise it for each release) and who prepared it
 EDITION, EDITION_YEAR, EDITOR = "1.0", "2026", "Daniel Stout II"
-REPO = "https://github.com/djstout/matter-and-memory"
-SCAN = "https://archive.org/details/mattermemor00berg"
+REPO = "https://github.com/djstout/thirty-years-of-psychical-research"
+SCAN = "https://archive.org/details/b30010135"
 
-ROMAN = ["", "i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x", "xi", "xii", "xiii", "xiv", "xv", "xvi",
-         "xvii", "xviii", "xix", "xx"]
-INDEX_PAGES = range(355, 362)
+ROMAN = ["", "i", "ii", "iii", "iv", "v", "vi", "vii", "viii", "ix", "x", "xi", "xii", "xiii", "xiv", "xv", "xvi"]
+INDEX_PAGES = range(647, 667)          # the index's half-title and its blank (pp. 627-628), the index (pp. 629-646)
 FIGURES = ROOT / "artwork"
+BLANK = {14, 16, 21, 22, 67, 68, 417, 418}     # blank pages and half-titles within the text: their numbers only
+TRAILING = {16}                                # a blank page that closes the piece before it (after the Translator's Note)
+MOVED_NOTE = "Note.—For the bibliography"      # printed at the foot of the Preface (p. viii); the text keeps it on p. xi
 
 
 def page_label(pdf):
-    if 3 <= pdf <= 22:
-        return ROMAN[pdf - 2]
-    if 23 <= pdf <= 361:
-        return str(pdf - 22)
+    if 5 <= pdf <= 20:
+        return ROMAN[pdf - 4]
+    if 21 <= pdf <= 666:
+        return str(pdf - 20)
     return None
 
 
@@ -59,43 +68,61 @@ def roman_value(r):
     return sum(-v[a] if i + 1 < len(r) and v[a] < v[r[i + 1]] else v[a] for i, a in enumerate(r))
 
 
-# The Contents as printed (pp. xix-xx): the page each piece begins on. The build checks the text against it. (The
-# Translators' Note, p. v, is not in it.)
-CONTENTS = {
-    ("front", "Translators’ Note"): "v", ("front", "Introduction"): "vii",
-    **{("chapter", n): p for n, p in zip("I II III IV".split(), [1, 86, 170, 233])},
-    ("conclusion", None): 299,
-}
-# Each chapter's topics as the Contents give them, with the page each begins on: linked from the contents
-TOPICS = {
-    "I": [("Real action and virtual action", 1), ("Representation", 8), ("Realism and Idealism", 14),
-          ("The choice of images", 17), ("Relation between representation and action", 35),
-          ("The image and reality", 45), ("The image and affective sensation", 51),
-          ("Nature of affective sensation", 55), ("The image, apart from sensation", 59),
-          ("Natural extension of images", 62), ("Pure perception", 69), ("Approach to the problem of matter", 73),
-          ("Memory", 81)],
-    "II": [("The two forms of memory", 86), ("Movements and Recollections", 105), ("Recollections and movements", 118),
-           ("Realization of memories", 145)],
-    "III": [("Pure memory", 170), ("What the present is", 176), ("The unconscious", 181), ("Existence", 189),
-            ("Relation of past and present", 191), ("Memory and general ideas", 201), ("The Association of Ideas", 212),
-            ("The plane of action and the plane of dream", 217), ("The different planes of consciousness", 220),
-            ("Attention to life", 225), ("Mental equilibrium", 227), ("The Office of the body", 231)],
-    "IV": [("The problem of dualism", 233), ("Description of the Method", 238), ("Indivisibility of movement", 246),
-           ("Real movement", 254), ("Perception and matter", 259), ("Duration and tension", 267),
-           ("Extensity and extension", 277), ("Soul and body", 291)],
-}
-# Each figure's width as a share of the text's, as printed (the column is about 1,900 pixels of the scan)
-FIGURE_WIDTH = {1: 43, 2: 56, 3: 52, 4: 39, 5: 52}
+# ---------------------------------------------------------------------------------------------------------------
+# The figures
+# ---------------------------------------------------------------------------------------------------------------
+
+COLUMN = 2000          # the text's width on the scan, in pixels: a figure is set at its printed share of it
+# A figure drawn over several pages is one figure of several images
+FIGURE_IMAGES = {"23": ["23a", "23b", "23c", "23d"]}
 FIGURE_ALT = {
-    1: "Fig. 1: the object O with the circles A, B, C, D drawn about it, each wider than the last, and below it the "
-       "dotted circles B′, C′, D′",
-    2: "Fig. 2: a straight line ABOCD, its segments marked Pure memory, Memory image and Perception, crossed at O by a "
-       "dotted vertical line from M to P",
-    3: "Fig. 3: a horizontal line AB, with arrows pointing outwards along it, met at I by a vertical line CI with an "
-       "arrow pointing down",
-    4: "Fig. 4: an inverted cone with its base AB above and its point S resting on a plane P",
-    5: "Fig. 5: an inverted cone, base AB, point S resting on the plane P, cut across by the sections A′B′ and A″B″",
+    "1": "Fig. 1: three pairs of drawings, Mr. Guthrie's originals on the left and Miss Edwards's reproductions on the "
+         "right: a goblet on a stem, a circle beneath a cross, and a chair",
+    "2": "Fig. 2: a rough pen sketch of a tall clock case with a carved, peaked top and a round dial",
+    "3": "Fig. 3: a sketch of a clock with a peaked top and an oval dial",
+    "4-5": "Figs. 4 and 5: on the left, a square frame drawn with a small square at each corner; on the right, a drawing "
+           "of a soldier in uniform with a kepi, holding a sword, signed Poyet",
+    "6-7": "Figs. 6 and 7: two sketches of a circle ringed with rays like a sun; the first stands on a stem with feet",
+    "8": "Fig. 8: a drawing of a bunch of grapes hanging from a vine stem with its leaves",
+    "9": "Fig. 9: Alice's drawing: a cloud-like outline on a stem that divides into three roots",
+    "10": "Fig. 10: a white-on-black drawing of a séance room: three sitters, E, D and C, at a tilting table on the left, "
+          "their backs to A and B, who sit at another table with an alphabet before them",
+    "11": "Figs. 11 and 11a: two photographs of Stanislawa Tomczyk, eyes closed, her hands held apart above a pair of "
+          "scissors and a box of matches that hang in the air between them",
+    "12": "Fig. 12: a photograph of Stanislawa Tomczyk seated, eyes lowered, holding her hands on either side of a small "
+          "ball that hangs between them",
+    "13": "Fig. 13: an enlargement of the ball of Fig. 12, a pale sphere between dark, blurred fingers",
+    "14-16": "Figs. 14, 15 and 16: three diagrams, each of a chair on a weighing platform beside a table, with dotted "
+             "lines from the chair to the table for the ectoplasmic cantilever, marked P, R and R′, and in Fig. 16 the "
+             "distances 7 cm and 10 cm",
+    "17": "Fig. 17: a photograph of the medium Linda Gazzera seated, eyes closed, between two men; a hand appears high "
+          "in the curtain behind her; written below, Paris, 19 avril 1909, Cl. 1687, G. de Fontenay",
+    "18": "Fig. 18: a photograph of a standing figure in white robes and a white head-dress against a dark background",
+    "19": "Fig. 19: a photograph taken in the dark: a man's head on the left, Eusapia Paladino's face beside it, and a "
+          "hand raised above her head",
+    "20": "Fig. 20: a diagram of a right-angled triangle, A at the left, C and B at the right; along the slanting line "
+          "from A to B, the points O, M, N and X",
+    "21": "Fig. 21: a photograph of a bearded figure draped in white, with a helmet, standing before a seated woman",
+    "22": "Fig. 22: an enlarged photograph of Marthe's head in profile, with a pale, veil-like substance hanging from "
+          "her hair and neck",
+    "23a": "Fig. 23, drawings 1 to 8: a thin cord-like form, growing from a small hook into a long looped strand",
+    "23b": "Fig. 23, drawings 9 and 9a: a long cord with a rounded end, bent at a right angle; and a standing woman "
+           "with a cord across her",
+    "23c": "Fig. 23, drawings 10 to 13: rounded forms on stems, the later ones shaped like hands",
+    "23d": "Fig. 23, drawings 14 to 17: a rounded form on a long stem, growing into a hand with fingers",
+    "24": "Fig. 24: a photograph of a tall figure draped in white veils, with a skull-like face, standing in a doorway",
+    "25": "Fig. 25: handwriting: Burnier salut; a boxed signature, pour acquit Burnier; the number 38; Le Syndic, "
+          "Chaumontet; and Chaumontet Syndic",
 }
+
+
+def figure_width(img):
+    """An image's width as a share of the text's, as printed."""
+    kind, boxes, turns, _ = figures.FIGURES[img]
+    if turns:
+        return 100                      # printed sideways, across the page
+    w = sum(b[2] - b[0] for _, b in boxes) + 80 * (len(boxes) - 1)
+    return min(100, round(100 * w / COLUMN))
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -104,6 +131,8 @@ FIGURE_ALT = {
 
 PB_OPEN, PB_CLOSE = "\x03", "\x04"
 NOTE_LINE = layout.NOTE_LINE
+AM_PM = re.compile(r"(?<!furt )\b([AaPp])\. ?([Mm])\.")      # not Franckfurt A. M. (am Main)
+NBSP = "\u00a0"
 
 
 def pb(label):
@@ -112,24 +141,25 @@ def pb(label):
 
 
 def small_caps(s):
-    """Words the book sets in capitals (RUDOLF OTTO, GOD, the first word of a chapter) as small capitals; a word in
-    capitals after a lone I opening the paragraph (I TAKE) is small capitals throughout."""
+    """Words the book sets in capitals (PYTHAGORAS, TRANSL.) as small capitals."""
     def sc(m):
         w = m.group(0)
         if re.fullmatch(r"[IVXLC]+", w):
             return w                                         # a numeral: XI, LXX
-        lower = m.start() >= 2 and s[:m.start()].endswith("I ") and len(s[:m.start()].strip(" ‘(\x03\x04")) <= 1
-        return f'<span class="sc">{w.lower() if lower else w[0] + w[1:].lower()}</span>'
+        return f'<span class="sc">{w[0] + w[1:].lower()}</span>'
     return re.sub(r"(?<![\w&;])[A-ZÄÖÜ][A-ZÄÖÜ’]*[A-ZÄÖÜ](?![\w’])", sc, s)
 
 
 def typeset(s, refs=None):
-    """Escape, then italics (*...*), capitals, page markers and note references ([^n])."""
+    """Escape, then italics (*...*), capitals, the hours (A.M., P.M., in small capitals), page markers and note
+    references ([^n])."""
     if s.count("*") % 2:
         sys.exit(f"unbalanced italics: {s[:120]!r}")
     s = html.escape(s, quote=False)
     s = re.sub(r"\*([^*]+)\*", r"<i>\1</i>", s)
     s = small_caps(s)
+    s = AM_PM.sub(lambda m: f'<span class="sc">{m.group(1).lower()}.{m.group(2).lower()}.</span>', s)
+    s = s.replace(". . .", f".{NBSP}.{NBSP}.")
     s = re.sub(r"[ \t]{2,}", " ", s).strip()
     s = re.sub(PB_OPEN + r"([^" + PB_CLOSE + r"]+)" + PB_CLOSE, lambda m: pb(m.group(1)), s)
     s = re.sub(r"\[\^(\d+)\]", (lambda m: refs(int(m.group(1)))) if refs else (lambda m: ""), s)
@@ -143,8 +173,7 @@ def unmarked(s):
 
 def plain(s):
     """A heading for the contents and the tab: no marks, notes or asterisks."""
-    s = re.sub(r"\[\^\d+\]|" + PB_OPEN + "[^" + PB_CLOSE + "]*" + PB_CLOSE, "", s)
-    return s.replace("*", "")
+    return unmarked(s).replace("*", "")
 
 
 # ---------------------------------------------------------------------------------------------------------------
@@ -152,19 +181,22 @@ def plain(s):
 # ---------------------------------------------------------------------------------------------------------------
 
 class Section:
-    def __init__(self, kind, first, number=None, title="", file=""):
-        self.kind, self.first, self.number, self.title, self.file = kind, first, number, title, file
+    def __init__(self, kind, first, title, file, kicker=None, book=None):
+        self.kind, self.first, self.title, self.file, self.kicker, self.book = kind, first, title, file, kicker, book
         self.marks = ""
-        self.subtitles, self.epigraph = [], []
-        self.blocks = []          # [kind, text] or [kind, [lines]]
-        self.notes = {}           # n: (text, pdf)
+        self.blocks = []          # [kind, ...]
+        self.id = None
+
+
+class Heading:
+    """A heading of the text, as the Contents list them: level 1 a Book, 2 a chapter, 3-5 the sections within."""
+    def __init__(self, level, title, pdf, file, hid):
+        self.level, self.title, self.pdf, self.file, self.id = level, title, pdf, file, hid
 
 
 USED = []
 ALL_NOTES = {}    # n: (text, pdf); each section takes those it refers to
-
-
-FRONT_FILES = {"Translators’ Note": "translators-note.xhtml", "Introduction": "introduction.xhtml"}
+HEADINGS = []
 
 
 def load_pages():
@@ -173,10 +205,18 @@ def load_pages():
             for n, b in re.findall(r"<!-- Page (\d+) -->\n(.*?)(?=<!-- Page |\Z)", t, re.S)}
 
 
+def heading_text(s):
+    """A heading's words: the book sets its headings in italic or small capitals throughout, which the style sheet
+    gives them; its note reference kept."""
+    return s.replace("*", "").strip()
+
+
 def sections_from_text(pages, words):
     secs = []
     sec = None
+    book = None
     pending = []                  # page labels not yet placed
+    counter = [0]
 
     def mark():
         nonlocal pending
@@ -190,43 +230,71 @@ def sections_from_text(pages, words):
         sec.marks = mark()
         secs.append(sec)
 
-    for pdf in sorted(pages):
+    def hid():
+        counter[0] += 1
+        return f"h{counter[0]}"
+
+    def heading(level, title, pdf):
+        h = Heading(level, plain(title), pdf, sec.file, hid())
+        HEADINGS.append(h)
+        return h.id
+
+    def last_text_block(kinds, skip):
+        """The open block a carried-on line belongs to: the last of `kinds`, past any blocks of `skip` (a figure
+        or a note in small type set at the foot of the page)."""
+        for b in reversed(sec.blocks):
+            if b[0] in kinds:
+                return b
+            if b[0] not in skip:
+                return None
+        return None
+
+    for pdf in sorted(set(pages) | BLANK):
         label = page_label(pdf)
+        if pdf in TRAILING:
+            b = sec.blocks[-1]
+            if isinstance(b[1], list):
+                b[1][-1] += f"{PB_OPEN}{label}{PB_CLOSE}"
+            else:
+                b[1] += f"{PB_OPEN}{label}{PB_CLOSE}"
+            continue
         pending.append(label)
-        for line in pages[pdf]:
-            m = re.match(r"# (.+)", line)
+        for line in pages.get(pdf, []):
+            m = re.match(r"# (Preface|Translator’s Note)$", line)
             if m:
-                new(Section("front", pdf, title=m.group(1), file=FRONT_FILES[m.group(1)]))
+                new(Section("front", pdf, m.group(1), "preface.xhtml" if m.group(1) == "Preface"
+                            else "translators-note.xhtml"))
                 continue
-            if line == "## Summary and Conclusion":
-                new(Section("conclusion", pdf, title="Summary and Conclusion", file="conclusion.xhtml"))
-                continue
-            m = re.match(r"\{figure (\d+)\}", line)
+            m = re.match(r"# Book ([IV]+): (.+)", line)
             if m:
-                sec.blocks.append(["figure", mark(), int(m.group(1))])
+                book = m.group(1)
+                new(Section("book", pdf, m.group(2), f"book{roman_value(book)}.xhtml", f"Book {book}", book))
+                sec.id = heading(1, line[2:], pdf)
                 continue
-            m = re.match(r"## (Chapter|Appendix) ([IVX]+): (.+)", line)
+            m = re.match(r"## (.+)", line)
+            if m and sec.kind == "front":
+                sec.blocks.append(["h2", mark() + heading_text(m.group(1)), None])
+                continue
+            if m and book == "IV":
+                sec.blocks.append(["numeral", mark() + heading_text(m.group(1)), hid()])
+                continue
             if m:
-                kind = m.group(1).lower()
-                n = roman_value(m.group(2))
-                new(Section(kind, pdf, m.group(2), m.group(3), f"{'ch' if kind == 'chapter' else 'app'}{n:02d}.xhtml"))
-                continue
-            m = re.match(r"\{(subtitle|epigraph)\} (.+)", line)
-            if m and not sec.blocks:
-                (sec.subtitles if m.group(1) == "subtitle" else sec.epigraph).append(mark() + m.group(2))
-                continue
-            if m and m.group(1) == "epigraph":
-                if sec.blocks[-1][0] == "epigraph":
-                    sec.blocks[-1][1].append(mark() + m.group(2))
+                t = heading_text(m.group(1))
+                mc = re.match(r"Chapter ([IVX]+): (.+)", t)
+                if mc:
+                    n = roman_value(mc.group(1))
+                    new(Section("chapter", pdf, mc.group(2), f"b{roman_value(book)}-ch{n:02d}.xhtml",
+                                f"Chapter {mc.group(1)}", book))
                 else:
-                    sec.blocks.append(["epigraph", [mark() + m.group(2)]])
+                    n = int(re.match(r"(\d+)\.", t).group(1))
+                    new(Section("chapter", pdf, t, f"b{roman_value(book)}-{n:02d}.xhtml", None, book))
+                sec.id = heading(2, t.replace(":", ".", 1) if mc else t, pdf)
                 continue
+            m = re.match(r"(###|####|#####) (.+)", line)
             if m:
-                sec.blocks.append(["subtitle", mark() + m.group(2)])
-                continue
-            m = re.match(r"### (.+)", line)
-            if m:
-                sec.blocks.append(["section", mark() + m.group(1)])
+                level = len(m.group(1))
+                t = heading_text(m.group(2))
+                sec.blocks.append([{3: "h2", 4: "h3", 5: "h4"}[level], mark() + t, heading(level, t, pdf)])
                 continue
             m = re.match(r"\[\^(\d+)\]: (.+)", line)
             if m:
@@ -235,8 +303,22 @@ def sections_from_text(pages, words):
                     sys.exit(f"note {n} twice")
                 ALL_NOTES[n] = (m.group(2), pdf)      # a page's notes stand at its foot, after any new heading
                 continue
-            if line == "{break}":
-                sec.blocks.append(["break", mark()])
+            m = re.match(r"\{figure ([\d-]+)\} (.+)", line)
+            if m:
+                sec.blocks.append(["figure", mark(), m.group(1), m.group(2)])
+                continue
+            m = re.match(r"\{(formula|label)\} (.+)", line)
+            if m:
+                sec.blocks.append([m.group(1), mark() + m.group(2)])
+                continue
+            m = re.match(r"\{(th|tr)\} (.*)", line)
+            if m:
+                cells = [c.strip() for c in m.group(2).split("|")]
+                cells[0] = mark() + cells[0]
+                if sec.blocks and sec.blocks[-1][0] == "table":
+                    sec.blocks[-1][1].append((m.group(1), cells))
+                else:
+                    sec.blocks.append(["table", [(m.group(1), cells)]])
                 continue
             m = re.match(r"\{signature\} (.+)", line)
             if m:
@@ -245,14 +327,13 @@ def sections_from_text(pages, words):
                 else:
                     sec.blocks.append(["signature", [mark() + m.group(1)]])
                 continue
-            m = re.match(r"\{(verse|item) (\d+)\} (.+)", line)
-            if m:
-                sec.blocks.append([m.group(1), mark() + m.group(3), m.group(2)])
+            if line == "|":                                   # a stanza ends
+                if not (sec.blocks and sec.blocks[-1][0] == "poem"):
+                    sys.exit(f"page {pdf}: a stanza break outside verse")
+                sec.blocks[-1][1].append(None)
                 continue
             if line.startswith("| "):
-                if sec.blocks and sec.blocks[-1][0] == "poem" and not pending:
-                    sec.blocks[-1][1].append(line[2:])
-                elif sec.blocks and sec.blocks[-1][0] == "poem":
+                if sec.blocks and sec.blocks[-1][0] == "poem":
                     sec.blocks[-1][1].append(mark() + line[2:])
                 else:
                     sec.blocks.append(["poem", [mark() + line[2:]]])
@@ -261,8 +342,8 @@ def sections_from_text(pages, words):
             if small:
                 line = line[2:]
             if line.startswith("+ "):
-                prev = next((b for b in reversed(sec.blocks) if b[0] in ("p", "small", "verse", "item")), None)
-                if prev is None or sec.blocks[-1] is not prev:
+                prev = last_text_block(("small",) if small else ("p",), ("figure",) if small else ("figure", "small"))
+                if prev is None:
                     sys.exit(f"page {pdf}: a line carries on, but nothing is open: {line[:60]!r}")
                 rest = line[2:]
                 joined = layout.join_lines(prev[1], rest, words)
@@ -273,6 +354,9 @@ def sections_from_text(pages, words):
                 continue
             if re.match(r"[{#\[]", line):
                 sys.exit(f"page {pdf}: markup not understood: {line[:60]!r}")
+            if pdf == 15 and line.startswith(MOVED_NOTE):
+                secs[-1].blocks.append(["small", line])        # the Preface's, before the page markers of p. x-xi
+                continue
             sec.blocks.append(["small" if small else "p", mark() + line])
     if pending:
         sys.exit(f"page markers with nowhere to go: {pending}")
@@ -299,13 +383,12 @@ def page_doc(title, body):
 """
 
 
-def header(h, kicker=None, marks="", subtitles=(), refs=None):
+def header(h, kicker=None, marks="", hid=None):
     out = '<div class="chapter-header">'
     if kicker:
         out += f'<p class="chapter-kicker">{marks}{kicker}</p>'
-    out += f'<h1 class="chapter-title">{"" if kicker else marks}{h}</h1>'
-    for s in subtitles:
-        out += f'<p class="chapter-subtitle">{typeset(s, refs)}</p>'
+    idattr = f' id="{hid}"' if hid else ""
+    out += f'<h1 class="chapter-title"{idattr}>{"" if kicker else marks}{h}</h1>'
     return out + '<p class="chapter-fleuron" aria-hidden="true">❦</p></div>'
 
 
@@ -328,10 +411,9 @@ class Notes:
 
     @staticmethod
     def body(t):
-        """A note's text; its verse, after a line separator and a bar, a line to a line."""
+        """A note's text: its verse a line to a line (after a line separator and a bar), its paragraphs each on a
+        new line (after a line separator)."""
         parts = t.split(NOTE_LINE)
-        if len(parts) > 1 and parts[1].startswith("| ") and len(parts[0]) < 60 and not parts[0].endswith(":"):
-            parts[0] = "| " + parts[0]                       # the note opens with the verse
         out = []
         for k, p in enumerate(parts):
             if p.startswith("| "):
@@ -351,78 +433,134 @@ class Notes:
         for k, n in enumerate(self.used, 1):
             t, pdf = self.notes[n]
             back = f'<a class="fn-back" href="#fnref-{k}" title="Back to the text">{k}</a> '
-            body = self.body(t)
-            if body.startswith('<span class="note-line">'):      # a note that opens with verse: the number on its line
-                body = body.replace('<span class="note-line">', '<span class="note-line">' + back, 1)
-                back = ""
             rows.append(f'<aside class="footnote" epub:type="footnote" role="doc-footnote" id="fn-{k}"><p>'
-                        f'{back}{body} <span class="fn-page">(p. {page_label(pdf)})</span></p></aside>')
+                        f'{back}{self.body(t)} <span class="fn-page">(p. {page_label(pdf)})</span></p></aside>')
         return ('<section class="footnotes" epub:type="footnotes" role="doc-endnotes">'
                 '<h2 class="footnotes-heading">Notes</h2>' + "\n".join(rows) + "</section>")
 
 
-def epigraph_html(lines, refs=None):
-    return '<div class="epigraph">' + "".join(f"<p>{typeset(l, refs)}</p>" for l in lines) + "</div>"
+ATTRIBUTION = re.compile(r"(?:—|\().*")
 
 
-def take_glosses(s):
-    """A paragraph's marginal notes (⟦…⟧), taken out of its text: each set before the paragraph as a gloss."""
-    glosses = [f'<p class="gloss">{typeset(g)}</p>' for g in re.findall(r"⟦([^⟧]*)⟧", s)]
-    s = re.sub(r"⟦[^⟧]*⟧", "", s)       # each stands after a space, or opens the paragraph: the text closes up
-    return s, glosses
+def poem_html(lines, refs):
+    """Verse, a stanza to a stanza; a closing line that names the author (—Molière., (Flournoy, loc. cit.)) set
+    to the right after it."""
+    attribution = None
+    if lines[-1] is not None and ATTRIBUTION.fullmatch(re.sub(PB_OPEN + "[^" + PB_CLOSE + "]*" + PB_CLOSE, "",
+                                                              lines[-1])):
+        attribution = lines.pop()
+    out = []
+    if lines:
+        rows, stanza = [], False
+        for l in lines:
+            if l is None:
+                stanza = True
+                continue
+            cls = ["line"]
+            if stanza:
+                cls.append("stanza")
+            body = typeset(l, refs)
+            if "\u2003" in l:
+                cls.append("indent")
+                body = body.replace("\u2003", "")
+            rows.append(f'<p class="{" ".join(cls)}">{body}</p>')
+            stanza = False
+        out.append('<div class="poem">' + "".join(rows) + "</div>")
+    if attribution:
+        out.append(f'<p class="attribution">{typeset(attribution, refs)}</p>')
+    return "".join(out)
+
+
+def figure_html(marks, fid, caption):
+    imgs = FIGURE_IMAGES.get(fid, [fid])
+    parts = []
+    for img in imgs:
+        if img not in FIGURE_ALT:
+            sys.exit(f"figure {img}: no description")
+        with Image.open(FIGURES / f"figure-{img}.jpg") as im:
+            w, h = im.size
+        parts.append(f'<p class="figure-img"><img src="images/figure-{img}.jpg" width="{w}" height="{h}" '
+                     f'style="width: {figure_width(img)}%" alt="{html.escape(FIGURE_ALT[img])}"/></p>')
+    cap = typeset(caption)
+    cap = re.sub(r"^(Figs?\.)", r'<span class="sc">\1</span>', cap)
+    return f'<div class="figure">{typeset(marks)}{"".join(parts)}<p class="figure-caption">{cap}</p></div>'
+
+
+def table_html(rows, refs):
+    head = [cells for kind, cells in rows if kind == "th"]
+    body = [cells for kind, cells in rows if kind == "tr"]
+    if [k for k, _ in rows][:len(head)] != ["th"] * len(head):
+        sys.exit(f"a table heading within its rows: {rows[0][1]}")
+
+    def cell(tag, c):
+        num = ' class="num"' if re.fullmatch(r"[\d.,:/ ]+|[\d.,]+ times", re.sub(r"\x03[^\x04]*\x04", "", c)) else ""
+        return f"<{tag}{num}>{typeset(c, refs)}</{tag}>"
+    out = '<div class="table-wrap"><table class="book-table">'
+    if head:
+        out += "<thead>" + "".join("<tr>" + "".join(cell("th", c) for c in r) + "</tr>" for r in head) + "</thead>"
+    out += "<tbody>" + "".join("<tr>" + "".join(cell("td", c) for c in r) + "</tr>" for r in body) + "</tbody>"
+    return out + "</table></div>"
 
 
 def body_html(sec, notes):
     out = []
-    opening = True
+    after = "heading"           # what the paragraph follows: a heading, a display (formula, table, verse) or text
     for b in sec.blocks:
         kind = b[0]
-        if kind == "section":
-            out.append(f'<h2 class="section-heading">{typeset(b[1], notes.ref)}</h2>')
-        elif kind == "subtitle":
-            out.append(f'<p class="chapter-subtitle">{typeset(b[1], notes.ref)}</p>')
-        elif kind == "epigraph":
-            out.append(epigraph_html(b[1], notes.ref))
+        if kind in ("h2", "h3", "h4"):
+            cls = {"h2": "section-heading", "h3": "subheading", "h4": "minor-heading"}[kind]
+            idattr = f' id="{b[2]}"' if b[2] else ""
+            out.append(f'<{kind} class="{cls}"{idattr}>{typeset(b[1], notes.ref)}</{kind}>')
+        elif kind == "numeral":
+            out.append(f'<h2 class="section-numeral" id="{b[2]}">{typeset(b[1], notes.ref)}</h2>')
         elif kind == "p":
-            text, glosses = take_glosses(b[1])
-            out.extend(glosses)
-            out.append(f'<p class="first">{typeset(text, notes.ref)}</p>' if opening else
-                       f"<p>{typeset(text, notes.ref)}</p>")
-        elif kind == "figure":
-            n = b[2]
-            out.append(f'<div class="figure line-drawing">{typeset(b[1])}<p class="figure-img"><img '
-                       f'src="images/figure-{n}.jpg" style="width: {FIGURE_WIDTH[n]}%" alt="{html.escape(FIGURE_ALT[n])}"/>'
-                       f'</p><p class="figure-caption">Fig. {n}.</p></div>')
+            text = b[1]
+            bare = re.sub(PB_OPEN + "[^" + PB_CLOSE + "]*" + PB_CLOSE, "", text)
+            if after == "heading":
+                cls = ' class="first"'
+            elif after == "display" and re.match(r"[a-z]", bare):
+                cls = ' class="cont"'            # the sentence the formula or table stood in goes on
+            else:
+                cls = ""
+            out.append(f"<p{cls}>{typeset(text, notes.ref)}</p>")
         elif kind == "small":
             out.append(f'<p class="small-print">{typeset(b[1], notes.ref)}</p>')
+        elif kind == "figure":
+            out.append(figure_html(b[1], b[2], b[3]))
+        elif kind == "formula":
+            out.append(f'<p class="formula">{typeset(b[1], notes.ref)}</p>')
+        elif kind == "label":
+            out.append(f'<p class="label">{typeset(b[1], notes.ref)}</p>')
+        elif kind == "table":
+            out.append(table_html(b[1], notes.ref))
         elif kind == "poem":
-            out.append('<div class="poem">' + "".join(f'<p class="line">{typeset(l, notes.ref)}</p>' for l in b[1])
-                       + "</div>")
-        elif kind == "verse":
-            out.append(f'<p class="numbered-verse"><span class="verse-num">{b[2]}.</span> '
-                       f'{typeset(b[1], notes.ref)}</p>')
-        elif kind == "item":
-            out.append(f'<p class="list-item"><span class="item-num">{b[2]}.</span> {typeset(b[1], notes.ref)}</p>')
-        elif kind == "break":
-            out.append(f'<p class="scene-break">{typeset(b[1])}*   *   *</p>')
+            out.append(poem_html(list(b[1]), notes.ref))
         elif kind == "signature":
             out.append('<div class="signature">' + "".join(f"<p>{typeset(l)}</p>" for l in b[1]) + "</div>")
-        opening = kind in ("section", "subtitle", "epigraph", "break")
+        if kind in ("h2", "h3", "h4", "numeral"):
+            after = "heading"
+        elif kind in ("formula", "table", "poem", "figure"):
+            after = "display"
+        elif kind in ("p", "small", "label"):
+            after = "text"
     return out
 
 
 def doc_title(sec):
-    if sec.kind == "chapter":
-        return f"Chapter {sec.number}: {plain(sec.title)}"
-    return sec.title
+    if sec.kind == "chapter" and sec.kicker:
+        return f"{sec.kicker}: {plain(sec.title)}"
+    if sec.kind == "book":
+        return f"{sec.kicker}: {plain(sec.title)}"
+    return plain(sec.title)
 
 
 def section_doc(sec):
     notes = Notes()
-    kicker = {"chapter": f"Chapter {sec.number}"}.get(sec.kind)
-    head = header(typeset(sec.title, notes.ref), kicker, typeset(sec.marks), sec.subtitles, notes.ref)
-    if sec.epigraph:
-        head += epigraph_html(sec.epigraph, notes.ref)
+    if sec.kind == "book":
+        head = (f'<div class="part-header solo" id="{sec.id}"><p class="part-number">{typeset(sec.marks)}{sec.kicker}'
+                f'</p><h1 class="part-title">{typeset(sec.title, notes.ref)}</h1></div>')
+    else:
+        head = header(typeset(sec.title, notes.ref), sec.kicker, typeset(sec.marks), sec.id)
     body = body_html(sec, notes)
     USED.extend(notes.used)
     return page_doc(doc_title(sec), head + "\n".join(body) + notes.html())
@@ -441,7 +579,7 @@ def index_doc(page_file):
         return f'<a class="idx-link" href="{page_file[n]}#p{n}">{n}</a>'
 
     rows, letters, letter = [], [], None
-    marks = ""
+    marks = pb("627") + pb("628")
     src = re.sub(r"<!--(?! Page \d+ -->).*?-->", "", INDEX_MD.read_text(encoding="utf-8"), flags=re.S)
     for line in src.splitlines():
         m = re.match(r"<!-- Page (\d+) -->", line)
@@ -450,7 +588,7 @@ def index_doc(page_file):
             continue
         if not line or line.startswith("<!--"):
             continue
-        c = re.sub(r"^[‘*]+", "", line)[0].upper().replace("Ā", "A").replace("Ö", "O")
+        c = re.sub(r"^[‘“*]+", "", line)[0].upper()
         if c != letter:
             letter = c
             letters.append(c)
@@ -467,54 +605,77 @@ def index_doc(page_file):
 
 
 def title_page():
-    return page_doc("Matter and Memory", f"""<div class="title-page" epub:type="titlepage">
-  <p class="edition-tag">{pb("i")}{pb("ii")}{pb("iii")}1911 · Anamnesis Edition</p>
-  <h1 class="book-title">Matter and Memory</h1>
+    return page_doc(TITLE, f"""<div class="title-page" epub:type="titlepage">
+  <p class="edition-tag">{pb("i")}{pb("ii")}{pb("iii")}1923 · Anamnesis Edition</p>
+  <h1 class="book-title">Thirty Years of Psychical Research</h1>
+  <p class="book-by">Being</p>
+  <p class="book-subtitle">A Treatise on Metapsychics</p>
   <hr class="ornament-rule"/>
   <p class="book-by">By</p>
-  <p class="book-author">Henri Bergson</p>
-  <p class="colophon-small"><i>Member of the Institute · Professor at the Collège de France</i></p>
-  <p class="book-by">Authorized Translation by</p>
-  <p class="book-author-sub">Nancy Margaret Paul and W. Scott Palmer</p>
-  <p class="colophon-small">Swan Sonnenschein &amp; Co., Lim. · London</p>
-  <p class="colophon-small">The Macmillan Co. · New York · 1911</p>
+  <p class="book-author">Charles Richet, <span class="sc">Ph.D.</span></p>
+  <p class="book-by">Translated from the French by</p>
+  <p class="book-author-sub">Stanley De Brath, M. Inst. C. E.</p>
+  <p class="colophon-small"><i>Formerly Assistant Secretary to the Government of India, Public Works Department</i></p>
+  <p class="colophon-small">New York · The Macmillan Company · 1923</p>
   <p class="colophon-small">{pb("iv")}Anamnesis Edition {EDITION} · Prepared by {EDITOR}</p>
 </div>""")
 
 
-def contents_page(secs, has_index, page_file):
-    """The Contents as printed, each chapter with its topics, each linked to the page it begins on."""
-    def topic(t, pg):
-        return f'<a href="{page_file[str(pg)]}#p{pg}">{html.escape(t)}</a><span class="toc-orig">, {pg}</span>'
+def dedication_page():
+    return page_doc("Dedication", f"""<div class="dedication-page">
+  <p class="title-epigraph">{pb("v")}Omnia jam fient fieri quæ posse negabam</p>
+  <p class="centre dedication-text"><i>This book is dedicated to the memory of my illustrious friends and masters</i></p>
+  <p class="centre dedication-name">Sir <span class="sc">William Crookes</span></p>
+  <p class="centre"><i>and</i></p>
+  <p class="centre dedication-name"><span class="sc">Frederic Myers</span></p>
+  <p class="centre dedication-text"><i>who, equally distinguished by their courage and by their insight, were the first
+  to trace the outlines of this science.</i>{pb("vi")}</p>
+</div>""")
+
+
+def contents_page(secs, has_index):
+    """The Contents as printed, each entry linked to its heading."""
+    entry_link = align_contents()
     rows = ['<ul class="toc-list">']
-    rows += [f'<li><a href="{s.file}">{html.escape(s.title)}</a> <span class="toc-pg">p. {page_label(s.first)}</span>'
+    rows += [f'<li><a href="{s.file}">{html.escape(s.title)}</a> <span class="toc-pg">{page_label(s.first)}</span>'
              f'</li>' for s in secs if s.kind == "front"]
-    rows.append('</ul><h2 class="toc-group">Chapters</h2><ul class="toc-list">')
-    for s in secs:
-        if s.kind == "chapter":
-            sub = "; ".join(topic(t, pg) for t, pg in TOPICS[s.number])
-            rows.append(f'<li><a href="{s.file}">{s.number}. {typeset(unmarked(s.title))}</a> '
-                        f'<span class="toc-pg">p. {page_label(s.first)}</span><br/><span class="toc-sub">{sub}.</span></li>')
-    rows.append('</ul><ul class="toc-list">')
-    rows += [f'<li><a href="{s.file}">{html.escape(s.title)}</a> <span class="toc-pg">p. {page_label(s.first)}</span>'
-             f'</li>' for s in secs if s.kind == "conclusion"]
+    rows.append("</ul>")
+    for k, (level, title, pg) in enumerate(printed.CONTENTS):
+        h = entry_link[k]
+        if level == 1:
+            book, name = re.match(r"Book ([IV]+): (.+)", title).groups()
+            rows.append(f'<h2 class="toc-group"><a href="{h.file}">Book {book}</a></h2>')
+            if book == "IV":                      # Book IV is the Conclusion, one piece
+                rows.append(f'<ul class="toc-list"><li class="toc-l2"><a href="{h.file}">{html.escape(name)}</a> '
+                            f'<span class="toc-pg">{pg}</span></li></ul>')
+            else:
+                rows.append(f'<p class="toc-book">{html.escape(name)}</p><ul class="toc-list">')
+            continue
+        brk = {(3, 114): pb("xiv"), (2, 344): pb("xv")}.get((level, pg), "")
+        rows.append(f'<li class="toc-l{level}">{brk}<a href="{h.file}#{h.id}">{html.escape(title)}</a> '
+                    f'<span class="toc-pg">{pg}</span></li>')
+        nxt = printed.CONTENTS[k + 1][0] if k + 1 < len(printed.CONTENTS) else 1
+        if nxt == 1:
+            rows.append("</ul>")
+    rows.append('<ul class="toc-list">')
     if has_index:
-        rows.append('<li><a href="index.xhtml">Index</a> <span class="toc-pg">p. 333</span></li>')
-    rows.append('</ul><h2 class="toc-group">Anamnesis Edition</h2><ul class="toc-list">'
-                '<li><a href="about.xhtml">About This Edition</a></li></ul>')
+        rows.append('<li><a href="index.xhtml">Index</a> <span class="toc-pg">629</span></li>')
+    rows.append(f'<li><a href="about.xhtml">About This Edition</a>{pb("xvi")}</li></ul>')
     body = "\n".join(rows)
-    body = body.replace('<li>', f'<li>{pb("xix")}', 1)
-    body = body.replace('<li><a href="ch04.xhtml">', f'<li>{pb("xx")}<a href="ch04.xhtml">', 1)
-    return page_doc("Contents", header("Contents") + body)
+    return page_doc("Contents", header("Contents", marks=pb("xiii")) + body)
 
 
 def nav_doc(secs, page_targets, has_index):
     toc = ['<li><a href="title.xhtml">Title Page</a></li>', '<li><a href="contents.xhtml">Contents</a></li>']
     toc += [f'<li><a href="{s.file}">{html.escape(s.title)}</a></li>' for s in secs if s.kind == "front"]
-    toc.append('<li><a href="ch01.xhtml">Chapters</a><ol>' + "".join(
-        f'<li><a href="{s.file}">{s.number}. {html.escape(plain(s.title))}</a></li>'
-        for s in secs if s.kind == "chapter") + "</ol></li>")
-    toc += [f'<li><a href="{s.file}">{html.escape(s.title)}</a></li>' for s in secs if s.kind == "conclusion"]
+    for b in (s for s in secs if s.kind == "book"):
+        chapters = [s for s in secs if s.kind == "chapter" and s.book == b.book]
+        name = f"Book {b.book}: {html.escape(plain(b.title))}"
+        if chapters:
+            toc.append(f'<li><a href="{b.file}">{name}</a><ol>' + "".join(
+                f'<li><a href="{s.file}">{html.escape(doc_title(s))}</a></li>' for s in chapters) + "</ol></li>")
+        else:
+            toc.append(f'<li><a href="{b.file}">{name}</a></li>')
     if has_index:
         toc.append('<li><a href="index.xhtml">Index</a></li>')
     toc.append('<li><a href="about.xhtml">About This Edition</a></li>')
@@ -533,7 +694,7 @@ def nav_doc(secs, page_targets, has_index):
 <nav epub:type="landmarks" id="landmarks" hidden="hidden"><h1>Landmarks</h1><ol>
 <li><a epub:type="titlepage" href="title.xhtml">Title Page</a></li>
 <li><a epub:type="toc" href="contents.xhtml">Contents</a></li>
-<li><a epub:type="bodymatter" href="ch01.xhtml">Chapter I</a></li>
+<li><a epub:type="bodymatter" href="book1.xhtml">Book I</a></li>
 {'<li><a epub:type="index" href="index.xhtml">Index</a></li>' if has_index else ""}
 </ol></nav>
 </body>
@@ -567,18 +728,16 @@ def opf(files, images):
 <package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="bookid" xml:lang="en">
 <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 <dc:identifier id="bookid">{BOOK_ID}</dc:identifier>
-<dc:title>Matter and Memory</dc:title>
-<dc:creator id="author">Henri Bergson</dc:creator>
-<dc:contributor id="translator1">Nancy Margaret Paul</dc:contributor>
-<meta refines="#translator1" property="role" scheme="marc:relators">trl</meta>
-<dc:contributor id="translator2">W. Scott Palmer</dc:contributor>
-<meta refines="#translator2" property="role" scheme="marc:relators">trl</meta>
+<dc:title>{TITLE}</dc:title>
+<dc:creator id="author">Charles Richet</dc:creator>
+<dc:contributor id="translator">Stanley De Brath</dc:contributor>
+<meta refines="#translator" property="role" scheme="marc:relators">trl</meta>
 <dc:contributor id="editor">{EDITOR}</dc:contributor>
 <meta refines="#editor" property="role" scheme="marc:relators">edt</meta>
 <dc:language>en</dc:language>
-<dc:date>1911</dc:date>
+<dc:date>1923</dc:date>
 <dc:publisher>Anamnesis Edition</dc:publisher>
-<dc:description>Henri Bergson's study of the relation of body and mind through memory, in the authorized translation by Nancy Margaret Paul and W. Scott Palmer of Matière et Mémoire (Swan Sonnenschein, London, 1911), with the new Introduction Bergson wrote for it. Rebuilt from a scan, keeping its page numbers, its marginal notes, figures and index, with its footnotes linked.</dc:description>
+<dc:description>Charles Richet's treatise on metapsychics: thirty years of experiments and cases of lucidity, telekinesis and ectoplasm, weighed by a Nobel physiologist. The English translation by Stanley De Brath of the second French edition (The Macmillan Company, New York, 1923), rebuilt from a scan, keeping its page numbers, figures and index, with its notes linked.</dc:description>
 <dc:source>{SCAN}</dc:source>
 <meta property="dcterms:modified">{modified}</meta>
 <meta property="schema:accessMode">textual</meta>
@@ -586,10 +745,11 @@ def opf(files, images):
 <meta property="schema:accessModeSufficient">textual</meta>
 <meta property="schema:accessibilityFeature">structuralNavigation</meta>
 <meta property="schema:accessibilityFeature">printPageNumbers</meta>
-<meta property="schema:accessibilityHazard">none</meta>
 <meta property="schema:accessibilityFeature">alternativeText</meta>
-<meta property="schema:accessibilitySummary">Headings, linked notes, the printed page numbers, and a text description of each of the five figures.</meta>
-<meta property="pageBreakSource">Matter and Memory, Swan Sonnenschein &amp; Co., London, 1911</meta>
+<meta property="schema:accessibilityFeature">tableOfContents</meta>
+<meta property="schema:accessibilityHazard">none</meta>
+<meta property="schema:accessibilitySummary">Headings, linked notes, the printed page numbers, and a text description of each figure and photograph.</meta>
+<meta property="pageBreakSource">Thirty Years of Psychical Research, The Macmillan Company, New York, 1923</meta>
 </metadata>
 <manifest>
 {chr(10).join(items)}
@@ -601,49 +761,50 @@ def opf(files, images):
 """
 
 
-def check_contents(secs):
+def align_contents():
+    """The text's headings against the printed Contents, entry by entry: the same level, the same page and much
+    the same words (the text's headings are sometimes fuller: "Premonitions Under Hypnotism" for "Under Hypnotism")."""
+    heads = HEADINGS
+    if len(heads) != len(printed.CONTENTS):
+        sys.exit(f"{len(heads)} headings in the text, {len(printed.CONTENTS)} entries in the Contents")
     bad = []
-    for s in secs:
-        key = (s.kind, s.title if s.kind == "front" else s.number)
-        if str(CONTENTS.get(key)) != page_label(s.first):
-            bad.append(f"{key}: begins p. {page_label(s.first)}, the Contents say {CONTENTS.get(key)}")
-    for s in secs:
-        if s.kind == "chapter":
-            nxt = TOPICS[s.number][0][1]
-            if nxt != int(page_label(s.first)):
-                bad.append(f"Chapter {s.number}: begins p. {page_label(s.first)}, its first topic p. {nxt}")
-    if len(secs) != len(CONTENTS):
-        bad.append(f"{len(secs)} pieces, the Contents have {len(CONTENTS)}")
+    norm = lambda s: re.sub(r"[^a-z]", "", s.lower())   # noqa: E731
+    for h, (level, title, pg) in zip(heads, printed.CONTENTS):
+        same = difflib.SequenceMatcher(None, norm(title), norm(h.title)).ratio()
+        lettered = level == 4 and h.level == 3 and title.startswith("(")   # Book III's (a), (b) stand next below a chapter
+        if (h.level != level and not lettered) or page_label(h.pdf) != str(pg) or same < 0.6:
+            bad.append(f"{title!r} (level {level}, p. {pg}): the text has {h.title!r} (level {h.level}, "
+                       f"p. {page_label(h.pdf)})")
     if bad:
         sys.exit("the text is not the Contents:\n  " + "\n  ".join(bad))
+    return heads
 
 
 def main():
     raw = page_text.load()
     words = layout.unbroken_words(raw)
     secs = sections_from_text(load_pages(), words)
-    check_contents(secs)
     has_index = INDEX_MD.exists()
 
     docs = {}
     if COVER.exists():
-        docs["cover.xhtml"] = page_doc("Cover", '<div class="cover"><img src="images/cover.jpg" alt="Cover" '
-                                       'width="832" height="1248"/></div>')
+        with Image.open(COVER) as im:
+            cw, ch = im.size
+        docs["cover.xhtml"] = page_doc("Cover", f'<div class="cover"><img src="images/cover.jpg" alt="Cover" '
+                                       f'width="{cw}" height="{ch}"/></div>')
     docs["title.xhtml"] = title_page()
-    docs["contents.xhtml"] = ""                      # in its place; written once the pages are known
+    docs["dedication.xhtml"] = dedication_page()
+    docs["contents.xhtml"] = contents_page(secs, has_index)
     for s in secs:
         docs[s.file] = section_doc(s)
-        if "⟦" in docs[s.file] or "⟧" in docs[s.file]:
-            sys.exit(f"{s.file}: a marginal note left in the text")
     nnotes = len(USED)
     if sorted(USED) != sorted(ALL_NOTES) or USED != sorted(USED):
         sys.exit(f"notes without a reference: {sorted(set(ALL_NOTES) - set(USED))}")
-    nlinks = 0
     page_file = {}
     for f, x in docs.items():
         for l in re.findall(r'<span class="pb" id="p([^"]+)"', x):
             page_file[l] = f
-    docs["contents.xhtml"] = contents_page(secs, has_index, page_file)
+    nlinks = 0
     if has_index:
         docs["index.xhtml"], nlinks = index_doc(page_file)
     docs["about.xhtml"] = about_page()
@@ -651,20 +812,20 @@ def main():
     page_targets = []
     for f, x in docs.items():
         page_targets += [(l, f) for l in re.findall(r'<span class="pb" id="p([^"]+)"', x)]
-    order = {l: i for i, l in enumerate([*ROMAN[1:], *map(str, range(1, 341))])}
+    order = {l: i for i, l in enumerate([*ROMAN[1:], *map(str, range(1, 647))])}
     page_targets.sort(key=lambda t: order[t[0]])
     labels = [l for l, _ in page_targets]
     if len(set(labels)) != len(labels):
         sys.exit(f"page markers in the book twice: {sorted({l for l in labels if labels.count(l) > 1}, key=order.get)}")
-    expected = [page_label(p) for p in range(3, 362) if p not in layout.SKIP and (has_index or p not in INDEX_PAGES)]
+    expected = [page_label(p) for p in range(5, 667) if has_index or p not in INDEX_PAGES]
     lost = [l for l in expected if l not in set(labels)]
     if lost:
         sys.exit(f"pages with no marker: {lost}")
     if not has_index:
-        print("No index yet: pp. 333-339 are left out.")
+        print("No index yet: pp. 627-646 are left out.")
 
     files = list(docs)
-    images = (["cover.jpg"] if COVER.exists() else []) + [f"figure-{n}.jpg" for n in sorted(FIGURE_ALT)]
+    images = (["cover.jpg"] if COVER.exists() else []) + [f"figure-{i}.jpg" for i in FIGURE_ALT]
     OUT.parent.mkdir(exist_ok=True)
     tmp = OUT.with_suffix(".tmp.epub")
     with zipfile.ZipFile(tmp, "w") as z:
