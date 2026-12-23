@@ -17,6 +17,12 @@ PROOFREADING = [
     (261, 'of 456, 776', 'of 456,776'),
     (262, 'of 456, 776', 'of 456,776'),
     (104, '•. that have been', '... that have been'),
+    (304, 'noted the time-', 'noted the time—'),
+    (516, 'nerience I have seen', 'perience I have seen'),
+    # the book's misprints (proofreading/book-errors.md)
+    (246, '(Eric Rorn-', '(Eric Korn-'),
+    (325, 'The appara-', 'The appari-'),
+    (607, 'andozi di nuovo, ando ad applicicarsi', 'andosi di nuovo, ando ad applicarsi'),
     (378, 'Mme. de’ E., a somnam', 'Mme. de’E., a somnam'),
     (378, 'Mme. de’ E., without', 'Mme. de’E., without'),
     # the fractions and powers, which every reading garbled; a fraction is set 1/10 and a power in superior figures

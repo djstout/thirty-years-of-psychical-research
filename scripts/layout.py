@@ -462,7 +462,21 @@ NOTE_LINE = "\u2028"    # a line break within a note (notes are one line each): 
 
 # Words broken at a line end that the dictionary does not know (Latin, German, names), checked on the scan: JOIN
 # are one word, KEEP are hyphenated. proofreading/hyphens.md lists every hyphen kept at a line end.
-JOIN = set()
+JOIN = {
+    # names
+    "an-drade", "babbi-combe", "bel-size", "ber-saglieri", "bul-strode", "car-lotta", "cumber-landism", "dalma-cius",
+    "derry-gonnelly", "don-nell", "es-pérance", "four-nat", "gal-vani", "garo-falo", "kaigo-doroff", "les-singhall",
+    "lincoln-shire", "liv-onia", "mada-lene", "mar-cellinus", "marchan-don", "michel-angelo", "mont-fort", "méri-mée",
+    "ol-chowski", "korn-gold", "slàtes-borough", "vet-tellini", "west-minster",
+    # French, German, Italian, Latin
+    "emana-tionen", "gegen-wart", "heau-tontimoroumenos", "lebensmag-netismus", "lö-sung", "raris-simo", "res-picit",
+    "répub-lique", "saducis-mus", "spiritualis-tiche", "tisch-rücken", "uebers-innlichen", "alz-andosi",
+    "aufge-fangen", "consi-déré", "dist-inta", "divina-toriæ", "gere-bat", "in-adaequaten", "intel-lectus",
+    "mani-festar", "om-nino", "opé-rant", "pau-perem", "psi-chiatria", "scien-tifiche", "sugges-tione",
+    "théra-peutiques", "uti-liser",
+    # English the book prints whole elsewhere
+    "pre-tence", "super-normal",
+}
 KEEP = set()
 KEPT = []
 HYPHENS = ROOT / "proofreading" / "hyphens.md"
